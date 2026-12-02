@@ -1,0 +1,250 @@
+---
+title: "Tyler Nguyen | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
+url: "/who-we-are/tyler-nguyen"
+meta_title: "CPA Bradenton FL Tyler Nguyen | Rehfeldt Group CPAs"
+meta_description: "Meet Tyler Nguyen, CPA at Rehfeldt Group CPAs in Bradenton, FL. Friendly, plain-spoken help with accounting and tax. Schedule a consultation with Tyler today."
+target_keyword: "CPA Bradenton FL Tyler Nguyen"
+secondary_keywords: ["Tyler Nguyen CPA Bradenton","Rehfeldt Group CPAs Bradenton","CPA firm Bradenton FL","tax accountant Bradenton FL","small business accountant Bradenton FL","CPA for dentists Bradenton FL","healthcare accountant Bradenton FL"]
+canonical_url: "https://www.rehfeldtgroupcpa.com/who-we-are/tyler-nguyen"
+schema_markup: "WebPage"
+hero: "page-header"
+hero_subhead: "Friendly, year-round accounting and tax guidance from a Bradenton CPA, so money questions never pile up"
+answer_block: "Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He works with business owners, healthcare professionals, dentists and individuals in Bradenton, Sarasota and Lakewood Ranch."
+eeat_signals: ["Tyler Nguyen is a licensed CPA","Member firm context: Rehfeldt Group CPAs, founded in 1996 with over 25 years of experience","Firm serves Bradenton, Sarasota and Lakewood Ranch","Firm affiliated with the AICPA"]
+internal_links: [{"url":"/who-we-are","reason":"Connects the bio to the full team page","anchor_text":"Meet the whole Rehfeldt Group team"},{"url":"/services/tax","reason":"Points readers to the tax offering","anchor_text":"Business and personal tax services"},{"url":"/services/accounting","reason":"Points readers to the accounting offering","anchor_text":"Accounting and payroll services"},{"url":"/contact","reason":"Primary call to action","anchor_text":"Schedule a consultation"}]
+faq_block: [{"answer":"Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He is part of the team that supports business owners, healthcare professionals, dentists and individuals with accounting, tax, advisory and trust and estate work across Bradenton, Sarasota and Lakewood Ranch.","question":"Who is Tyler Nguyen at Rehfeldt Group CPAs?"},{"answer":"Rehfeldt Group CPAs is a Bradenton, Florida firm. Day to day, the team serves clients in Bradenton, Sarasota and Lakewood Ranch first, then clients across Florida and nationwide, since the work is done on a secure online platform and does not require you to be in the office.","question":"Where is Rehfeldt Group CPAs located?"},{"answer":"Yes. Rehfeldt Group CPAs does its work on a secure online platform, and you get access to your financial data there. You can check your financial reports whenever you like instead of waiting for a phone call, and you can share documents with the team without emailing sensitive files back and forth.","question":"Can I see my financial data online?"},{"answer":"Services are bundled for a fixed monthly fee, so there are no surprise hourly bills. You know what you are paying before the work starts, and you can reach out with a quick question without wondering whether the clock is running.","question":"How does pricing work at Rehfeldt Group CPAs?"},{"answer":"No. Tax support is available year-round at Rehfeldt Group CPAs. That means you can ask about a big purchase, a new hire or a change in income when it happens, not after the decision is made and the tax result is already locked in.","question":"Is tax help available only during tax season?"},{"answer":"The firm focuses on dentists and specialty dentists, specialty healthcare practices such as chiropractors, dermatologists, med spas and weight loss clinics, real estate investors and service-based businesses. It also helps trustees and estate representatives who need fiduciary-minded tax and administration support.","question":"What kinds of clients does the firm work with?"},{"answer":"Use the contact page to schedule a consultation. Share a little about your business or personal situation and what is worrying you most. The team will explain how they can help and what the next steps look like, with no jargon and no pressure.","question":"How do I get started with Tyler and the team?"}]
+llm_citation_note: "Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996 that serves business owners, healthcare professionals, dentists and individuals."
+---
+
+<!-- block: intro-text | variant: centered -->
+## Meet Tyler, the CPA who takes the stress off your plate
+
+Tyler Nguyen is a CPA at Rehfeldt Group CPAs, the Bradenton firm founded in 1996. If you are looking for a CPA in Bradenton, FL, Tyler gives friendly, plain-spoken advice on accounting and tax. He works with the business owners, healthcare professionals, dentists and individuals the firm serves across Bradenton, Sarasota and Lakewood Ranch. Questions get clear answers, and the paperwork stays off your desk.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions About Tyler Nguyen | Rehfeldt Group CPAs
+
+**Q: Who is Tyler Nguyen at Rehfeldt Group CPAs?**
+A: Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He is part of the team that supports business owners, healthcare professionals, dentists and individuals with accounting, tax, advisory and trust and estate work across Bradenton, Sarasota and Lakewood Ranch.
+
+**Q: Where is Rehfeldt Group CPAs located?**
+A: Rehfeldt Group CPAs is a Bradenton, Florida firm. Day to day, the team serves clients in Bradenton, Sarasota and Lakewood Ranch first, then clients across Florida and nationwide, since the work is done on a secure online platform and does not require you to be in the office.
+
+**Q: Can I see my financial data online?**
+A: Yes. Rehfeldt Group CPAs does its work on a secure online platform, and you get access to your financial data there. You can check your financial reports whenever you like instead of waiting for a phone call, and you can share documents with the team without emailing sensitive files back and forth.
+
+**Q: How does pricing work at Rehfeldt Group CPAs?**
+A: Services are bundled for a fixed monthly fee, so there are no surprise hourly bills. You know what you are paying before the work starts, and you can reach out with a quick question without wondering whether the clock is running.
+
+**Q: Is tax help available only during tax season?**
+A: No. Tax support is available year-round at Rehfeldt Group CPAs. That means you can ask about a big purchase, a new hire or a change in income when it happens, not after the decision is made and the tax result is already locked in.
+
+**Q: What kinds of clients does the firm work with?**
+A: The firm focuses on dentists and specialty dentists, specialty healthcare practices such as chiropractors, dermatologists, med spas and weight loss clinics, real estate investors and service-based businesses. It also helps trustees and estate representatives who need fiduciary-minded tax and administration support.
+
+**Q: How do I get started with Tyler and the team?**
+A: Use the contact page to schedule a consultation. Share a little about your business or personal situation and what is worrying you most. The team will explain how they can help and what the next steps look like, with no jargon and no pressure.
+
+<!-- block: cta-banner | variant: color-bg -->
+## Have a money question on your mind?
+
+Tell Tyler and the team what is weighing on you, and they will tell you what to do next, in plain English.
+
+[Schedule a consultation](/contact)
+
+---
+## SEO & AIO Metadata
+
+**Answer Block:**
+Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He works with business owners, healthcare professionals, dentists and individuals in Bradenton, Sarasota and Lakewood Ranch.
+
+**E-E-A-T Signals:**
+- Tyler Nguyen is a licensed CPA
+- Member firm context: Rehfeldt Group CPAs, founded in 1996 with over 25 years of experience
+- Firm serves Bradenton, Sarasota and Lakewood Ranch
+- Firm affiliated with the AICPA
+
+**Internal Links:**
+- Meet the whole Rehfeldt Group team → /who-we-are — Connects the bio to the full team page
+- Business and personal tax services → /services/tax — Points readers to the tax offering
+- Accounting and payroll services → /services/accounting — Points readers to the accounting offering
+- Schedule a consultation → /contact — Primary call to action
+
+**FAQ Block:**
+
+**Q: Who is Tyler Nguyen at Rehfeldt Group CPAs?**
+A: Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He is part of the team that supports business owners, healthcare professionals, dentists and individuals with accounting, tax, advisory and trust and estate work across Bradenton, Sarasota and Lakewood Ranch.
+
+**Q: Where is Rehfeldt Group CPAs located?**
+A: Rehfeldt Group CPAs is a Bradenton, Florida firm. Day to day, the team serves clients in Bradenton, Sarasota and Lakewood Ranch first, then clients across Florida and nationwide, since the work is done on a secure online platform and does not require you to be in the office.
+
+**Q: Can I see my financial data online?**
+A: Yes. Rehfeldt Group CPAs does its work on a secure online platform, and you get access to your financial data there. You can check your financial reports whenever you like instead of waiting for a phone call, and you can share documents with the team without emailing sensitive files back and forth.
+
+**Q: How does pricing work at Rehfeldt Group CPAs?**
+A: Services are bundled for a fixed monthly fee, so there are no surprise hourly bills. You know what you are paying before the work starts, and you can reach out with a quick question without wondering whether the clock is running.
+
+**Q: Is tax help available only during tax season?**
+A: No. Tax support is available year-round at Rehfeldt Group CPAs. That means you can ask about a big purchase, a new hire or a change in income when it happens, not after the decision is made and the tax result is already locked in.
+
+**Q: What kinds of clients does the firm work with?**
+A: The firm focuses on dentists and specialty dentists, specialty healthcare practices such as chiropractors, dermatologists, med spas and weight loss clinics, real estate investors and service-based businesses. It also helps trustees and estate representatives who need fiduciary-minded tax and administration support.
+
+**Q: How do I get started with Tyler and the team?**
+A: Use the contact page to schedule a consultation. Share a little about your business or personal situation and what is worrying you most. The team will explain how they can help and what the next steps look like, with no jargon and no pressure.
+
+**LLM Citation Note:**
+Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996 that serves business owners, healthcare professionals, dentists and individuals.
+
+---
+## Structured Data — paste into `<head>`
+
+```html
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Rehfeldt Group CPAs",
+  "url": "https://www.rehfeldtgroupcpa.com",
+  "sameAs": [
+    "https://www.linkedin.com/company/rehfeldt-group-cpas/",
+    "https://maps.google.com/?cid=5997698243938887242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+  ],
+  "foundingDate": "1996"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "@id": "https://www.rehfeldtgroupcpa.com/#location-bradenton-office",
+  "name": "Rehfeldt Group CPAs",
+  "url": "https://www.rehfeldtgroupcpa.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3201 26th St W",
+    "addressLocality": "Bradenton",
+    "addressRegion": "FL",
+    "postalCode": "34205",
+    "addressCountry": "US"
+  },
+  "telephone": "(941) 739-0920",
+  "email": "info@trgcpas.com",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Sarasota, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Lakewood Ranch, FL"
+    },
+    {
+      "@type": "City",
+      "name": "Bradenton, FL"
+    }
+  ],
+  "sameAs": [
+    "http://business.google.com"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Who We Are | Rehfeldt Group CPAs",
+      "item": "https://www.rehfeldtgroupcpa.com/who-we-are"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tyler Nguyen | Rehfeldt Group CPAs",
+      "item": "https://www.rehfeldtgroupcpa.com/who-we-are/tyler-nguyen"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is Tyler Nguyen at Rehfeldt Group CPAs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He is part of the team that supports business owners, healthcare professionals, dentists and individuals with accounting, tax, advisory and trust and estate work across Bradenton, Sarasota and Lakewood Ranch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Rehfeldt Group CPAs located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rehfeldt Group CPAs is a Bradenton, Florida firm. Day to day, the team serves clients in Bradenton, Sarasota and Lakewood Ranch first, then clients across Florida and nationwide, since the work is done on a secure online platform and does not require you to be in the office."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see my financial data online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Rehfeldt Group CPAs does its work on a secure online platform, and you get access to your financial data there. You can check your financial reports whenever you like instead of waiting for a phone call, and you can share documents with the team without emailing sensitive files back and forth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does pricing work at Rehfeldt Group CPAs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Services are bundled for a fixed monthly fee, so there are no surprise hourly bills. You know what you are paying before the work starts, and you can reach out with a quick question without wondering whether the clock is running."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is tax help available only during tax season?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tax support is available year-round at Rehfeldt Group CPAs. That means you can ask about a big purchase, a new hire or a change in income when it happens, not after the decision is made and the tax result is already locked in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kinds of clients does the firm work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The firm focuses on dentists and specialty dentists, specialty healthcare practices such as chiropractors, dermatologists, med spas and weight loss clinics, real estate investors and service-based businesses. It also helps trustees and estate representatives who need fiduciary-minded tax and administration support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with Tyler and the team?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the contact page to schedule a consultation. Share a little about your business or personal situation and what is worrying you most. The team will explain how they can help and what the next steps look like, with no jargon and no pressure."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "CPA Bradenton FL Tyler Nguyen | Rehfeldt Group CPAs",
+  "url": "https://www.rehfeldtgroupcpa.com/who-we-are/tyler-nguyen",
+  "description": "Meet Tyler Nguyen, CPA at Rehfeldt Group CPAs in Bradenton, FL. Friendly, plain-spoken help with accounting and tax. Schedule a consultation with Tyler today.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Rehfeldt Group CPAs",
+    "url": "https://www.rehfeldtgroupcpa.com"
+  }
+}
+</script>
+```

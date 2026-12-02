@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-283db2",
+      "name": "Specialty Healthcare",
+      "slug": "specialty-healthcare"
+    },
+    {
+      "id": "c-2e8ea7",
+      "name": "Dentists",
+      "slug": "dentists"
+    },
+    {
+      "id": "c-8a19e9",
+      "name": "Service-based Businesses",
+      "slug": "service-based-businesses"
+    },
+    {
+      "id": "c-c11f7f",
+      "name": "Trusts & Estates",
+      "slug": "trusts-estates"
+    },
+    {
+      "id": "c-c43e9e",
+      "name": "Real Estate Investors",
+      "slug": "real-estate-investors"
+    }
+  ]
+}
