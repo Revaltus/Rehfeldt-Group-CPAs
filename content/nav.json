@@ -1,86 +1,90 @@
 {
   "primary": [
     {
-      "url": "/services",
       "label": "Services",
+      "url": "/services",
       "children": [
         {
-          "url": "/services/accounting",
-          "label": "Accounting and Payroll "
+          "label": "Accounting and Payroll ",
+          "url": "/services/accounting"
         },
         {
-          "url": "/services/tax",
-          "label": "Business and Personal Tax"
+          "label": "Business and Personal Tax",
+          "url": "/services/tax"
         },
         {
-          "url": "/services/trusts-and-estates",
-          "label": "Trust & Estate Planning"
+          "label": "Trust & Estate Planning",
+          "url": "/services/trusts-and-estates"
         },
         {
-          "url": "/services/advisory",
-          "label": "Advisory"
+          "label": "Advisory",
+          "url": "/services/advisory"
         }
       ]
     },
     {
-      "url": "/industries",
       "label": "Industries",
+      "url": "/industries",
       "children": [
         {
-          "url": "/industries/healthcare",
-          "label": "Specialty Healthcare"
+          "label": "Specialty Healthcare",
+          "url": "/industries/healthcare"
         },
         {
-          "url": "/industries/dentists",
-          "label": "Dentists"
+          "label": "Dentists",
+          "url": "/industries/dentists"
         },
         {
-          "url": "/industries/service-based-businesses",
-          "label": "Service-based Businesses"
+          "label": "Service-based Businesses",
+          "url": "/industries/service-based-businesses"
         },
         {
-          "url": "/industries/estates-and-trusts",
-          "label": "Estates & Trusts"
+          "label": "Estates & Trusts",
+          "url": "/industries/estates-and-trusts"
         },
         {
-          "url": "/industries/real-estate",
-          "label": "Real Estate Investors"
+          "label": "Real Estate Investors",
+          "url": "/industries/real-estate"
         }
       ]
     },
     {
-      "url": "/who-we-are",
       "label": "Who We Are",
+      "url": "/who-we-are",
       "children": [
         {
-          "url": "/who-we-are/kevin-a-hassall-cpa",
-          "label": "Kevin A. Hassall, CPA"
+          "label": "Kevin A. Hassall, CPA",
+          "url": "/who-we-are/kevin-a-hassall-cpa"
         },
         {
-          "url": "/who-we-are/terry-e-rehfeldt-cpa",
-          "label": "Terry E. Rehfeldt, CPA"
+          "label": "Terry E. Rehfeldt, CPA",
+          "url": "/who-we-are/terry-e-rehfeldt-cpa"
         },
         {
-          "url": "/who-we-are/rebecca-s-hodge-cpa",
-          "label": "Rebecca S. Hodge, CPA"
+          "label": "Rebecca S. Hodge, CPA",
+          "url": "/who-we-are/rebecca-s-hodge-cpa"
         },
         {
-          "url": "/who-we-are/tyler-nguyen",
-          "label": "Tyler Nguyen"
+          "label": "Tyler Nguyen",
+          "url": "/who-we-are/tyler-nguyen"
         },
         {
-          "url": "/who-we-are/shulanda-coger",
-          "label": "Shulanda Coger"
+          "label": "Shulanda Coger",
+          "url": "/who-we-are/shulanda-coger"
         }
       ]
     },
     {
-      "url": "/resources/resources-library",
-      "label": "Resources"
+      "label": "Resources",
+      "url": "/resources/resources-library"
     },
     {
-      "url": "/contact",
-      "label": "Contact"
+      "label": "Resources",
+      "url": "/resources"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact"
     }
   ],
   "cta": {
