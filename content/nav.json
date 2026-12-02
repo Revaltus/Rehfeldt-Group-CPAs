@@ -1,9 +1,90 @@
 {
   "primary": [
-    { "label": "Services", "url": "/services" },
-    { "label": "Pricing Calculator", "url": "/pricing-calculator" },
-    { "label": "About", "url": "/about" },
-    { "label": "Resources", "url": "/resources" },
-    { "label": "Contact", "url": "/contact" }
-  ]
+    {
+      "url": "/services",
+      "label": "Services",
+      "children": [
+        {
+          "url": "/services/accounting",
+          "label": "Accounting and Payroll "
+        },
+        {
+          "url": "/services/tax",
+          "label": "Business and Personal Tax"
+        },
+        {
+          "url": "/services/trusts-and-estates",
+          "label": "Trust & Estate Planning"
+        },
+        {
+          "url": "/services/advisory",
+          "label": "Advisory"
+        }
+      ]
+    },
+    {
+      "url": "/industries",
+      "label": "Industries",
+      "children": [
+        {
+          "url": "/industries/healthcare",
+          "label": "Specialty Healthcare"
+        },
+        {
+          "url": "/industries/dentists",
+          "label": "Dentists"
+        },
+        {
+          "url": "/industries/service-based-businesses",
+          "label": "Service-based Businesses"
+        },
+        {
+          "url": "/industries/estates-and-trusts",
+          "label": "Estates & Trusts"
+        },
+        {
+          "url": "/industries/real-estate",
+          "label": "Real Estate Investors"
+        }
+      ]
+    },
+    {
+      "url": "/who-we-are",
+      "label": "Who We Are",
+      "children": [
+        {
+          "url": "/who-we-are/kevin-a-hassall-cpa",
+          "label": "Kevin A. Hassall, CPA"
+        },
+        {
+          "url": "/who-we-are/terry-e-rehfeldt-cpa",
+          "label": "Terry E. Rehfeldt, CPA"
+        },
+        {
+          "url": "/who-we-are/rebecca-s-hodge-cpa",
+          "label": "Rebecca S. Hodge, CPA"
+        },
+        {
+          "url": "/who-we-are/tyler-nguyen",
+          "label": "Tyler Nguyen"
+        },
+        {
+          "url": "/who-we-are/shulanda-coger",
+          "label": "Shulanda Coger"
+        }
+      ]
+    },
+    {
+      "url": "/resources/resources-library",
+      "label": "Resources"
+    },
+    {
+      "url": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "cta": {
+    "label": "Schedule a consultation",
+    "url": "/contact"
+  }
 }
