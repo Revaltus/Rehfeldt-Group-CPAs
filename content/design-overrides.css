@@ -7,9 +7,25 @@
     --c5-media-grade-opacity: 0.3;
     --c5-media-grade-fill: linear-gradient(160deg, var(--color-primary) 0%, var(--color-complementary) 140%)
 
+
+
 }
 [data-component="topbar"] {
     border-bottom: 1px solid var(--color-complementary)
+}
+[data-block="content-split"] .u-frame,
+[data-block="hero-split"] .u-frame {
+    border: 1px solid var(--color-primary);
+    box-shadow: 10px 10px 0 var(--color-primary), -4px -4px 0 var(--color-complementary)
+}
+[data-block="stats-bar"],
+[data-block="page-header"] {
+    background-image: repeating-linear-gradient(135deg, transparent 0 20px, var(--color-near-black) 20px 22px)
+}
+[data-block="service-cards"],
+[data-block="faq-accordion"] {
+    background-image: linear-gradient(var(--color-secondary) 1px, transparent 1px), linear-gradient(90deg, var(--color-secondary) 1px, transparent 1px);
+    background-size: 48px 48px
 }
 /* /design-studio:global */
 /* design-studio:hero */
@@ -77,7 +93,8 @@
 /* /design-studio:service-cards */
 /* design-studio:cta-banner */
 [data-block="cta-banner"] {
-    border-top: 4px solid var(--color-complementary)
+    border-top: 4px solid var(--color-complementary);
+    background-image: repeating-linear-gradient(135deg, transparent 0 20px, var(--color-near-black) 20px 22px)
 }
 [data-block="cta-banner"] h2 {
     font-family: var(--font-accent);
