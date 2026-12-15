@@ -1,38 +1,38 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Source+Sans+3:wght@400;500;700&display=swap · body-sha256:c7685cccb58fc1364ca5f7410db3c4c1aac857f5b74f89c230381dcab5dfd8e2 -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Lora:wght@400;500;700&display=swap · body-sha256:29cc1d10b725b9137f31c4851cc90e7da8affdf12f3312844ab250c1d7625f32 -->
 ---
 version: alpha
 name: "Rehfeldt Group CPAs"
 description: "Design system for the Rehfeldt Group CPAs website rebuild."
 colors:
-  primary: "#231f20"
-  secondary: "#098195"
-  complementary: "#D6EDF1"
-  action: "#007D8C"
-  near-black: "#1A1A2E"
-  near-white: "#F5F7FA"
-  on-action: "#F5F7FA"
-  on-primary: "#F5F7FA"
+  primary: "#46282b"
+  secondary: "#f1e4d6"
+  complementary: "#e6c98f"
+  action: "#1d6b63"
+  near-black: "#2b1d1c"
+  near-white: "#fbf6ee"
+  on-action: "#fbf6ee"
+  on-primary: "#fbf6ee"
 typography:
   h1:
-    fontFamily: "Playfair Display"
+    fontFamily: "DM Serif Display"
     fontSize: "3rem"
     fontWeight: 700
     lineHeight: 1.1
     letterSpacing: "-0.02em"
   h2:
-    fontFamily: "Playfair Display"
+    fontFamily: "DM Serif Display"
     fontSize: "2rem"
     fontWeight: 700
     lineHeight: 1.2
   body-md:
-    fontFamily: "Source Sans 3"
+    fontFamily: "Public Sans"
     fontSize: "1rem"
     lineHeight: 1.6
   body-sm:
-    fontFamily: "Source Sans 3"
+    fontFamily: "Public Sans"
     fontSize: "0.875rem"
   label-caps:
-    fontFamily: "Playfair Display"
+    fontFamily: "DM Serif Display"
     fontSize: "0.75rem"
     letterSpacing: "0.08em"
 rounded:
@@ -46,8 +46,8 @@ spacing:
   sm: "8px"
   md: "16px"
   lg: "24px"
-  xl: "64px"
-  2xl: "128px"
+  xl: "48px"
+  2xl: "96px"
 components:
   button-primary:
     backgroundColor: "{colors.action}"
@@ -87,7 +87,7 @@ components:
 
 Rehfeldt Group CPAs in Bradenton, FL founded 1996 should feel **None**.
 
-Visual direction is classic: restrained typography, sturdy structure, considered detailing.
+Visual direction is editorial: considered hierarchy, a comfortable measure, room for long reads.
 
 ## Voice & Tone
 
@@ -97,15 +97,15 @@ Visual direction is classic: restrained typography, sturdy structure, considered
 
 ## Colors
 
-The palette is rooted in **Primary** as the structural primary and **Action** as the action color used sparingly for CTAs. Near-black (#1A1A2E) and near-white (#F5F7FA) provide high-contrast surface pairings. The complementary accent (#D6EDF1) is reserved for badges and visual punctuation — never large fills.
+The palette is rooted in **primary #46282b** as the structural primary and **action #1d6b63** as the action color used sparingly for CTAs. Near-black (#2b1d1c) and near-white (#fbf6ee) provide high-contrast surface pairings. The complementary accent (#e6c98f) is reserved for badges and visual punctuation — never large fills.
 
 ## Typography
 
-Playfair Display for headlines, Source Sans 3 for body copy. High-contrast classic typography signals authority and continuity. Use sparingly on headlines; let the body face do the reading work.
+DM Serif Display for headlines, Public Sans for body copy, Lora as the accent face (emphasis words, numerals). Headlines use the serif display treatment.
 
 ## Layout
 
-Spacing scale is **airy**: 16px unit, 64px section gutter, 128px between major sections. Generous whitespace; reads as confident. Container max-width 1200px. Single-column on mobile, two-column at md+.
+Spacing scale is **balanced**: 16px unit, 48px section gutter, 96px between major sections. Default for marketing layouts. Container max-width 1200px. Single-column on mobile, two-column at md+.
 
 ## Elevation & Depth
 
@@ -123,10 +123,22 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 **Do**
 - Use the action color for one CTA per screen
-- Keep typography restrained — let structural choices carry the brand
+- Give long-form pages room: considered hierarchy and a comfortable measure
+- Keep the serif headline treatment consistent across pages
 - Pair CTAs against high-contrast backgrounds
 
 **Don't**
 - Don't put the action color on the primary background
 - Don't use generic black shadows
 - Don't introduce a third heading font
+
+## Design direction
+
+The current look was set in the Design Studio: **Mahogany & Honey Editorial** — A warm, calm, library-quiet look: mahogany structure, honey light and one steady teal button.
+
+- Palette: mahogany #46282b structure, blush-cream surfaces, honey accents for badges, rules and banner edges, spruce-teal action. Teal is reserved for the single CTA per screen.
+- Type: DM Serif Display headlines with Public Sans body and a Lora italic accent word and numerals. Serif headline style and mono small-caps eyebrows give a ledger-and-letterhead feel.
+- Hero (dramatic scale): kicker led by a short teal hairline, and the side image framed square with a hard honey offset block-shadow and a warm mahogany-to-honey duotone grade.
+- Service cards: honey top edge, italic-serif 1/2/3 numerals in each card corner, square corners, and a hover that turns the edge teal with a mahogany-tinted lift.
+- CTA banner (centered layout): mahogany band with a honey top rule, an italic-serif headline and a cream outline ring around the teal button so it stays visible on the dark ground.
+- Structure: inverted mahogany nav, sharp buttons, elevated mahogany-tinted card shadows, and a split FAQ (heading left, questions right).
