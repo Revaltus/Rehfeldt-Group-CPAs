@@ -3,23 +3,23 @@
 // The Revaltus platform rewrites it when the site fonts change (Design Studio / Theme Studio).
 
 import type { CSSProperties } from 'react'
-import { Playfair_Display, Source_Sans_3, Fraunces, Geist_Mono } from 'next/font/google'
+import { DM_Serif_Display, Public_Sans, Lora, Geist_Mono } from 'next/font/google'
 
-const font0 = Playfair_Display({
+const font0 = DM_Serif_Display({
   subsets: ['latin'],
-  weight: ['400', '500', '700'],
+  weight: ['400'],
   variable: '--font-heading-loaded',
   display: 'swap',
 })
 
-const font1 = Source_Sans_3({
+const font1 = Public_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '700'],
   variable: '--font-body-loaded',
   display: 'swap',
 })
 
-const font2 = Fraunces({
+const font2 = Lora({
   subsets: ['latin'],
   weight: ['400', '500'],
   style: ['normal', 'italic'],
