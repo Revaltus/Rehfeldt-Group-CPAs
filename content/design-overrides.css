@@ -24,6 +24,10 @@
 
 
 
+
+
+
+
 }
 [data-component="topbar"] {
     border-bottom: 1px solid var(--color-complementary)
@@ -102,9 +106,15 @@
     background-color: var(--color-near-white)
 }
 /* /design-studio:content-split */
+/* design-studio:content-prose */
+[data-block="content-prose"] {
+    background-color: var(--color-secondary)
+}
+/* /design-studio:content-prose */
 /* design-studio:service-cards */
 [data-block="service-cards"] {
-    counter-reset: c5n
+    counter-reset: c5n;
+    background-color: var(--color-secondary)
 }
 [data-block="service-cards"] header h2::after {
     content: "";
@@ -158,6 +168,11 @@
     border-radius: 0
 }
 /* /design-studio:cta-banner */
+/* design-studio:faq-accordion */
+[data-block="faq-accordion"] {
+    background-color: var(--color-near-white)
+}
+/* /design-studio:faq-accordion */
 /* design-studio:navbar */
 [data-component="navbar"] a:first-child img {
     transform: scale(1.5);
