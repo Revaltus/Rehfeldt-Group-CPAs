@@ -1,17 +1,17 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Lora:wght@400;500;700&display=swap · body-sha256:29cc1d10b725b9137f31c4851cc90e7da8affdf12f3312844ab250c1d7625f32 -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Lora:wght@400;500;700&display=swap · body-sha256:858e390dfd94b7af4be93a7ca923fc703fca1e3889447aec3070d4d13beed664 -->
 ---
 version: alpha
 name: "Rehfeldt Group CPAs"
 description: "Design system for the Rehfeldt Group CPAs website rebuild."
 colors:
-  primary: "#46282b"
-  secondary: "#f1e4d6"
-  complementary: "#e6c98f"
-  action: "#1d6b63"
-  near-black: "#2b1d1c"
-  near-white: "#fbf6ee"
-  on-action: "#fbf6ee"
-  on-primary: "#fbf6ee"
+  primary: "#262626"
+  secondary: "#f4f4f2"
+  complementary: "#c6ac7a"
+  action: "#809ead"
+  near-black: "#0f0f0f"
+  near-white: "#ffffff"
+  on-action: "#0f0f0f"
+  on-primary: "#ffffff"
 typography:
   h1:
     fontFamily: "DM Serif Display"
@@ -97,7 +97,7 @@ Visual direction is editorial: considered hierarchy, a comfortable measure, room
 
 ## Colors
 
-The palette is rooted in **primary #46282b** as the structural primary and **action #1d6b63** as the action color used sparingly for CTAs. Near-black (#2b1d1c) and near-white (#fbf6ee) provide high-contrast surface pairings. The complementary accent (#e6c98f) is reserved for badges and visual punctuation — never large fills.
+The palette is rooted in **primary #262626** as the structural primary and **action #809ead** as the action color used sparingly for CTAs. Near-black (#0f0f0f) and near-white (#ffffff) provide high-contrast surface pairings. The complementary accent (#c6ac7a) is reserved for badges and visual punctuation — never large fills.
 
 ## Typography
 
@@ -134,11 +134,4 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 ## Design direction
 
-The current look was set in the Design Studio: **Mahogany & Honey Editorial** — A warm, calm, library-quiet look: mahogany structure, honey light and one steady teal button.
-
-- Palette: mahogany #46282b structure, blush-cream surfaces, honey accents for badges, rules and banner edges, spruce-teal action. Teal is reserved for the single CTA per screen.
-- Type: DM Serif Display headlines with Public Sans body and a Lora italic accent word and numerals. Serif headline style and mono small-caps eyebrows give a ledger-and-letterhead feel.
-- Hero (dramatic scale): kicker led by a short teal hairline, and the side image framed square with a hard honey offset block-shadow and a warm mahogany-to-honey duotone grade.
-- Service cards: honey top edge, italic-serif 1/2/3 numerals in each card corner, square corners, and a hover that turns the edge teal with a mahogany-tinted lift.
-- CTA banner (centered layout): mahogany band with a honey top rule, an italic-serif headline and a cream outline ring around the teal button so it stays visible on the dark ground.
-- Structure: inverted mahogany nav, sharp buttons, elevated mahogany-tinted card shadows, and a split FAQ (heading left, questions right).
+The current look was set in the Design Studio: **Hero restyled as full-image background with dark scrim and…**

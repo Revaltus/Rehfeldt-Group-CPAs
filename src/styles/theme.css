@@ -4,54 +4,54 @@
 @theme {
   /* Palette → shadcn semantic CSS variables (HSL space-separated).
    * Surface tokens use the AA-corrected backgrounds (see ensureContrast). */
-  --color-primary: hsl(354 27% 22%);
-  --color-primary-foreground: hsl(37 62% 96%);
-  --color-secondary: hsl(31 49% 89%);
-  --color-secondary-foreground: hsl(4 21% 14%);
-  --color-accent: hsl(40 64% 73%);
-  --color-accent-foreground: hsl(4 21% 14%);
-  --color-background: hsl(37 62% 96%);
-  --color-foreground: hsl(4 21% 14%);
-  --color-muted: hsl(38 62% 95%);
-  --color-muted-foreground: hsl(4 22% 40%);
-  --color-card: hsl(37 62% 96%);
-  --color-card-foreground: hsl(4 21% 14%);
-  --color-popover: hsl(37 62% 96%);
-  --color-popover-foreground: hsl(4 21% 14%);
-  --color-border: hsl(37 61% 90%);
-  --color-input: hsl(37 61% 90%);
-  --color-ring: hsl(174 57% 27%);
+  --color-primary: hsl(0 0% 15%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(60 8% 95%);
+  --color-secondary-foreground: hsl(0 0% 6%);
+  --color-accent: hsl(39 40% 63%);
+  --color-accent-foreground: hsl(0 0% 6%);
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(0 0% 6%);
+  --color-muted: hsl(0 0% 95%);
+  --color-muted-foreground: hsl(0 0% 40%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(0 0% 6%);
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(0 0% 6%);
+  --color-border: hsl(0 0% 90%);
+  --color-input: hsl(0 0% 90%);
+  --color-ring: hsl(200 22% 59%);
   --color-destructive: hsl(0 84% 60%);
-  --color-destructive-foreground: hsl(37 62% 96%);
+  --color-destructive-foreground: hsl(0 0% 100%);
 
   /* Custom brand tokens — used directly by block components via var() */
-  --color-action: #1d6b63;
-  --color-action-foreground: #fbf6ee;
+  --color-action: #809ead;
+  --color-action-foreground: #ffffff;
   /* Action colour for SMALL text, AA-corrected (lightness only) against the
    * rendered surfaces it sits on: -text on the canvas (background, muted,
    * card), -text-tint on the 10-15% action-tint badges, -on-primary / -on-ink
    * in those sections (globals.css re-scopes -text there; -text-canvas keeps
    * the canvas value for light cards inside them). Each equals --color-action
    * when the raw colour already passes. */
-  --color-action-text: #1d6b63;
-  --color-action-text-canvas: #1d6b63;
-  --color-action-text-tint: #1d6b63;
-  --color-action-on-primary: #5ca59b;
-  --color-action-on-ink: #468f86;
-  --color-primary-hex: #46282b;
-  --color-near-black: #2b1d1c;
-  --color-near-white: #fbf6ee;
-  --color-complementary: #e6c98f;
+  --color-action-text: #567381;
+  --color-action-text-canvas: #567381;
+  --color-action-text-tint: #55717f;
+  --color-action-on-primary: #809ead;
+  --color-action-on-ink: #809ead;
+  --color-primary-hex: #262626;
+  --color-near-black: #0f0f0f;
+  --color-near-white: #ffffff;
+  --color-complementary: #c6ac7a;
 
   /* Footer surface — intentionally dark in BOTH light and dark mode, so the
    * footer stays a consistent dark anchor instead of inverting under the
    * .dark override below. */
-  --color-footer: #2b1d1c;
-  --color-footer-foreground: #fbf6ee;
+  --color-footer: #0f0f0f;
+  --color-footer-foreground: #ffffff;
 
   /* Ink section surface — optional dark section rhythm (design.json darkSections). */
-  --color-ink: #261718;
-  --color-ink-foreground: #fbf6ee;
+  --color-ink: #1f1f1f;
+  --color-ink-foreground: #ffffff;
 
   /* Spacing scale — exposed under a c5-prefixed namespace to avoid
    * colliding with Tailwind v4's --spacing-* namespace, which feeds
@@ -78,11 +78,11 @@
   /* Elevation — brand-tinted shadows (derived from the primary colour). These
    * override Tailwind's default shadow-sm/md/lg utilities AND expose a
    * shadow-card / shadow-card-hover pair for the content block cards. */
-  --shadow-sm: 0 1px 2px 0 rgba(70, 40, 43, 0.06);
-  --shadow-md: 0 4px 12px -2px rgba(70, 40, 43, 0.10);
-  --shadow-lg: 0 12px 24px -6px rgba(70, 40, 43, 0.16);
-  --shadow-card: 0 2px 8px rgba(70, 40, 43, 0.08);
-  --shadow-card-hover: 0 8px 20px -4px rgba(70, 40, 43, 0.16);
+  --shadow-sm: 0 1px 2px 0 rgba(38, 38, 38, 0.06);
+  --shadow-md: 0 4px 12px -2px rgba(38, 38, 38, 0.10);
+  --shadow-lg: 0 12px 24px -6px rgba(38, 38, 38, 0.16);
+  --shadow-card: 0 2px 8px rgba(38, 38, 38, 0.08);
+  --shadow-card-hover: 0 8px 20px -4px rgba(38, 38, 38, 0.16);
 
   /* Font family CSS vars — next/font sets these at runtime via className,
    * but we expose semantic names here so components can reference them */
@@ -92,54 +92,54 @@
 
 :root {
   /* Duplicate in :root for shadcn components that read vars directly */
-  --color-primary: hsl(354 27% 22%);
-  --color-primary-foreground: hsl(37 62% 96%);
-  --color-secondary: hsl(31 49% 89%);
-  --color-secondary-foreground: hsl(4 21% 14%);
-  --color-accent: hsl(40 64% 73%);
-  --color-accent-foreground: hsl(4 21% 14%);
-  --color-background: hsl(37 62% 96%);
-  --color-foreground: hsl(4 21% 14%);
-  --color-muted: hsl(38 62% 95%);
-  --color-muted-foreground: hsl(4 22% 40%);
-  --color-card: hsl(37 62% 96%);
-  --color-card-foreground: hsl(4 21% 14%);
-  --color-popover: hsl(37 62% 96%);
-  --color-popover-foreground: hsl(4 21% 14%);
-  --color-border: hsl(37 61% 90%);
-  --color-input: hsl(37 61% 90%);
-  --color-ring: hsl(174 57% 27%);
+  --color-primary: hsl(0 0% 15%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(60 8% 95%);
+  --color-secondary-foreground: hsl(0 0% 6%);
+  --color-accent: hsl(39 40% 63%);
+  --color-accent-foreground: hsl(0 0% 6%);
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(0 0% 6%);
+  --color-muted: hsl(0 0% 95%);
+  --color-muted-foreground: hsl(0 0% 40%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(0 0% 6%);
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(0 0% 6%);
+  --color-border: hsl(0 0% 90%);
+  --color-input: hsl(0 0% 90%);
+  --color-ring: hsl(200 22% 59%);
   --color-destructive: hsl(0 84% 60%);
-  --color-destructive-foreground: hsl(37 62% 96%);
+  --color-destructive-foreground: hsl(0 0% 100%);
 
   /* Custom brand tokens */
-  --color-action: #1d6b63;
-  --color-action-foreground: #fbf6ee;
+  --color-action: #809ead;
+  --color-action-foreground: #ffffff;
   /* Action colour for SMALL text, AA-corrected (lightness only) against the
    * rendered surfaces it sits on: -text on the canvas (background, muted,
    * card), -text-tint on the 10-15% action-tint badges, -on-primary / -on-ink
    * in those sections (globals.css re-scopes -text there; -text-canvas keeps
    * the canvas value for light cards inside them). Each equals --color-action
    * when the raw colour already passes. */
-  --color-action-text: #1d6b63;
-  --color-action-text-canvas: #1d6b63;
-  --color-action-text-tint: #1d6b63;
-  --color-action-on-primary: #5ca59b;
-  --color-action-on-ink: #468f86;
-  --color-primary-hex: #46282b;
-  --color-near-black: #2b1d1c;
-  --color-near-white: #fbf6ee;
-  --color-complementary: #e6c98f;
+  --color-action-text: #567381;
+  --color-action-text-canvas: #567381;
+  --color-action-text-tint: #55717f;
+  --color-action-on-primary: #809ead;
+  --color-action-on-ink: #809ead;
+  --color-primary-hex: #262626;
+  --color-near-black: #0f0f0f;
+  --color-near-white: #ffffff;
+  --color-complementary: #c6ac7a;
 
   /* Footer surface — intentionally dark in BOTH light and dark mode, so the
    * footer stays a consistent dark anchor instead of inverting under the
    * .dark override below. */
-  --color-footer: #2b1d1c;
-  --color-footer-foreground: #fbf6ee;
+  --color-footer: #0f0f0f;
+  --color-footer-foreground: #ffffff;
 
   /* Ink section surface — optional dark section rhythm (design.json darkSections). */
-  --color-ink: #261718;
-  --color-ink-foreground: #fbf6ee;
+  --color-ink: #1f1f1f;
+  --color-ink-foreground: #ffffff;
 
   /* Spacing scale (c5-prefixed to avoid Tailwind --spacing-* collision) */
   --c5-space-xs: 4px;
@@ -170,18 +170,18 @@
  * and the footer are intentionally left untouched so colored heros, buttons,
  * and CTAs render identically and stay on-brand. */
 .dark {
-  --color-background: hsl(6 22% 9%);
-  --color-foreground: hsl(38 61% 92%);
-  --color-card: hsl(4 21% 13%);
-  --color-card-foreground: hsl(38 61% 92%);
-  --color-popover: hsl(4 21% 13%);
-  --color-popover-foreground: hsl(38 61% 92%);
-  --color-muted: hsl(3 22% 17%);
-  --color-muted-foreground: hsl(37 62% 60%);
-  --color-border: hsl(5 21% 24%);
-  --color-input: hsl(5 21% 24%);
+  --color-background: hsl(0 0% 9%);
+  --color-foreground: hsl(0 0% 92%);
+  --color-card: hsl(0 0% 13%);
+  --color-card-foreground: hsl(0 0% 92%);
+  --color-popover: hsl(0 0% 13%);
+  --color-popover-foreground: hsl(0 0% 92%);
+  --color-muted: hsl(0 0% 17%);
+  --color-muted-foreground: hsl(0 0% 60%);
+  --color-border: hsl(0 0% 24%);
+  --color-input: hsl(0 0% 24%);
   /* Small action text re-corrected for the dark neutral surfaces. */
-  --color-action-text: #519a91;
-  --color-action-text-canvas: #519a91;
-  --color-action-text-tint: #509990;
+  --color-action-text: #809ead;
+  --color-action-text-canvas: #809ead;
+  --color-action-text-tint: #819fae;
 }
