@@ -30,7 +30,7 @@ Founded in 1996, Rehfeldt Group CPAs has spent over 25 years as a CPA firm in Br
 - [Specialty healthcare practices](/industries/healthcare), including chiropractors, dermatologists, med spas and weight loss clinics
 - [Real estate investors](/industries/real-estate)
 - [Service-based businesses](/industries/service-based-businesses)
-- [Trustees and estate representatives](/services/trusts-and-estates)
+- [Trustees and estate representatives](/services/trusts-and-estates), including fiduciaries and personal representatives
 
 <!-- block: service-cards | variant: 3-col -->
 ## Accounting, tax and advice handled in one place
