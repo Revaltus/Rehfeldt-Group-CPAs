@@ -1,4 +1,4 @@
-<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Lora:wght@400;500;700&display=swap · body-sha256:83f681226e1f1ff1eeea5fa50ee7e0c02c348a1aa6674286a56bc2438759e073 -->
+<!-- Fonts: https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@400;500;700&family=Public+Sans:wght@400;500;700&family=Lora:wght@400;500;700&display=swap · body-sha256:8b5e642bc471c96c5da8eccd5d97ebf5ce295fb03a4f8fd362d4996304ab29a9 -->
 ---
 version: alpha
 name: "Rehfeldt Group CPAs"
@@ -134,4 +134,4 @@ Button-primary is the action color with on-action text and pill (or roundness-sc
 
 ## Design direction
 
-The current look was set in the Design Studio: **Gold background with dark text on content-split sections**
+The current look was set in the Design Studio: **White background on content-split sections**
