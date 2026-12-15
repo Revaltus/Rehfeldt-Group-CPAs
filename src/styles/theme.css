@@ -8,7 +8,7 @@
   --color-primary-foreground: hsl(37 62% 96%);
   --color-secondary: hsl(31 49% 89%);
   --color-secondary-foreground: hsl(4 21% 14%);
-  --color-accent: hsl(40 64% 73%);
+  --color-accent: hsl(39 40% 63%);
   --color-accent-foreground: hsl(4 21% 14%);
   --color-background: hsl(37 62% 96%);
   --color-foreground: hsl(4 21% 14%);
@@ -41,7 +41,7 @@
   --color-primary-hex: #46282b;
   --color-near-black: #2b1d1c;
   --color-near-white: #fbf6ee;
-  --color-complementary: #e6c98f;
+  --color-complementary: #c6ac7a;
 
   /* Footer surface — intentionally dark in BOTH light and dark mode, so the
    * footer stays a consistent dark anchor instead of inverting under the
@@ -96,7 +96,7 @@
   --color-primary-foreground: hsl(37 62% 96%);
   --color-secondary: hsl(31 49% 89%);
   --color-secondary-foreground: hsl(4 21% 14%);
-  --color-accent: hsl(40 64% 73%);
+  --color-accent: hsl(39 40% 63%);
   --color-accent-foreground: hsl(4 21% 14%);
   --color-background: hsl(37 62% 96%);
   --color-foreground: hsl(4 21% 14%);
@@ -129,7 +129,7 @@
   --color-primary-hex: #46282b;
   --color-near-black: #2b1d1c;
   --color-near-white: #fbf6ee;
-  --color-complementary: #e6c98f;
+  --color-complementary: #c6ac7a;
 
   /* Footer surface — intentionally dark in BOTH light and dark mode, so the
    * footer stays a consistent dark anchor instead of inverting under the
