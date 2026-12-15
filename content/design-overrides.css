@@ -20,6 +20,8 @@
 
 
 
+
+
 }
 [data-component="topbar"] {
     border-bottom: 1px solid var(--color-complementary)
@@ -93,18 +95,6 @@
     background: var(--color-complementary)
 }
 /* /design-studio:hero */
-/* design-studio:content-split */
-[data-block="content-split"] {
-    background: var(--color-complementary);
-    color: var(--color-near-black)
-}
-[data-block="content-split"] h2,
-[data-block="content-split"] p,
-[data-block="content-split"] li,
-[data-block="content-split"] .t-kicker {
-    color: var(--color-near-black)
-}
-/* /design-studio:content-split */
 /* design-studio:service-cards */
 [data-block="service-cards"] {
     counter-reset: c5n
