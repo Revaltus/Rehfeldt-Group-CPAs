@@ -20,12 +20,12 @@
   --color-popover-foreground: hsl(4 21% 14%);
   --color-border: hsl(37 61% 90%);
   --color-input: hsl(37 61% 90%);
-  --color-ring: hsl(174 57% 27%);
+  --color-ring: hsl(200 22% 59%);
   --color-destructive: hsl(0 84% 60%);
   --color-destructive-foreground: hsl(37 62% 96%);
 
   /* Custom brand tokens — used directly by block components via var() */
-  --color-action: #1d6b63;
+  --color-action: #809ead;
   --color-action-foreground: #fbf6ee;
   /* Action colour for SMALL text, AA-corrected (lightness only) against the
    * rendered surfaces it sits on: -text on the canvas (background, muted,
@@ -33,11 +33,11 @@
    * in those sections (globals.css re-scopes -text there; -text-canvas keeps
    * the canvas value for light cards inside them). Each equals --color-action
    * when the raw colour already passes. */
-  --color-action-text: #1d6b63;
-  --color-action-text-canvas: #1d6b63;
-  --color-action-text-tint: #1d6b63;
-  --color-action-on-primary: #5ca59b;
-  --color-action-on-ink: #468f86;
+  --color-action-text: #577482;
+  --color-action-text-canvas: #577482;
+  --color-action-text-tint: #516d7b;
+  --color-action-on-primary: #809ead;
+  --color-action-on-ink: #809ead;
   --color-primary-hex: #46282b;
   --color-near-black: #2b1d1c;
   --color-near-white: #fbf6ee;
@@ -108,12 +108,12 @@
   --color-popover-foreground: hsl(4 21% 14%);
   --color-border: hsl(37 61% 90%);
   --color-input: hsl(37 61% 90%);
-  --color-ring: hsl(174 57% 27%);
+  --color-ring: hsl(200 22% 59%);
   --color-destructive: hsl(0 84% 60%);
   --color-destructive-foreground: hsl(37 62% 96%);
 
   /* Custom brand tokens */
-  --color-action: #1d6b63;
+  --color-action: #809ead;
   --color-action-foreground: #fbf6ee;
   /* Action colour for SMALL text, AA-corrected (lightness only) against the
    * rendered surfaces it sits on: -text on the canvas (background, muted,
@@ -121,11 +121,11 @@
    * in those sections (globals.css re-scopes -text there; -text-canvas keeps
    * the canvas value for light cards inside them). Each equals --color-action
    * when the raw colour already passes. */
-  --color-action-text: #1d6b63;
-  --color-action-text-canvas: #1d6b63;
-  --color-action-text-tint: #1d6b63;
-  --color-action-on-primary: #5ca59b;
-  --color-action-on-ink: #468f86;
+  --color-action-text: #577482;
+  --color-action-text-canvas: #577482;
+  --color-action-text-tint: #516d7b;
+  --color-action-on-primary: #809ead;
+  --color-action-on-ink: #809ead;
   --color-primary-hex: #46282b;
   --color-near-black: #2b1d1c;
   --color-near-white: #fbf6ee;
@@ -181,7 +181,7 @@
   --color-border: hsl(5 21% 24%);
   --color-input: hsl(5 21% 24%);
   /* Small action text re-corrected for the dark neutral surfaces. */
-  --color-action-text: #519a91;
-  --color-action-text-canvas: #519a91;
-  --color-action-text-tint: #509990;
+  --color-action-text: #809ead;
+  --color-action-text-canvas: #809ead;
+  --color-action-text-tint: #809ead;
 }
