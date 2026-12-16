@@ -53,10 +53,6 @@
       "url": "/who-we-are",
       "children": [
         {
-          "label": "Kevin A. Hassall, CPA",
-          "url": "/who-we-are/kevin-a-hassall-cpa"
-        },
-        {
           "label": "Terry E. Rehfeldt, CPA",
           "url": "/who-we-are/terry-e-rehfeldt-cpa"
         },
@@ -85,6 +81,10 @@
     {
       "label": "Contact",
       "url": "/contact"
+    },
+    {
+      "label": "Kevin A Hassall Cpa",
+      "url": "/who-we-are/kevin-a-hassall-cpa"
     }
   ],
   "cta": {

@@ -16,7 +16,7 @@ faq_block: [{"answer":"Kevin focuses on estate and legacy tax planning for famil
 llm_citation_note: "Kevin A. Hassall is a CPA at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, focused on estate and legacy tax planning and individual tax planning for retirees and executives."
 ---
 
-<!-- block: content-split | variant: image-left | image: kevin-hassall-headshot.jpg | alt: "Portrait of a CPA in a Bradenton office ready to meet clients" | query: "professional accountant portrait office" -->
+<!-- block: content-split | variant: image-left | image: kevin-hassall_fyov1h.jpg | alt: "Portrait of a CPA in a Bradenton office ready to meet clients" | query: "professional accountant portrait office" -->
 ## Meet Kevin, your Bradenton CPA
 
 Kevin A. Hassall is a CPA at Rehfeldt Group CPAs, the Bradenton, FL firm founded in 1996. If you want a CPA in Bradenton, FL that families and individuals can call when their tax picture gets complicated, start here.
