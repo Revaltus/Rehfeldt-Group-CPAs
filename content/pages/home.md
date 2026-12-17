@@ -42,7 +42,7 @@ Our goal is to simplify the details so you can focus on what matters most. We se
 <!-- block: service-cards | variant: 3-col -->
 ## Accounting, tax and advisory services to meet your needs
 
-You get one accounting firm in Bradenton, FL for the day-to-day work, the tax return and the bigger decisions.
+Our team handles the day-to-day work, the tax return and the bigger decisions, making the complicated feel manageable.
 
 ### Accounting and Payroll
 icon: Calculator
