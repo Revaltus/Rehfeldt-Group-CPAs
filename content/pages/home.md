@@ -24,7 +24,7 @@ llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1
 <!-- block: content-split | variant: image-right | image: cpa-client-consultation.jpg | alt: "Accountant reviewing practice financial reports with a client at a desk" | query: "accountant reviewing reports with client" -->
 ## A Bradenton, FL CPA firm built around how your work runs
 
-Founded in 1996, Rehfeldt Group CPAs has spent over 25 years as a CPA firm in Bradenton, FL, with a focus on Sarasota and Bradenton. We tailor our accounting and tax advice to these clients:
+We serve a wide range of businesses and offer specialized expertise to clients in these niches:
 
 - [Dentists and specialty dentists](/industries/dentists)
 - [Specialty healthcare practices](/industries/healthcare), including chiropractors, dermatologists, med spas and weight loss clinics
