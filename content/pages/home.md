@@ -21,6 +21,9 @@ faq_block: [{"answer":"Rehfeldt Group CPAs handles day-to-day accounting and pay
 llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 serving dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees, with fixed monthly fee services, year-round tax support and a secure online platform."
 ---
 
+<!-- block: intro-text | variant: centered -->
+## Trustworthy accounting, tax and advisory support
+
 <!-- block: content-split | variant: image-right | image: cpa-client-consultation.jpg | alt: "Accountant reviewing practice financial reports with a client at a desk" | query: "accountant reviewing reports with client" -->
 ## Trustworthy accounting, tax and advisory support 
 
