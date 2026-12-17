@@ -35,7 +35,7 @@ Our goal is to simplify the details so you can focus on what matters most. We se
 
 - [Dentists and specialty dentists](/industries/dentists), including endodontists, orthodontists and oral surgeons
 - [Specialty healthcare practices](/industries/healthcare), including chiropractors, dermatologists, med spas and weight loss clinics
-- [Real estate investors](/industries/real-estate), including property buyers, financers, improvers, managers or funders
+- [Real estate investors](/industries/real-estate), including property buyers, financers, improvers, managers and funders
 - [Service-based businesses](/industries/service-based-businesses), including daycare, landscaping and pressure washing businesses
 - [Estates and trusts](/services/trusts-and-estates), including executors, trustees, fiduciaries and personal representatives
 
