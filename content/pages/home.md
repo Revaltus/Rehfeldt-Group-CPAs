@@ -40,7 +40,7 @@ Our goal is to simplify the details so you can focus on what matters most. We se
 - [Estates and trusts](/services/trusts-and-estates), including executors, trustees, fiduciaries and personal representatives
 
 <!-- block: service-cards | variant: 3-col -->
-## Accounting, tax and advisory support that meets your needs
+## Accounting, tax and advisory support to meet your needs
 
 You get one accounting firm in Bradenton, FL for the day-to-day work, the tax return and the bigger decisions.
 
