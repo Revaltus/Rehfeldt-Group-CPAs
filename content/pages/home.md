@@ -73,7 +73,7 @@ Estate, trust and tax support for executors, trustees, fiduciaries and families.
 [See trust and estate services](/services/trusts-and-estates)
 
 <!-- block: stats-bar | variant: 3-up -->
-## A Bradenton firm since 1996
+## Dependability since 1996
 
 - **1996** Year Rehfeldt Group CPAs was founded
 - **25+** Years of experience guiding people through their financial lives
