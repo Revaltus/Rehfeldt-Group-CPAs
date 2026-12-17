@@ -22,7 +22,7 @@ llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Trustworthy accounting, tax and advisory support
+## Tax and accounting support you can trust
 
 With years of experience, practical knowledge, and a thoughtful approach, our team at Rehfeldt Group CPAs takes the time to understand your needs, answer your questions, and help you find a clear path forward. We know that behind every business, financial decision, and personal goal is a person who deserves to feel heard, understood, and supported.
 
