@@ -12,7 +12,7 @@ hero_variant: "statement"
 hero_eyebrow: "Bradenton, FL · Since 1996"
 hero_image: "bradenton-cpa-client-meeting.jpg"
 hero_image_alt: "Accountant and client reviewing financial documents together in a bright professional office"
-hero_subhead: "Hand off the accounting, tax and estate paperwork, and get straight answers from CPAs who know your industry"
+hero_subhead: "Professional tax and accounting guidance for a clear path forward"
 hero_headline: "A Bradenton, FL CPA firm built around how your work runs"
 answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 with over 25 years of experience. It provides accounting and payroll, business and personal tax, advisory and trust and estate services for dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees. Services are bundled for a fixed monthly fee, with year-round tax support and a secure online platform."
 eeat_signals: ["Founded in 1996, with over 25 years of experience","Terry E. Rehfeldt, CPA","Kevin A. Hassall, CPA","Rebecca S. Hodge, CPA","Tyler Nguyen, CPA","Shulanda Coger, EA (Enrolled Agent)","AICPA affiliation","Recurring sponsor of the Panther Press school newsletter","Serves Bradenton, Sarasota, Lakewood Ranch and St. Petersburg, plus Florida statewide and nationwide clients"]
