@@ -72,12 +72,12 @@ Estate, trust and tax support for executors, trustees, fiduciaries and families.
 
 [See trust and estate services](/services/trusts-and-estates)
 
-<!-- block: content-prose -->
-## Local since 1996, from Bradenton to St. Petersburg
+<!-- block: stats-bar | variant: 3-up -->
+## A Bradenton firm since 1996
 
-We work first with clients in Bradenton, Sarasota, Lakewood Ranch and St. Petersburg. We also serve clients across Florida and nationwide. Closer to home, we are a recurring sponsor of the Panther Press school newsletter.
-
-Your CPAs are Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge and Tyler Nguyen, along with Shulanda Coger, EA. [Meet the team](/who-we-are).
+- **1996** Year Rehfeldt Group CPAs was founded
+- **25+** Years of experience guiding people through their financial lives
+- **4 CPAs and 1 EA** On the credentialed team
 
 <!-- TODO: add partner and CPA bylines, credentials and headshots here once confirmed team details are supplied -->
 
