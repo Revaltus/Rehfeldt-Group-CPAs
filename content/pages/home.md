@@ -24,16 +24,20 @@ llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1
 <!-- block: intro-text | variant: centered -->
 ## Trustworthy accounting, tax and advisory support
 
+With years of experience, practical knowledge, and a thoughtful approach, our team at Rehfeldt Group CPAs takes the time to understand your needs, answer your questions, and help you find a clear path forward. We know that behind every business, financial decision, and personal goal is a person who deserves to feel heard, understood, and supported.
+
+You don't have to navigate every challenge on your own. The right team can make all the difference. We're here to get to know you and be a dependable resource for accounting, tax and advice whenever you need us.
+
 <!-- block: content-split | variant: image-right | image: cpa-client-consultation.jpg | alt: "Accountant reviewing practice financial reports with a client at a desk" | query: "accountant reviewing reports with client" -->
-## Trustworthy accounting, tax and advisory support 
+## Experience that makes a difference
 
-We serve a wide range of businesses and offer specialized expertise to clients in these niches:
+Our goal is to simplify the details so you can focus on what matters most. We serve a wide range of businesses and offer specialized expertise to clients in these niches:
 
-- [Dentists and specialty dentists](/industries/dentists)
+- [Dentists and specialty dentists](/industries/dentists), including endodontists, orthodontists and oral surgeons
 - [Specialty healthcare practices](/industries/healthcare), including chiropractors, dermatologists, med spas and weight loss clinics
-- [Real estate investors](/industries/real-estate)
-- [Service-based businesses](/industries/service-based-businesses)
-- [Trustees and estate representatives](/services/trusts-and-estates), including fiduciaries and personal representatives
+- [Real estate investors](/industries/real-estate), including property buyers, financers, improvers, managers or funders
+- [Service-based businesses](/industries/service-based-businesses), including daycare, landscaping and pressure washing businesses
+- [Estates and trusts](/services/trusts-and-estates), including executors, trustees, fiduciaries and personal representatives
 
 <!-- block: service-cards | variant: 3-col -->
 ## Accounting, tax and advice handled in one place
@@ -43,28 +47,28 @@ You get one accounting firm in Bradenton, FL for the day-to-day work, the tax re
 ### Accounting and Payroll
 icon: Calculator
 
-Account reconciliation, QuickBooks transaction categorizing and real-time access to your financial reports, all on a secure online platform. It runs on a fixed monthly fee, so there are no surprise hourly bills.
+Account reconciliation, QuickBooks transaction categorizing and online access to your financial reports, all on a secure platform.
 
 [See accounting services](/services/accounting)
 
 ### Business and Personal Tax
 icon: FileCheck
 
-Business tax preparation and personal tax preparation, filed electronically, with tax support available year-round. Planning happens before the deadline, not after.
+Business tax preparation and personal tax preparation with year-round support for optimal planning and strategy.
 
 [See tax services](/services/tax)
 
 ### Advisory Services
 icon: Lightbulb
 
-Entity type analysis, accounting system setup and retirement plan analysis. You also get CFO-style guidance at a fraction of the cost.
+Entity type analysis for maximum tax savings, accounting system setup and retirement plan analysis.
 
 [See advisory services](/services/advisory)
 
-### Trust & Estate Planning Services
+### Estate and Trust Services
 icon: Scale
 
-Estate, trust and gift tax support for trustees and families. Details are in the next section.
+Estate, trust and tax support for executors, trustees, fiduciaries and families.
 
 [See trust and estate services](/services/trusts-and-estates)
 
