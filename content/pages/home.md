@@ -2,7 +2,7 @@
 title: "Home | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
 url: "/"
 meta_title: "CPA Firm Bradenton FL | Rehfeldt Group CPAs | Since 1996"
-meta_description: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996. Accounting, tax, advisory and trust services for dentists, healthcare practices and investors."
+meta_description: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996. Accounting, tax, advisory services for dentists, healthcare practices, service-based businesses, real estate investors, and estates and trusts."
 target_keyword: "CPA firm Bradenton FL"
 secondary_keywords: ["accounting firm Bradenton FL","business tax preparation Bradenton FL","personal tax preparation Bradenton FL","CPA for dentists Bradenton FL","healthcare CPA firm Bradenton FL","trust and estate CPA Bradenton FL","estate planning accountant Bradenton FL","real estate investor CPA Bradenton FL","small business accountant Bradenton FL","business advisory services Bradenton FL","outsourced accounting Manatee County FL","tax accountant near me Bradenton"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/"
