@@ -109,9 +109,9 @@ A: Yes. Tax support is available year-round, not only from January to April. Bus
 A: Shulanda Coger, EA, is an Enrolled Agent at the firm, a federally authorized tax practitioner who can represent taxpayers before the IRS. Reach out as soon as a notice arrives, since notices carry response deadlines. The team can review it with you and explain your options before you reply.
 
 <!-- block: cta-banner | variant: image-bg | image: bradenton-cpa-handshake.jpg | alt: "CPA shaking hands with a client after a consultation in a bright office" | query: "CPA handshake client office meeting" -->
-## Talk with a CPA who makes it simple
+## Knowledge and experience you can count on
 
-Hand off the paperwork and the deadlines, and keep your attention on your practice, your properties or your family. Prefer to look around first? Browse our [services overview](/services).
+Do you want to work with a team who will listen to understand and offer practical solutions you can trust? We'd welcome the opportunity to discuss your needs.
 
 [Schedule a conversation](/contact)
 
