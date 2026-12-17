@@ -72,18 +72,6 @@ Estate, trust and tax support for executors, trustees, fiduciaries and families.
 
 [See trust and estate services](/services/trusts-and-estates)
 
-<!-- block: content-split | variant: image-left | image: trustee-estate-review.jpg | alt: "Advisor reviewing estate paperwork with an older couple at a table" | query: "estate planning advisor meeting couple" -->
-## How do Trust & Estate Planning Services help trustees and families?
-
-If you are acting as a fiduciary, you do not have to work out the tax side alone. Our trust and estate CPA team in Bradenton, FL helps with:
-
-- Estate, trust and gift tax return preparation
-- Estate tax projections and review
-- Revocable trusts and wills review
-- Trustee and personal representative assistance
-
-Looking for an estate planning accountant in Bradenton, FL? [Start with the Trust & Estate Planning Services page](/services/trusts-and-estates).
-
 <!-- block: content-prose -->
 ## Local since 1996, from Bradenton to St. Petersburg
 
