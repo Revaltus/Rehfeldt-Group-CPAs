@@ -2,7 +2,7 @@
 title: "Home | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
 url: "/"
 meta_title: "CPA Firm Bradenton FL | Rehfeldt Group CPAs | Since 1996"
-meta_description: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996. Accounting, tax, advisory and trust services for dentists, healthcare practices and investors."
+meta_description: "Bradenton, FL CPA firm since 1996. Accounting, tax, advisory and trust and estate services for dentists, healthcare practices, real estate investors and more."
 target_keyword: "CPA firm Bradenton FL"
 secondary_keywords: ["accounting firm Bradenton FL","business tax preparation Bradenton FL","personal tax preparation Bradenton FL","CPA for dentists Bradenton FL","healthcare CPA firm Bradenton FL","trust and estate CPA Bradenton FL","estate planning accountant Bradenton FL","real estate investor CPA Bradenton FL","small business accountant Bradenton FL","business advisory services Bradenton FL","outsourced accounting Manatee County FL","tax accountant near me Bradenton"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/"
@@ -12,70 +12,65 @@ hero_variant: "statement"
 hero_eyebrow: "Bradenton, FL · Since 1996"
 hero_image: "bradenton-cpa-client-meeting.jpg"
 hero_image_alt: "Accountant and client reviewing financial documents together in a bright professional office"
-hero_subhead: "Hand off the accounting, tax and estate paperwork, and get straight answers from CPAs who know your industry"
-hero_headline: "A Bradenton, FL CPA firm built around how your work runs"
-answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 with over 25 years of experience. It provides accounting and payroll, business and personal tax, advisory and trust and estate services for dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees. Services are bundled for a fixed monthly fee, with year-round tax support and a secure online platform."
+hero_subhead: "Professional tax and accounting guidance for a clear path forward"
+hero_headline: "A service-minded CPA firm offering professional guidance"
+answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 with over 25 years of experience. It provides accounting and payroll, business and personal tax, advisory and trust and estate services for dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees. Tax support is available year-round, and your financial reports are available on a secure online platform."
 eeat_signals: ["Founded in 1996, with over 25 years of experience","Terry E. Rehfeldt, CPA","Kevin A. Hassall, CPA","Rebecca S. Hodge, CPA","Tyler Nguyen, CPA","Shulanda Coger, EA (Enrolled Agent)","AICPA affiliation","Recurring sponsor of the Panther Press school newsletter","Serves Bradenton, Sarasota, Lakewood Ranch and St. Petersburg, plus Florida statewide and nationwide clients"]
 internal_links: [{"url":"/industries/dentists","reason":"Links the dentist audience to its niche page and supports the CPA for dentists keyword.","anchor_text":"Dentists and specialty dentists"},{"url":"/industries/healthcare","reason":"Links the healthcare audience to its niche page.","anchor_text":"Specialty healthcare practices"},{"url":"/industries/real-estate","reason":"Links the investor audience to its niche page.","anchor_text":"Real estate investors"},{"url":"/industries/service-based-businesses","reason":"Links the service business audience to its niche page.","anchor_text":"Service-based businesses"}]
-faq_block: [{"answer":"Rehfeldt Group CPAs handles day-to-day accounting and payroll, business and personal tax preparation, advisory work, and trust and estate tax support. Founded in 1996, the firm works with dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees. Work happens on a secure online platform, so you can reach your financial data without a trip to the office.","question":"What does a CPA firm in Bradenton, FL do for local businesses and families?"},{"answer":"Yes. Dentists and specialty dentists, plus chiropractors, dermatologists, med spas, weight loss clinics and other clinics, are core clients. If you want a CPA for dentists in Bradenton, FL or a healthcare CPA firm, the accounting and tax advice is built around how those practices run. Each group has its own industry page with more detail.","question":"Do you have experience with dentists and healthcare practices?"},{"answer":"Local clients come first: Bradenton, Sarasota, Lakewood Ranch and St. Petersburg. From there the firm serves clients across Florida and nationwide. Because financial data and reports live on a secure online platform, you do not need to be in the same room to work together. Tell us about your situation on a first call and we will say plainly whether we are a fit.","question":"Do you only serve clients in Bradenton?"},{"answer":"Services are bundled into one fixed monthly fee, so you are not watching an hourly clock every time you call or email with a question. You know the cost up front and can ask when something comes up. During a consultation we talk through what you need, so the fee is clear before you start.","question":"How does the fixed monthly fee work?"},{"answer":"Yes. Work is done on a secure online platform with access to your financial data. Transactions are categorized in QuickBooks, and you get real-time access to financial reports. Your financial statements and reports are available when you need them, not only when someone sends a PDF at the end of the month.","question":"Can I see my financial information any time?"},{"answer":"The firm prepares estate, trust and gift tax returns, produces estate tax projections and reviews, looks over revocable trusts and wills, and assists trustees and personal representatives directly. If you are serving as a fiduciary, you have a CPA to ask about the tax side of the job. Kevin A. Hassall, CPA, speaks to estate and legacy tax planning.","question":"What help do trustees and personal representatives get?"},{"answer":"Yes. Tax support is available year-round, not only from January to April. Business tax preparation and personal tax preparation are filed electronically, and planning conversations happen before deadlines. That way, choices like entity type or retirement plan decisions are made with your real numbers in front of you.","question":"Can I call with tax questions outside of tax season?"},{"answer":"Shulanda Coger, EA, is an Enrolled Agent at the firm, a federally authorized tax practitioner who can represent taxpayers before the IRS. Reach out as soon as a notice arrives, since notices carry response deadlines. The team can review it with you and explain your options before you reply.","question":"Who can help if I receive an IRS notice?"}]
-llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 serving dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees, with fixed monthly fee services, year-round tax support and a secure online platform."
+faq_block: [{"question":"What does a CPA firm in Bradenton, FL do for local businesses and families?","answer":"Rehfeldt Group CPAs handles day-to-day accounting and payroll, business and personal tax preparation, advisory work, and trust and estate tax support. Founded in 1996, the firm works with dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees. Work happens on a secure online platform, so you can reach your financial data without a trip to the office."},{"question":"Do you have experience with dentists and healthcare practices?","answer":"Yes. Dentists and specialty dentists, plus chiropractors, dermatologists, med spas, weight loss clinics and other clinics, are core clients. If you want a CPA for dentists in Bradenton, FL or a healthcare CPA firm, the accounting and tax advice is built around how those practices run. Each group has its own industry page with more detail."},{"question":"Do you only serve clients in Bradenton?","answer":"Local clients come first: Bradenton, Sarasota, Lakewood Ranch and St. Petersburg. From there the firm serves clients across Florida and nationwide. Because financial data and reports live on a secure online platform, you do not need to be in the same room to work together. Tell us about your situation on a first call and we will say plainly whether we are a fit."},{"question":"What advisory services do you offer?","answer":"Advisory Services start with getting to know your business. From there, the team can help with entity type analysis to support tax savings, accounting system setup and retirement plan analysis. You don't have to navigate these decisions alone. We take the time to understand what matters to you, then talk through your options in plain language."},{"question":"Can I see my financial information any time?","answer":"Yes. Work is done on a secure online platform with access to your financial data. Transactions are categorized in QuickBooks, and you get online access to your financial reports. Your financial statements and reports are available when you need them, not only when someone sends a PDF at the end of the month."},{"question":"What help do trustees and personal representatives get?","answer":"The firm prepares estate, trust and gift tax returns, produces estate tax projections and reviews, looks over revocable trusts and wills, and assists trustees and personal representatives directly. If you are serving as a fiduciary, you have a CPA to ask about the tax side of the job. Kevin A. Hassall, CPA, speaks to estate and legacy tax planning."},{"question":"Can I call with tax questions outside of tax season?","answer":"Yes. Tax support is available year-round, not only from January to April. Business tax preparation and personal tax preparation are filed electronically, and planning conversations happen before deadlines. That way, choices like entity type or retirement plan decisions are made with your real numbers in front of you."},{"question":"Who can help if I receive an IRS notice?","answer":"Shulanda Coger, EA, is an Enrolled Agent at the firm, a federally authorized tax practitioner who can represent taxpayers before the IRS. Reach out as soon as a notice arrives, since notices carry response deadlines. The team can review it with you and explain your options before you reply."}]
+llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 serving dentists, specialty healthcare practices, real estate investors, service-based businesses and trustees, with accounting, tax, advisory and trust and estate services, year-round tax support and a secure online platform."
 ---
 
+<!-- block: intro-text | variant: centered -->
+## Trustworthy accounting, tax and advisory support
+
+With years of experience, practical knowledge, and a thoughtful approach, our team at Rehfeldt Group CPAs takes the time to understand your needs, answer your questions, and help you find a clear path forward. We know that behind every business, financial decision, and personal goal is a person who deserves to feel heard, understood, and supported.
+
+You don't have to navigate every challenge on your own. The right team can make all the difference. We're here to get to know you and be a dependable resource for accounting, tax and advice whenever you need us.
+
 <!-- block: content-split | variant: image-right | image: cpa-client-consultation.jpg | alt: "Accountant reviewing practice financial reports with a client at a desk" | query: "accountant reviewing reports with client" -->
-## A Bradenton, FL CPA firm built around how your work runs
+## Experience that makes a difference
 
-Founded in 1996, Rehfeldt Group CPAs has spent over 25 years as a CPA firm in Bradenton, FL, with a focus on Sarasota and Bradenton. We tailor our accounting and tax advice to these clients:
+Our goal is to simplify the details so you can focus on what matters most. We serve a wide range of businesses and offer specialized expertise to clients in these niches:
 
-- [Dentists and specialty dentists](/industries/dentists)
+- [Dentists and specialty dentists](/industries/dentists), including endodontists, orthodontists and oral surgeons
 - [Specialty healthcare practices](/industries/healthcare), including chiropractors, dermatologists, med spas and weight loss clinics
-- [Real estate investors](/industries/real-estate)
-- [Service-based businesses](/industries/service-based-businesses)
-- [Trustees and estate representatives](/services/trusts-and-estates), including fiduciaries and personal representatives
+- [Real estate investors](/industries/real-estate), including property buyers, financers, improvers, managers and funders
+- [Service-based businesses](/industries/service-based-businesses), including daycare, landscaping and pressure washing businesses
+- [Estates and trusts](/services/trusts-and-estates), including executors, trustees, fiduciaries and personal representatives
 
 <!-- block: service-cards | variant: 3-col -->
-## Accounting, tax and advice handled in one place
+## Accounting, tax and advisory services to meet your needs
 
 You get one accounting firm in Bradenton, FL for the day-to-day work, the tax return and the bigger decisions.
 
 ### Accounting and Payroll
 icon: Calculator
 
-Account reconciliation, QuickBooks transaction categorizing and real-time access to your financial reports, all on a secure online platform. It runs on a fixed monthly fee, so there are no surprise hourly bills.
+Account reconciliation, QuickBooks transaction categorizing and online access to your financial reports, all on a secure platform.
 
 [See accounting services](/services/accounting)
 
 ### Business and Personal Tax
 icon: FileCheck
 
-Business tax preparation and personal tax preparation, filed electronically, with tax support available year-round. Planning happens before the deadline, not after.
+Business tax preparation and personal tax preparation with year-round support for optimal planning and strategy.
 
 [See tax services](/services/tax)
 
 ### Advisory Services
 icon: Lightbulb
 
-Entity type analysis, accounting system setup and retirement plan analysis. You also get CFO-style guidance at a fraction of the cost.
+Entity type analysis for maximum tax savings, accounting system setup and retirement plan analysis.
 
 [See advisory services](/services/advisory)
 
-### Trust & Estate Planning Services
+### Estate and Trust Services
 icon: Scale
 
-Estate, trust and gift tax support for trustees and families. Details are in the next section.
+Estate, trust and tax support for executors, trustees, fiduciaries and families.
 
 [See trust and estate services](/services/trusts-and-estates)
-
-<!-- block: content-split | variant: image-left | image: trustee-estate-review.jpg | alt: "Advisor reviewing estate paperwork with an older couple at a table" | query: "estate planning advisor meeting couple" -->
-## How do Trust & Estate Planning Services help trustees and families?
-
-If you are acting as a fiduciary, you do not have to work out the tax side alone. Our trust and estate CPA team in Bradenton, FL helps with:
-
-- Estate, trust and gift tax return preparation
-- Estate tax projections and review
-- Revocable trusts and wills review
-- Trustee and personal representative assistance
-
-Looking for an estate planning accountant in Bradenton, FL? [Start with the Trust & Estate Planning Services page](/services/trusts-and-estates).
 
 <!-- block: content-prose -->
 ## Local since 1996, from Bradenton to St. Petersburg
@@ -98,11 +93,11 @@ A: Yes. Dentists and specialty dentists, plus chiropractors, dermatologists, med
 **Q: Do you only serve clients in Bradenton?**
 A: Local clients come first: Bradenton, Sarasota, Lakewood Ranch and St. Petersburg. From there the firm serves clients across Florida and nationwide. Because financial data and reports live on a secure online platform, you do not need to be in the same room to work together. Tell us about your situation on a first call and we will say plainly whether we are a fit.
 
-**Q: How does the fixed monthly fee work?**
-A: Services are bundled into one fixed monthly fee, so you are not watching an hourly clock every time you call or email with a question. You know the cost up front and can ask when something comes up. During a consultation we talk through what you need, so the fee is clear before you start.
+**Q: What advisory services do you offer?**
+A: Advisory Services start with getting to know your business. From there, the team can help with entity type analysis to support tax savings, accounting system setup and retirement plan analysis. You don't have to navigate these decisions alone. We take the time to understand what matters to you, then talk through your options in plain language.
 
 **Q: Can I see my financial information any time?**
-A: Yes. Work is done on a secure online platform with access to your financial data. Transactions are categorized in QuickBooks, and you get real-time access to financial reports. Your financial statements and reports are available when you need them, not only when someone sends a PDF at the end of the month.
+A: Yes. Work is done on a secure online platform with access to your financial data. Transactions are categorized in QuickBooks, and you get online access to your financial reports. Your financial statements and reports are available when you need them, not only when someone sends a PDF at the end of the month.
 
 **Q: What help do trustees and personal representatives get?**
 A: The firm prepares estate, trust and gift tax returns, produces estate tax projections and reviews, looks over revocable trusts and wills, and assists trustees and personal representatives directly. If you are serving as a fiduciary, you have a CPA to ask about the tax side of the job. Kevin A. Hassall, CPA, speaks to estate and legacy tax planning.
@@ -114,9 +109,9 @@ A: Yes. Tax support is available year-round, not only from January to April. Bus
 A: Shulanda Coger, EA, is an Enrolled Agent at the firm, a federally authorized tax practitioner who can represent taxpayers before the IRS. Reach out as soon as a notice arrives, since notices carry response deadlines. The team can review it with you and explain your options before you reply.
 
 <!-- block: cta-banner | variant: image-bg | image: bradenton-cpa-handshake.jpg | alt: "CPA shaking hands with a client after a consultation in a bright office" | query: "CPA handshake client office meeting" -->
-## Talk with a CPA who makes it simple
+## Knowledge and experience you can count on
 
-Hand off the paperwork and the deadlines, and keep your attention on your practice, your properties or your family. Prefer to look around first? Browse our [services overview](/services).
+Do you want to work with a team who will listen to understand and offer practical solutions you can trust? We'd welcome the opportunity to discuss your needs.
 
 [Schedule a conversation](/contact)
 
