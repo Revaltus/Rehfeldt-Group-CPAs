@@ -91,7 +91,7 @@ A: Bring the trust or will if you have it, the date of death or trust start date
 
 You don't have to learn fiduciary tax rules on the fly. Tell us what you're handling, and we'll lay out the tax work and what comes next.
 
-[Book a trust and estate review](/contact)
+[Schedule time with our team](/contact)
 
 
 ---
