@@ -47,12 +47,14 @@ Thoughtful guidance and expertise every step of the way, including:
 - Quarterly business consulting: someone you can turn to for answers about what the numbers are saying
 - A secure online platform where you can see your financial data any time
 
-<!-- block: stats-bar | variant: 3-up -->
-## A Bradenton firm you can count on since 1996
+<!-- block: industry-cards | variant: 3-col -->
+## Industries we serve
 
-- **1996** Year Rehfeldt Group CPAs was founded
-- **25+** Years of experience guiding people through their financial lives
-- **4 CPAs and 1 EA** On the credentialed team
+- **[Healthcare Professionals](/industries/healthcare)** Accounting and payroll for chiropractors, dermatologists, med spas, weight loss clinics and other specialty practices.
+- **[Dentists & Specialty Dentists](/industries/dentists)** Clear financial statements and dependable payroll for general and specialty dental practices.
+- **[Service-based Businesses](/industries/service-based-businesses)** Accounting and payroll handled for you, so you can focus on your clients.
+- **Real Estate Investors** Accounting and tax support that gives you a clear view of what each property earns.
+- **Trusts & Estates** Fiduciary-minded support for trustees and estate representatives, with someone you can turn to for answers.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting and Payroll
