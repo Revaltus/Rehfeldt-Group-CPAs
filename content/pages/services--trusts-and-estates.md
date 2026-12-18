@@ -58,21 +58,6 @@ From first question to filed return, our team supports estate and trust represen
 
 [Kevin A. Hassall, CPA](/who-we-are/kevin-a-hassall-cpa) brings estate and legacy tax planning experience to families with multi-generational wealth transfer questions.
 
-<!-- block: process-steps | variant: vertical -->
-## How does working with us on a trust or estate get started?
-
-### Tell us where things stand
-A short call to learn what you've been named, what's been filed and what's coming due.
-
-### Share records securely
-You upload the trust, will, statements and prior returns to our secure online platform. If something is missing, we tell you.
-
-### We project and prepare
-We model what the estate may owe, then prepare and electronically file the required returns.
-
-### Stay covered through the year
-Questions come up after filing. Year-round [tax support](/services/tax) means you can ask them.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Trust & Estate Planning
 
