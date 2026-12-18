@@ -2,7 +2,7 @@
 title: "Accounting and Payroll  | Rehfeldt Group CPAs"
 url: "/services/accounting"
 meta_title: "Accounting and Payroll Services in Bradenton, FL | Rehfeldt"
-meta_description: "Let us carry your accounting and payroll. Caring, fixed-fee help in Bradenton, FL for dentists, healthcare and service businesses. Request your quote."
+meta_description: "Let us carry your accounting and payroll. Service-minded CPA firm in Bradenton, FL for dentists, healthcare, real estate investors, service-based businesses, and estates and trusts."
 target_keyword: "accounting and payroll services Bradenton FL"
 secondary_keywords: ["CPA firm Bradenton FL","payroll services for small business Bradenton","outsourced accounting services Bradenton","small business accountant Bradenton FL","payroll processing Manatee County FL","accounting firm for dentists Bradenton FL","healthcare practice accounting and payroll Sarasota Bradenton","service business accountant Lakewood Ranch FL"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/services/accounting"
@@ -11,7 +11,7 @@ hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "accounting-payroll-review.jpg"
 hero_image_alt: "Accountant and small business owner reviewing financial reports together at a desk"
-hero_subhead: "Reconciled accounts, on-time payroll and clear financial statements for one fixed monthly fee, handled with care so you can breathe easier"
+hero_subhead: "Reconciled accounts, on-time payroll and clear financial statements, handled with thoughtful expertise so you can breathe easier"
 hero_headline: "Accounting and payroll support you can count on"
 answer_block: "Rehfeldt Group CPAs provides accounting and payroll services in Bradenton, FL, handled with care for one fixed monthly fee so you can focus on what matters to you. That covers account reconciliation, transactions categorized in QuickBooks, financial statements, payroll processing, tax planning and preparation, and quarterly business consulting. Clients see their financial data any time on a secure online platform."
 eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch","Credentialed team of four CPAs (Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge, Tyler Nguyen) and one Enrolled Agent (Shulanda Coger)","AICPA affiliation listed by the firm","Dental practices are a core client group, alongside specialty healthcare practices, service-based businesses and real estate investors","Work is done on a secure online platform with access to financial data, and tax support is available year-round"]
