@@ -1,8 +1,8 @@
 ---
 title: "Business and Personal Tax Services in Bradenton, FL | Rehfeldt Group CPAs"
 url: "/services/tax"
-meta_title: "Business Tax Preparation Services Bradenton, FL | Rehfeldt CPAs"
-meta_description: "Tax preparation and year-round tax planning in Bradenton, FL for dentists, healthcare professionals, real estate investors and families."
+meta_title: "Business and Personal Tax Services Bradenton, FL | Rehfeldt CPAs"
+meta_description: "Tax preparation and year-round tax planning in Bradenton, FL for dentists, healthcare professionals, business owners, real estate investors and families."
 target_keyword: "tax preparation services Bradenton FL"
 secondary_keywords: ["CPA for dentists Bradenton FL","accountant for healthcare professionals Bradenton","CPA for small service businesses near Bradenton","real estate investor tax CPA Bradenton","S corporation tax preparation Bradenton","personal tax preparation Bradenton FL","quarterly estimated tax help Bradenton FL","trust tax preparation Bradenton FL"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/services/tax"
