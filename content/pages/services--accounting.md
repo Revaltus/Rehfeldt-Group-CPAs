@@ -28,13 +28,12 @@ Running a practice or a business can be a lot. At Rehfeldt Group CPAs, we take t
 <!-- block: checklist-section | variant: standalone -->
 ## What can we take off your plate?
 
-If the paperwork has been keeping you up at night, you're not alone. Here is how outsourced accounting services in Bradenton feel when the work really leaves your desk:
+If the paperwork has been keeping you up at night, you're not alone. Here is how our accounting and payroll services work when the tasks really leave your desk:
 
 - **Accounts that never quite reconcile.** We reconcile your accounts every month, so your balances match the bank and card statements and you can stop second-guessing them.
 - **Transactions stacking up in QuickBooks.** We classify transactions and track expenses daily, so nothing piles up and nothing gets forgotten.
-- **Waiting on numbers.** You have real-time access to financial reports, so you can see where you stand whenever you want, with no email required.
+- **Waiting on numbers.** You have online access to financial reports, so you can see where you stand whenever you want.
 - **Payroll deadlines.** Our team runs your payroll, so the people who count on you get paid correctly and on time, and the deadlines are ours to watch.
-- **Surprise hourly bills.** One fixed monthly fee covers the work, so you can call with a question without wondering what it will cost.
 
 <!-- block: checklist-section | variant: with-image-left | image: monthly-accounting-review.jpg | alt: "Accountant and business owner reviewing monthly financial reports together on a laptop" | query: "accountant business owner reviewing financial reports" -->
 ## What will you have by your side every month?
