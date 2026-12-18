@@ -36,7 +36,7 @@ If the paperwork has been keeping you up at night, it may be time to let us help
 - **Payroll deadlines.** Our team runs your payroll, so the people who count on you get paid correctly and on time, and the deadlines are ours to watch.
 
 <!-- block: checklist-section | variant: with-image-left | image: monthly-accounting-review.jpg | alt: "Accountant and business owner reviewing monthly financial reports together on a laptop" | query: "accountant business owner reviewing financial reports" -->
-## What will you have by your side every month?
+## What we provide every month
 
 Thoughtful guidance and expertise every step of the way, including:
 
