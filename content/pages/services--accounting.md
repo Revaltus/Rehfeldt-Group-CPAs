@@ -11,7 +11,7 @@ hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "accounting-payroll-review.jpg"
 hero_image_alt: "Accountant and small business owner reviewing financial reports together at a desk"
-hero_subhead: "Reconciled accounts, on-time payroll and clear financial statements for one fixed monthly fee, with no surprise bills"
+hero_subhead: "Reconciled accounts, on-time payroll and clear financial statements for one fixed monthly fee, handled with care so you can breathe easier"
 hero_headline: "Your books and payroll, handled"
 answer_block: "Rehfeldt Group CPAs provides accounting and payroll services in Bradenton, FL for one fixed monthly fee. That covers account reconciliation, transactions categorized in QuickBooks, financial statements, payroll processing, tax planning and preparation, and quarterly business consulting. Clients see their financial data any time on a secure online platform."
 eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch","Credentialed team of four CPAs (Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge, Tyler Nguyen) and one Enrolled Agent (Shulanda Coger)","AICPA affiliation listed by the firm","Dental practices are a core client group, alongside specialty healthcare practices, service-based businesses and real estate investors","Work is done on a secure online platform with access to financial data, and tax support is available year-round"]
@@ -23,52 +23,54 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 <!-- block: intro-text | variant: centered -->
 ## Your books and payroll, handled
 
-Rehfeldt Group CPAs is a CPA firm in Bradenton, FL that handles day-to-day accounting and payroll for dentists, specialty healthcare practices, service-based businesses and real estate investors in Bradenton, Sarasota and Lakewood Ranch. Reconciliations, QuickBooks cleanup, payroll deadlines and month-end close come off your plate for one fixed monthly fee.
+Running a practice or a business is a lot to carry. At Rehfeldt Group CPAs, a Bradenton, FL CPA firm, we take the time to understand what matters to you, then take the day-to-day accounting and payroll off your plate. We work with dentists, specialty healthcare practices, service-based businesses and real estate investors in Bradenton, Sarasota and Lakewood Ranch. You don't have to navigate this alone.
 
 <!-- block: checklist-section | variant: standalone -->
-## What accounting and payroll work do we take off your plate?
+## What can we take off your plate?
 
-Here is how outsourced accounting services in Bradenton look when the work actually leaves your desk:
+If the paperwork has been keeping you up at night, you're not alone. Here is how outsourced accounting services in Bradenton feel when the work really leaves your desk:
 
-- **Accounts that never quite reconcile.** We handle account reconciliation every month, so your balances match the bank and the card statements.
-- **Transactions stacking up in QuickBooks.** Daily transaction classification and expense tracking keep everything categorized as it happens.
-- **Waiting on numbers.** You get real-time access to financial reports, so you can check where you stand without sending an email.
-- **Payroll deadlines.** Payroll is run by the firm. For small business payroll in Bradenton, that means your team gets paid correctly and on time.
-- **Surprise hourly bills.** Everything we do for you here is covered by one fixed monthly fee.
+- **Accounts that never quite reconcile.** We reconcile your accounts every month, so your balances match the bank and card statements and you can stop second-guessing them.
+- **Transactions stacking up in QuickBooks.** We classify transactions and track expenses daily, so nothing piles up and nothing gets forgotten.
+- **Waiting on numbers.** You have real-time access to financial reports, so you can see where you stand whenever you want, with no email required.
+- **Payroll deadlines.** Our team runs your payroll, so the people who count on you get paid correctly and on time, and the deadlines are ours to watch.
+- **Surprise hourly bills.** One fixed monthly fee covers the work, so you can call with a question without wondering what it will cost.
 
 <!-- block: checklist-section | variant: with-image-left | image: monthly-accounting-review.jpg | alt: "Accountant and business owner reviewing monthly financial reports together on a laptop" | query: "accountant business owner reviewing financial reports" -->
-## What do you get every month with our accounting and payroll services?
+## What will you have by your side every month?
+
+Thoughtful guidance every step of the way, including:
 
 - Reconciled accounts and transactions categorized in QuickBooks
-- Financial statements and reporting you can read without a finance degree
-- Payroll processing, run by our team
+- Financial statements and reporting explained in plain English, so you feel confident reading them
+- Payroll processing, run by our team so it's one less thing to worry about
 - [Tax planning and tax preparation](/services/tax), with tax support available year-round
-- Quarterly business consulting to talk through what the numbers are saying
+- Quarterly business consulting: someone you can turn to for answers about what the numbers are saying
 - A secure online platform where you can see your financial data any time
 
-The fixed monthly fee covers all of it. Dental practices are a core client group for us, so the reporting is built around how [a dental practice](/industries/dentists) actually runs.
+The fixed monthly fee covers all of it. Dental practices are a core client group for us, so we shape your reporting around how [a dental practice](/industries/dentists) actually runs, and we'd welcome the opportunity to do the same for you.
 
 <!-- block: stats-bar | variant: 3-up -->
-## A Bradenton firm since 1996
+## A Bradenton firm you can count on since 1996
 
 - **1996** Year Rehfeldt Group CPAs was founded
 - **25+** Years of experience guiding people through their financial lives
 - **4 CPAs and 1 EA** On the credentialed team
 
 <!-- block: process-steps | variant: vertical -->
-## How do we get you started?
+## How do we get started together?
 
 ### Discovery call
-Tell us what you run today: your accounts, your QuickBooks file, your employees and your pay schedule.
+Tell us about your business: your accounts, your QuickBooks file, your employees and your pay schedule. We'll listen first, with no pressure.
 
 ### Cleanup and setup
-We tidy up any backlog and connect you to the secure online platform, so the first month starts clean.
+We sort out any backlog for you and connect you to our secure online platform, so your first month starts with a clean slate.
 
 ### Monthly rhythm
-Transactions are classified, accounts reconciled, payroll run and financial statements delivered.
+We classify transactions, reconcile accounts, run payroll and deliver your financial statements, so you can focus on your patients, clients and family.
 
 ### Quarterly check-in
-We sit down with you for business consulting and look ahead at your taxes.
+We sit down with you, answer your questions and look ahead at your taxes together, so nothing catches you off guard.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting and Payroll 
@@ -98,9 +100,9 @@ A: Work is done on a secure online platform, and you have access to your financi
 A: Tax planning and tax preparation are part of what you get each month, and tax support is available year-round. Because your accounts are reconciled and categorized all year, your return starts from clean numbers. Quarterly business consulting is also a good time to look at estimated taxes before a deadline.
 
 <!-- block: cta-banner | variant: image-bg | image: bradenton-business-owner-office.jpg | alt: "Small business owner smiling at a desk in a bright office" | query: "small business owner office desk smiling" -->
-## Hand off the accounting and payroll
+## Let us carry the accounting and payroll
 
-One fixed monthly fee. No surprise hourly bills. Talk with a CPA firm in Bradenton, FL that handles the work and explains your numbers in plain English.
+You've worked hard to build what you have. We'd welcome the opportunity to discuss your needs, ease the load and give you guidance you can feel confident in, all for one fixed monthly fee.
 
 [Get my fixed monthly quote](/contact)
 
