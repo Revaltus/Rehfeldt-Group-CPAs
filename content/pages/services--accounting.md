@@ -88,7 +88,7 @@ A: Tax planning and tax preparation are part of what you get each month, and tax
 
 You've worked hard to build what you have. We'd welcome the opportunity to discuss your needs and offer guidance you can feel confident in.
 
-[Get my fi](/contact)S
+[Schedule some time to visit](/contact)
 
 ---
 ## SEO & AIO Metadata
