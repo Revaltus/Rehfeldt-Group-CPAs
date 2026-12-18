@@ -94,7 +94,7 @@ A: Yes. Our local clients are in Bradenton, Sarasota and Lakewood Ranch, and we 
 
 We'd welcome the opportunity to discuss your needs. Tell us how the practice runs today, and we will share how we can help, with thoughtful guidance every step of the way.
 
-[Talk with a healthcare CPA](/contact)
+[Book time to talk with us](/contact)
 
 
 ---
