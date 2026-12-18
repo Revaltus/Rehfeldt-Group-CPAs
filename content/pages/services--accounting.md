@@ -86,9 +86,9 @@ A: Tax planning and tax preparation are part of what you get each month, and tax
 <!-- block: cta-banner | variant: image-bg | image: bradenton-business-owner-office.jpg | alt: "Small business owner smiling at a desk in a bright office" | query: "small business owner office desk smiling" -->
 ## Let us carry the accounting and payroll
 
-You've worked hard to build what you have. We'd welcome the opportunity to discuss your needs, ease the load and give you guidance you can feel confident in, all for one fixed monthly fee.
+You've worked hard to build what you have. We'd welcome the opportunity to discuss your needs and offer guidance you can feel confident in.
 
-[Get my fixed monthly quote](/contact)
+[Get my fi](/contact)S
 
 ---
 ## SEO & AIO Metadata
