@@ -48,12 +48,13 @@ At Rehfeldt Group CPAs, we serve as the bridge between the estate plan and the p
 
 From first question to filed return, our team supports estate and trust representatives through every stage with guidance and advice.
 
-<!-- block: stats-bar | variant: 3-up -->
-## Over 25 years of CPA experience, since 1996
+<!-- block: feature-grid | variant: 4-col | theme: ink -->
+## Support for every role in a trust or estate
 
-- **1996**: Year Rehfeldt Group CPAs was founded in Bradenton
-- **25+**: Years guiding families, trustees and business owners
-- **CPAs and an EA**: Credentialed team with AICPA ties
+- **Executors**: We prepare the estate's tax returns and projections, so you can settle the estate with the numbers handled.
+- **Trustees**: We prepare fiduciary income tax returns and trust accounting, and explain how income and distributions are taxed.
+- **Fiduciaries**: We help you meet your reporting duties with accurate records, clear deadlines and thoughtful guidance.
+- **Personal representatives**: We organize income, expenses and distributions, ready for beneficiaries and your attorney.
 
 [Kevin A. Hassall, CPA](/who-we-are/kevin-a-hassall-cpa) brings estate and legacy tax planning experience to families with multi-generational wealth transfer questions.
 
