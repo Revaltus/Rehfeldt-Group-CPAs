@@ -53,8 +53,8 @@ Thoughtful guidance and expertise every step of the way, including:
 - **[Healthcare Professionals](/industries/healthcare)** Accounting and payroll for chiropractors, dermatologists, med spas, weight loss clinics and other specialty practices.
 - **[Dentists & Specialty Dentists](/industries/dentists)** Clear financial statements and dependable payroll for general and specialty dental practices.
 - **[Service-based Businesses](/industries/service-based-businesses)** Accounting and payroll handled for you, so you can focus on your clients.
-- **Real Estate Investors** Accounting and tax support that gives you a clear view of what each property earns.
-- **Trusts & Estates** Fiduciary-minded support for trustees and estate representatives, with someone you can turn to for answers.
+- **[Real Estate Investors](/industries/real-estate)** Accounting and tax support that gives you a clear view of what each property earns.
+- **[Trusts & Estates](/industries/estates-and-trusts)** Fiduciary-minded support for trustees and estate representatives, with someone you can turn to for answers.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting and Payroll
