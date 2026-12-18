@@ -28,7 +28,7 @@ At Rehfeldt Group CPAs, we understand that these concerns are about more than nu
 <!-- block: checklist-section | variant: standalone -->
 ## What we handle for you
 
-You don't have to navigate this alone. Here is how we lighten the load:
+You don't have to navigate this alone. Here is how we help, so you can focus on what matters most to you:
 
 - **"I never know what I'll owe until it's too late."** We plan through the year, so estimates and year-end numbers don't catch you off guard.
 - **"Every property and entity makes my return more complicated."** We prepare your business, rental and personal returns together so they all line up.
