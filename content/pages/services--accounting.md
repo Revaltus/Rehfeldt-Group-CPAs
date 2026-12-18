@@ -23,7 +23,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 <!-- block: intro-text | variant: centered -->
 ## Your books and payroll, handled
 
-Running a practice or a business is a lot to carry. At Rehfeldt Group CPAs, a Bradenton, FL CPA firm, we take the time to understand what matters to you, then take the day-to-day accounting and payroll off your plate. We work with dentists, specialty healthcare practices, service-based businesses and real estate investors in Bradenton, Sarasota and Lakewood Ranch. You don't have to navigate this alone.
+Running a practice or a business can be a lot. At Rehfeldt Group CPAs, we take time to listen to what matters to you and ensure that we understand your needs. Then, we help you hand over the accounting and payroll to our team, so you can focus your energy on taking care of your business. Our goal is to make the complicated feel manageable by providing services that make your life as a business owner easier.
 
 <!-- block: checklist-section | variant: standalone -->
 ## What can we take off your plate?
@@ -39,7 +39,7 @@ If the paperwork has been keeping you up at night, you're not alone. Here is how
 <!-- block: checklist-section | variant: with-image-left | image: monthly-accounting-review.jpg | alt: "Accountant and business owner reviewing monthly financial reports together on a laptop" | query: "accountant business owner reviewing financial reports" -->
 ## What will you have by your side every month?
 
-Thoughtful guidance every step of the way, including:
+Thoughtful guidance and expertise every step of the way, including:
 
 - Reconciled accounts and transactions categorized in QuickBooks
 - Financial statements and reporting explained in plain English, so you feel confident reading them
@@ -47,8 +47,6 @@ Thoughtful guidance every step of the way, including:
 - [Tax planning and tax preparation](/services/tax), with tax support available year-round
 - Quarterly business consulting: someone you can turn to for answers about what the numbers are saying
 - A secure online platform where you can see your financial data any time
-
-The fixed monthly fee covers all of it. Dental practices are a core client group for us, so we shape your reporting around how [a dental practice](/industries/dentists) actually runs, and we'd welcome the opportunity to do the same for you.
 
 <!-- block: stats-bar | variant: 3-up -->
 ## A Bradenton firm you can count on since 1996
