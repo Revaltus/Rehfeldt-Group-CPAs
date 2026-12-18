@@ -99,7 +99,7 @@ A: Yes. We serve clients in Bradenton, Sarasota, Lakewood Ranch and across Manat
 
 We'd welcome the opportunity to discuss your needs. Tell us about your business or personal tax situation, and we'll walk through what year-round support looks like.
 
-[Book your year-round tax review](/contact)
+[Book time to talk about your taxes](/contact)
 
 
 ---
