@@ -30,7 +30,7 @@ At Rehfeldt Group CPAs, we serve as the bridge between the estate plan and the p
 <!-- block: checklist-section | variant: standalone -->
 ## How we help with trust and estate planning
 
-We're here to make things easier. Here's how we help:
+We're here when you need us. Here's how we help:
 
 - **A trust owes a fiduciary income tax return.** We prepare and file it for Florida trustees, with the numbers tied back to the trust's records.
 - **An estate needs a Form 706 or a gift tax return.** We prepare estate, trust and gift tax returns, including Form 706 for Sarasota and Manatee County estates.
@@ -41,7 +41,7 @@ We're here to make things easier. Here's how we help:
 <!-- block: checklist-section | variant: with-image-left | image: trust-records-review.jpg | alt: "Accountant reviewing trust documents with a trustee at a desk" | query: "accountant reviewing trust documents client" -->
 ## What we provide
 
-Thoughtful guidance every step of the way, from the first question to the filed return:
+Steady guidance when things feel complicated. Less worry. More confidence.
 
 - Filed trust and estate tax returns
 - Estate tax projections you can plan around
