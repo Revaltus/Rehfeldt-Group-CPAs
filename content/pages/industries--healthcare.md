@@ -57,7 +57,7 @@ Your practice income flows onto your personal return, so both get prepared with 
 ### Advisory for the big decisions
 icon: Lightbulb
 
-Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English. You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
+Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English through our [Advisory Services](/services/advisory). You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
 
 <!-- block: stats-bar | variant: 3-up -->
 ## More than 25 years of steady financial support for Bradenton healthcare practices
