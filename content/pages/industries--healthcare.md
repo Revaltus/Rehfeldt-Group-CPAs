@@ -34,12 +34,12 @@ At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your practice
 
-### Day-to-day accounting handled for you
+### Accounting and payroll handled for you
 icon: Calculator
 
-Account reconciliation, transactions categorized into QuickBooks and daily expense tracking are all handled for you. Supply orders, equipment leases and staff costs get sorted as they occur, not in a scramble before tax time.
+Account reconciliation, categorized transactions, payroll processing and daily expense tracking are all handled for you. Supply orders, equipment leases and staff costs get sorted as they occur, not in a scramble before tax time.
 
-### Real-time financial reports
+### Online financial reports
 icon: ChartLine
 
 Log in to the secure online platform and see current financial statements whenever you want them. Revenue, expenses and cash position are there before you have to ask.
@@ -90,9 +90,9 @@ A: Shulanda Coger, our Enrolled Agent, handles IRS representation, including aud
 A: Yes. Our local clients are in Bradenton, Sarasota and Lakewood Ranch, and we also serve practices across Florida and clients nationwide. Because the work runs on a secure online platform, distance rarely matters. Many conversations can happen by phone or video, with in-person meetings available for local practices.
 
 <!-- block: cta-banner | variant: image-bg | image: friendly-cpa-consultation.jpg | alt: "Smiling accountant shaking hands with a healthcare practice owner at a desk" | query: "accountant greeting client office handshake" -->
-## Ready to hand off the financial side of your practice?
+## Let's talk about your practice's financial health
 
-We'd welcome the opportunity to discuss your needs. Tell us how the practice runs today, and we will share plainly how we can help, with thoughtful guidance every step of the way.
+We'd welcome the opportunity to discuss your needs. Tell us how the practice runs today, and we will share how we can help, with thoughtful guidance every step of the way.
 
 [Talk with a healthcare CPA](/contact)
 
