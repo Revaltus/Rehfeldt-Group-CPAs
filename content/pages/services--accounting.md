@@ -28,7 +28,7 @@ Running a practice or a business can be a lot. At Rehfeldt Group CPAs, we take t
 <!-- block: checklist-section | variant: standalone -->
 ## What we handle for you
 
-If the paperwork has been keeping you up at night, you're not alone. Here is how our accounting and payroll services work when the tasks really leave your desk:
+If the paperwork has been keeping you up at night, it may be time to let us help. Here is how our accounting and payroll services work when we step in and the tasks really leave your desk:
 
 - **Accounts that never quite reconcile.** We reconcile your accounts every month, so your balances match the bank and card statements and you can stop second-guessing them.
 - **Transactions stacking up in QuickBooks.** We classify transactions and track expenses daily, so nothing piles up and nothing gets forgotten.
