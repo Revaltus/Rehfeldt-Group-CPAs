@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "trust-estate-planning-cpa.jpg"
 hero_image_alt: "CPA reviewing estate documents with a client at a table in a bright office"
 hero_subhead: "Trust and estate tax returns, projections and accounting handled by a CPA, so you can focus on family"
-hero_headline: "Settling an estate or trust is a lot. We carry the tax and accounting side."
+hero_headline: "Estate and trust planning services that lend support"
 answer_block: "A trust and estate planning CPA in Bradenton, FL prepares the fiduciary income tax returns, estate and gift tax returns (including Form 706) and tax projections that trustees and personal representatives need. Rehfeldt Group CPAs, founded in 1996, also reviews existing revocable trusts and wills from the tax side and assists first-time fiduciaries with the accounting. Services are bundled for a fixed monthly fee."
 eeat_signals: ["Founded in 1996 with over 25 years of experience","Kevin A. Hassall, CPA: estate and legacy tax planning for high-net-worth families","Team of CPAs plus Shulanda Coger, EA, for IRS notices and representation","AICPA affiliation","Fixed monthly fee, secure online platform and year-round tax support"]
 internal_links: [{"url":"/contact","reason":"Primary page CTA","anchor_text":"Book a trust and estate review"},{"url":"/services/tax","reason":"Year-round tax support related to trust and estate returns","anchor_text":"tax support"},{"url":"/who-we-are/kevin-a-hassall-cpa","reason":"Author credential for estate and legacy tax planning","anchor_text":"Kevin A. Hassall, CPA"},{"url":"/services","reason":"Parent services overview","anchor_text":"all services"}]
@@ -21,12 +21,14 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, p
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Settling an estate or trust is a lot. We carry the tax and accounting side.
+## Estate and trust planning services that lend support
 
-You were named trustee or personal representative, and now there are fiduciary duties, a stack of statements and deadlines nobody explained. We get it. Our Trust & Estate Planning Services take the tax and accounting work off your plate, so you can focus on your family and the decisions only you can make. If you need a trust and estate planning CPA in Bradenton, FL, we can take the tax work from here.
+Being named an executor, trustee, fiduciary, or personal representative is a meaningful sign of trust, and it often arrives with a stack of legal documents and very little explanation of what to do next. What does this trust actually require of me? Which tax returns need to be filed, and when? How will distributions to beneficiaries be taxed? Am I meeting my fiduciary duties correctly? These questions can feel heavy, especially during a time of loss or family transition. 
+
+At Rehfeldt Group CPAs, we serve as the bridge between the estate plan and the people responsible for carrying it out. Our team helps translate the terms of wills and trust documents into clear, practical steps with an explanation of the tax consequences depending on the trust's setup, and how income and distributions will be taxed to the trust or its beneficiaries. We work alongside your estate planning attorney, and we offer patient, knowledgeable guidance through it all, so you can fulfill your role with confidence and honor the wishes of the person who placed their trust in you.
 
 <!-- block: checklist-section | variant: standalone -->
-## Each trust and estate tax task, handled
+## How we help with trust and estate planning
 
 - **A trust owes a fiduciary income tax return.** We prepare and file it for Florida trustees, with the numbers tied back to the trust's records.
 - **An estate needs a Form 706 or a gift tax return.** We prepare estate, trust and gift tax returns, including Form 706 for Sarasota and Manatee County estates.
@@ -35,39 +37,24 @@ You were named trustee or personal representative, and now there are fiduciary d
 - **It's your first time as trustee or personal representative.** We assist with the accounting, one step at a time.
 
 <!-- block: content-split | variant: image-left | image: trust-records-review.jpg | alt: "Accountant reviewing trust documents with a trustee at a desk" | query: "accountant reviewing trust documents client" -->
-## What do you get when you work with us on a trust or estate?
+## What we provide
 
 - Filed trust and estate tax returns
 - Estate tax projections you can plan around
 - Trust administration accounting
 - A tax-side review of your trusts and wills
 - Tax support all year, not only at filing time
+- Online access to your data via a secure platform
 
-You see your financial data on a secure online platform, and returns go out by electronic filing. Services are bundled for a fixed monthly fee, so there are no surprise hourly bills. For an estate planning accountant or trust tax preparation in Bradenton, you deal with one team from first question to filed return.
+From first question to filed return, our team supports estate and trust representatives through every stage with guidance and advice.
 
-<!-- block: stats-bar | variant: 3-up -->
-## Over 25 years of CPA experience, since 1996
+<!-- block: feature-grid | variant: 4-col | theme: ink -->
+## Support for every role in a trust or estate
 
-- **1996**: Year Rehfeldt Group CPAs was founded in Bradenton
-- **25+**: Years guiding families, trustees and business owners
-- **CPAs and an EA**: Credentialed team with AICPA ties
-
-[Kevin A. Hassall, CPA](/who-we-are/kevin-a-hassall-cpa) brings estate and legacy tax planning experience to families with multi-generational wealth transfer questions.
-
-<!-- block: process-steps | variant: vertical -->
-## How does working with us on a trust or estate get started?
-
-### Tell us where things stand
-A short call to learn what you've been named, what's been filed and what's coming due.
-
-### Share records securely
-You upload the trust, will, statements and prior returns to our secure online platform. If something is missing, we tell you.
-
-### We project and prepare
-We model what the estate may owe, then prepare and electronically file the required returns.
-
-### Stay covered through the year
-Questions come up after filing. Year-round [tax support](/services/tax) means you can ask them.
+- **Executors**: We prepare the estate's tax returns and projections, so you can settle the estate with the numbers handled.
+- **Trustees**: We prepare fiduciary income tax returns and trust accounting, and explain how income and distributions are taxed.
+- **Fiduciaries**: We help you meet your reporting duties with accurate records, clear deadlines and thoughtful guidance.
+- **Personal representatives**: We organize income, expenses and distributions, ready for beneficiaries and your attorney.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Trust & Estate Planning
@@ -100,11 +87,11 @@ A: Yes. Work runs through a secure online platform where you can see your financ
 A: Bring the trust or will if you have it, the date of death or trust start date, recent account statements and any prior tax returns. If you're a first-time trustee, don't worry about organizing everything first. We'll tell you what's missing and help you set up a secure folder to share it.
 
 <!-- block: cta-banner | variant: image-bg | image: family-consultation-cpa.jpg | alt: "CPA talking with a client across a desk in a bright office" | query: "CPA client consultation office" -->
-## Talk through your trust or estate with a CPA
+## Talk through your trust or estate with us
 
 You don't have to learn fiduciary tax rules on the fly. Tell us what you're handling, and we'll lay out the tax work and what comes next.
 
-[Book a trust and estate review](/contact)
+[Schedule time with our team](/contact)
 
 
 ---
