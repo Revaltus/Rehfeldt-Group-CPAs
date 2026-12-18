@@ -21,9 +21,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 <!-- block: intro-text | variant: centered -->
 ## Get your time and peace of mind back at tax time
 
-For many business owners and individuals, tax season brings a familiar mix of questions and worry. Am I claiming every deduction and credit I qualify for? Did I keep the right records? Am I meeting every deadline? How will new tax rules affect my business, my investments, or my family? 
-
-Business owners may be weighing entity structure, estimated payments, payroll and depreciation on top of everything else they manage. Individuals may be working through a new home purchase, rental income, retirement distributions or the responsibilities of settling a loved one's estate. 
+For many business owners and individuals, tax season brings a familiar mix of questions and worry. Business owners may be weighing entity structure, estimated payments, payroll and depreciation on top of everything else they manage. Individuals may be working through a new home purchase, rental income, retirement distributions or the responsibilities of settling a loved one's estate. 
 
 At Rehfeldt Group CPAs, we understand that these concerns are about more than numbers. They affect your peace of mind. Our experienced CPA team brings year-round tax knowledge and a careful eye to every return, and we keep up with current IRS guidance so you don't have to. We'll prepare your filings accurately and on time, explain each step, and help you plan ahead so you can face every tax season with confidence.
 
