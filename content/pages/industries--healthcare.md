@@ -59,15 +59,6 @@ icon: Lightbulb
 
 Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English through our [Advisory Services](/services/advisory). You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
 
-<!-- block: stats-bar | variant: 3-up -->
-## More than 25 years of steady financial support for Bradenton healthcare practices
-
-- **1996**: Year Rehfeldt Group CPAs was founded
-- **25+**: Years of experience
-- **Year-round**: Tax support, not just in March
-
-The team includes four CPAs and an Enrolled Agent, so the person answering your question has the credentials to answer it.
-
 <!-- block: content-split | variant: image-left | image: secure-online-platform-review.jpg | alt: "Clinic owner viewing financial reports on a laptop through a secure online platform" | query: "business owner reviewing financial dashboard laptop" -->
 ## What does working with us include?
 
