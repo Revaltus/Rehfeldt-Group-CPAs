@@ -59,13 +59,6 @@ icon: Lightbulb
 
 Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English through our [Advisory Services](/services/advisory). You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
 
-<!-- block: content-split | variant: image-left | image: secure-online-platform-review.jpg | alt: "Clinic owner viewing financial reports on a laptop through a secure online platform" | query: "business owner reviewing financial dashboard laptop" -->
-## What does working with us include?
-
-Your accounting, tax support and advice come together in one place, so you have one friendly team to turn to. The work happens on a secure online platform where you can see your financial data any time you like.
-
-You are welcome to reach out with a tax question in any month, not only when a deadline is close. See [everything that is included](/services).
-
 <!-- block: faq-accordion -->
 ## Common questions from healthcare practice owners
 
