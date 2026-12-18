@@ -56,8 +56,6 @@ From first question to filed return, our team supports estate and trust represen
 - **Fiduciaries**: We help you meet your reporting duties with accurate records, clear deadlines and thoughtful guidance.
 - **Personal representatives**: We organize income, expenses and distributions, ready for beneficiaries and your attorney.
 
-[Kevin A. Hassall, CPA](/who-we-are/kevin-a-hassall-cpa) brings estate and legacy tax planning experience to families with multi-generational wealth transfer questions.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Trust & Estate Planning
 
