@@ -8,7 +8,7 @@ secondary_keywords: ["CPA for dentists Bradenton FL","accountant for healthcare 
 canonical_url: "https://www.rehfeldtgroupcpa.com/services/tax"
 schema_markup: "Service"
 hero: "hero-split"
-hero_headline: "Dependable tax support, all year long"
+hero_headline: "Business and personal tax service you can trust"
 hero_subhead: "Know your deadlines, your estimates and your numbers, with an experienced team handling the preparation and planning"
 hero_image: "tax-planning-consultation.jpg"
 hero_image_alt: "CPA and client reviewing tax documents together in a Bradenton office"
