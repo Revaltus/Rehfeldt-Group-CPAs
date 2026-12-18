@@ -47,7 +47,7 @@ Thoughtful guidance and expertise every step of the way, including:
 - Quarterly business consulting: someone you can turn to for answers about what the numbers are saying
 - A secure online platform where you can see your financial data any time
 
-<!-- block: industry-cards | variant: 3-col -->
+<!-- block: industry-cards | variant: 3-col | theme: ink -->
 ## Industries we serve
 
 - **[Healthcare Professionals](/industries/healthcare)** Accounting and payroll for chiropractors, dermatologists, med spas, weight loss clinics and other specialty practices.
