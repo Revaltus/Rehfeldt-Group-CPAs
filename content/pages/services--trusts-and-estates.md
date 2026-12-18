@@ -87,7 +87,7 @@ A: Yes. Work runs through a secure online platform where you can see your financ
 A: Bring the trust or will if you have it, the date of death or trust start date, recent account statements and any prior tax returns. If you're a first-time trustee, don't worry about organizing everything first. We'll tell you what's missing and help you set up a secure folder to share it.
 
 <!-- block: cta-banner | variant: image-bg | image: family-consultation-cpa.jpg | alt: "CPA talking with a client across a desk in a bright office" | query: "CPA client consultation office" -->
-## Talk through your trust or estate with a CPA
+## Talk through your trust or estate with us
 
 You don't have to learn fiduciary tax rules on the fly. Tell us what you're handling, and we'll lay out the tax work and what comes next.
 
