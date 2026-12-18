@@ -21,7 +21,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Get your time and peace of mind back on the big decisions
+## Experienced guidance for the big decisions
 
 We take the time to understand what matters to you. Then we take the research and second-guessing off your plate, so choices about your entity type, accounting system and retirement plan come with a clear, written answer from a CPA who already knows your business.
 
