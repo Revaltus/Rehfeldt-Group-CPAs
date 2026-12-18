@@ -21,7 +21,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, p
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Estate and trust planning services that lend support
+## From trust documents to confident decisions
 
 Being named an executor, trustee, fiduciary, or personal representative is a meaningful sign of trust, and it often arrives with a stack of legal documents and very little explanation of what to do next. What does this trust actually require of me? Which tax returns need to be filed, and when? How will distributions to beneficiaries be taxed? Am I meeting my fiduciary duties correctly? These questions can feel heavy, especially during a time of loss or family transition. 
 
