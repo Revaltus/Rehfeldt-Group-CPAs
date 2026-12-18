@@ -21,7 +21,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Your books and payroll, handled
+## Accounting and payroll support you can count on
 
 Running a practice or a business can be a lot. At Rehfeldt Group CPAs, we take time to listen to what matters to you and ensure that we understand your needs. Then, we help you hand over the accounting and payroll to our team, so you can focus your energy on taking care of your business. Our goal is to make the complicated feel manageable by providing services that make your life as a business owner easier.
 
