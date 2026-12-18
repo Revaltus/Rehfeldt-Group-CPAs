@@ -23,10 +23,12 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, p
 <!-- block: intro-text | variant: centered -->
 ## Estate and trust planning services that lend support
 
-You were named trustee or personal representative, and now there are fiduciary duties, a stack of statements and deadlines nobody explained. We get it. Our Trust & Estate Planning Services take the tax and accounting work off your plate, so you can focus on your family and the decisions only you can make. If you need a trust and estate planning CPA in Bradenton, FL, we can take the tax work from here.
+Being named an executor, trustee, fiduciary, or personal representative is a meaningful sign of trust, and it often arrives with a stack of legal documents and very little explanation of what to do next. What does this trust actually require of me? Which tax returns need to be filed, and when? How will distributions to beneficiaries be taxed? Am I meeting my fiduciary duties correctly? These questions can feel heavy, especially during a time of loss or family transition. 
+
+At Rehfeldt Group CPAs, we serve as the bridge between the estate plan and the people responsible for carrying it out. Our team helps translate the terms of wills and trust documents into clear, practical steps with an explanation of the tax consequences depending on the trust's setup, and how income and distributions will be taxed to the trust or its beneficiaries. We work alongside your estate planning attorney, and we offer patient, knowledgeable guidance through it all, so you can fulfill your role with confidence and honor the wishes of the person who placed their trust in you.
 
 <!-- block: checklist-section | variant: standalone -->
-## Each trust and estate tax task, handled
+## How we help with trust and estate planning
 
 - **A trust owes a fiduciary income tax return.** We prepare and file it for Florida trustees, with the numbers tied back to the trust's records.
 - **An estate needs a Form 706 or a gift tax return.** We prepare estate, trust and gift tax returns, including Form 706 for Sarasota and Manatee County estates.
@@ -35,15 +37,16 @@ You were named trustee or personal representative, and now there are fiduciary d
 - **It's your first time as trustee or personal representative.** We assist with the accounting, one step at a time.
 
 <!-- block: content-split | variant: image-left | image: trust-records-review.jpg | alt: "Accountant reviewing trust documents with a trustee at a desk" | query: "accountant reviewing trust documents client" -->
-## What do you get when you work with us on a trust or estate?
+## What we provide
 
 - Filed trust and estate tax returns
 - Estate tax projections you can plan around
 - Trust administration accounting
 - A tax-side review of your trusts and wills
 - Tax support all year, not only at filing time
+- Online access to your data via a secure platform
 
-You see your financial data on a secure online platform, and returns go out by electronic filing. Services are bundled for a fixed monthly fee, so there are no surprise hourly bills. For an estate planning accountant or trust tax preparation in Bradenton, you deal with one team from first question to filed return.
+From first question to filed return, our team supports estate and trust representatives through every stage with guidance and advice.
 
 <!-- block: stats-bar | variant: 3-up -->
 ## Over 25 years of CPA experience, since 1996
