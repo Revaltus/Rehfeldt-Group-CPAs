@@ -1,5 +1,5 @@
 ---
-title: "Business and Personal Tax Services in Bradenton, FL | Rehfeldt Group CPAs"
+title: "Business and personal tax service you can trust | Rehfeldt Group CPAs"
 url: "/services/tax"
 meta_title: "Business and Personal Tax Services Bradenton, FL | Rehfeldt CPAs"
 meta_description: "Tax preparation and year-round tax planning in Bradenton, FL for dentists, healthcare professionals, business owners, real estate investors and families."
