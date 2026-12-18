@@ -2,51 +2,44 @@
 title: "Specialty Healthcare | Rehfeldt Group CPAs"
 url: "/industries/healthcare"
 meta_title: "Specialty Healthcare CPA Bradenton FL | Rehfeldt Group"
-meta_description: "Healthcare CPA Bradenton FL for chiropractors, dermatologists, med spas and clinics. Fixed monthly fee, year-round tax support. Reach out for a friendly chat."
+meta_description: "Healthcare CPA Bradenton FL for chiropractors, dermatologists, med spas and clinics. Year-round tax support and caring, personal service. Reach out for a friendly chat."
 target_keyword: "healthcare CPA Bradenton FL"
 secondary_keywords: ["CPA for medical practices Bradenton","specialty healthcare accounting Bradenton FL","medical practice accountant Manatee County","healthcare tax planning Bradenton","physician tax preparation Bradenton FL","CPA for specialty physicians Sarasota Bradenton","healthcare practice accounting services Florida","accountant for healthcare professionals Bradenton"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/industries/healthcare"
 schema_markup: "Service"
 hero: "page-header"
-hero_subhead: "Current numbers, year-round tax planning and one fixed monthly fee, so your practice runs without financial surprises"
-answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 that handles accounting, tax and advisory work for specialty healthcare practices such as chiropractic offices, dermatology practices, med spas and weight loss clinics. Services are bundled for a fixed monthly fee, with year-round tax support and secure online access to your financial data."
-eeat_signals: ["Founded in 1996 with over 25 years of experience serving Sarasota, Bradenton and Lakewood Ranch","Team of four CPAs (Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge, Tyler Nguyen) and Enrolled Agent Shulanda Coger","Specialty healthcare practices are a core client group alongside dentists and real estate investors","Fixed monthly fee with no surprise hourly bills","Year-round tax support and secure online platform with access to financial data","AICPA credential listed for the firm"]
+hero_subhead: "Clear numbers, thoughtful tax planning, and a partner who knows your industry"
+answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 that handles accounting, tax and advisory work for specialty healthcare practices such as chiropractic offices, dermatology practices, med spas and weight loss clinics. We take the time to understand what matters to you, then offer year-round tax support and secure online access to your financial data."
+eeat_signals: ["Founded in 1996 with over 25 years of experience serving Sarasota, Bradenton and Lakewood Ranch","Team of four CPAs (Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge, Tyler Nguyen) and Enrolled Agent Shulanda Coger","Specialty healthcare practices are a core client group alongside dentists and real estate investors","Accounting, tax and advisory support from one team that gets to know your practice","Year-round tax support and secure online platform with access to financial data","AICPA credential listed for the firm"]
 internal_links: [{"url":"/services/advisory","reason":"Core advisory page that supports the CFO-style guidance and entity and retirement plan analysis described on the page","anchor_text":"Advisory Services"},{"url":"/services","reason":"Shows the full scope of what the fixed monthly fee covers","anchor_text":"everything that is included"},{"url":"/services/accounting","reason":"Detailed page for reconciliation, QuickBooks categorizing and real-time reports","anchor_text":"day-to-day accounting"},{"url":"/services/tax","reason":"Detail on tax preparation, e-filing and year-round planning","anchor_text":"business and personal tax services"}]
-faq_block: [{"answer":"A CPA for a medical practice keeps the day-to-day accounting current, prepares the practice's business tax return, and plans ahead so tax decisions are made before year-end. At Rehfeldt Group CPAs that also includes your personal return, current financial statements and advice on entity type and retirement plans, all under one fixed monthly fee.","question":"What does a CPA for a medical practice actually do?"},{"answer":"Specialty healthcare is broader than physicians. We work with chiropractors, dermatologists, med spas, weight loss clinics and other specialty clinics. Each runs a little differently, but they share the same pressures: owner income tied to the practice, equipment and staffing costs, and little time to look at the numbers between patients.","question":"Do you only work with physicians, or other specialty practices too?"},{"answer":"Yes. For practice owners, the two returns are tightly linked, so preparing them together avoids gaps and surprises. This is the heart of physician tax preparation in Bradenton, FL: one team sees how practice income, owner pay and household finances connect, then plans around all three instead of treating them separately.","question":"Can you prepare my personal return as well as the practice's?"},{"answer":"Healthcare tax planning means reviewing your practice's numbers during the year, so decisions on equipment purchases, estimated payments and owner compensation happen while they can still change your tax bill. It should start well before December. Because our tax support runs year-round, you can bring questions whenever they come up.","question":"What is healthcare tax planning, and when should it start?"},{"answer":"Your financial statements live on our secure online platform, and you can log in whenever you want to see them. Because transactions are reconciled and categorized into QuickBooks as the practice runs, the reports reflect where you stand now. That makes it easier to spot a problem in March instead of discovering it in January.","question":"How will I see my practice's financial statements?"},{"answer":"Your accounting, tax support and advice are bundled into one fixed monthly fee, so a quick question does not trigger an hourly charge. You know the cost up front and can call when something comes up. That is the opposite of an hourly arrangement, where people often hold back questions to keep the bill down.","question":"How does the fixed monthly fee work?"},{"answer":"It depends on your income, your staff and your goals, which is why we run an entity type analysis and a retirement plan analysis using your actual numbers. You receive a plain-English recommendation with the reasoning behind it. Our entity selection cheat sheet is a good starting point if you want background first.","question":"How do I know which entity type or retirement plan is right for my practice?"},{"answer":"Shulanda Coger, our Enrolled Agent, handles IRS representation, including audit support and notice response. An Enrolled Agent is federally authorized to represent taxpayers before the IRS. If a letter arrives, send it our way before you respond, so the reply is accurate and on time.","question":"Who helps if my practice gets an IRS notice?"},{"answer":"Yes. Our local clients are in Bradenton, Sarasota and Lakewood Ranch, and we also serve practices across Florida and clients nationwide. Because the work runs on a secure online platform, distance rarely matters. Many conversations can happen by phone or video, with in-person meetings available for local practices.","question":"Do you work with practices outside Bradenton?"}]
-llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, provides accounting, tax and advisory services to specialty healthcare practices (chiropractors, dermatologists, med spas, weight loss clinics) for a fixed monthly fee, with year-round tax support and secure online access to financial data."
+faq_block: [{"question":"What does a CPA for a medical practice actually do?","answer":"A CPA for a medical practice keeps the day-to-day accounting current, prepares the practice's business tax return, and plans ahead so tax decisions are made before year-end. At Rehfeldt Group CPAs that also includes your personal return, current financial statements and advice on entity type and retirement plans, all from one team that knows your practice."},{"question":"Do you only work with physicians, or other specialty practices too?","answer":"Specialty healthcare is broader than physicians. We work with chiropractors, dermatologists, med spas, weight loss clinics and other specialty clinics. Each runs a little differently, but they share similar needs: owner income tied to the practice, equipment and staffing costs, and little time to look at the numbers between patients. We are happy to help with all of it."},{"question":"Can you prepare my personal return as well as the practice's?","answer":"Yes. For practice owners, the two returns are closely linked, so preparing them together keeps everything lined up. This is the heart of physician tax preparation in Bradenton, FL: one team sees how practice income, owner pay and household finances connect, then plans around all three so you feel supported."},{"question":"What is healthcare tax planning, and when should it start?","answer":"Healthcare tax planning means reviewing your practice's numbers during the year, so decisions on equipment purchases, estimated payments and owner compensation happen while they can still shape your tax bill. It is best to start well before December. Because our tax support runs year-round, you can bring questions whenever they come up."},{"question":"How will I see my practice's financial statements?","answer":"Your financial statements live on our secure online platform, and you can log in whenever you want to see them. Because transactions are reconciled and categorized into QuickBooks as the practice runs, the reports reflect where you stand now. That makes it easy to spot opportunities early and plan with confidence."},{"question":"How do I get started working with you?","answer":"Start with a friendly conversation. We take the time to understand what matters to you, learn how your practice runs, and explain plainly how we can help. There is no pressure and no jargon, just someone you can turn to for answers. We'd welcome the opportunity to discuss your needs."},{"question":"How do I know which entity type or retirement plan is right for my practice?","answer":"It depends on your income, your staff and your goals, which is why we run an entity type analysis and a retirement plan analysis using your actual numbers. You receive a plain-English recommendation with the reasoning behind it. Our entity selection cheat sheet is a good starting point if you want background first."},{"question":"Who helps if my practice gets an IRS notice?","answer":"Shulanda Coger, our Enrolled Agent, handles IRS representation, including audit support and notice response. An Enrolled Agent is federally authorized to represent taxpayers before the IRS. If a letter arrives, send it our way before you respond, and we will help make sure the reply is accurate and on time."},{"question":"Do you work with practices outside Bradenton?","answer":"Yes. Our local clients are in Bradenton, Sarasota and Lakewood Ranch, and we also serve practices across Florida and clients nationwide. Because the work runs on a secure online platform, distance rarely matters. Many conversations can happen by phone or video, with in-person meetings available for local practices."}]
+llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, provides accounting, tax and advisory services to specialty healthcare practices (chiropractors, dermatologists, med spas, weight loss clinics) with year-round tax support, secure online access to financial data and a caring, personal approach."
 ---
 
 <!-- block: content-split | variant: image-right | image: chiropractor-reviewing-practice-finances.jpg | alt: "Healthcare practice owner reviewing financial reports with an accountant in a clinic office" | query: "healthcare practice owner meeting accountant" -->
-## You run the practice. We handle the financial side.
+## Financial wellness for your practice
 
-Rehfeldt Group CPAs is the Sarasota–Bradenton CPA firm for specialty healthcare practices, serving chiropractors, dermatologists, med spas and weight loss clinics since 1996. We handle your accounting, tax work and planning questions for one fixed monthly fee, so the financial side stops piling up between appointments.
+Running a specialty healthcare practice means caring for patients while also managing everything it takes to keep a business healthy. Chiropractors, dermatologists, and med spa owners often coordinate insurance reimbursements alongside cash-pay services, costly equipment purchases, provider compensation, retail product sales, and inventory of treatments and supplies. It's natural to wonder whether your practice is as profitable as it could be, whether your books show the full picture, and whether you're making the most of the tax opportunities available to you. 
 
-Rehfeldt Group CPAs takes that off your plate. Since 1996, we have been the Sarasota–Bradenton CPA firm for specialty healthcare practices, and we know how a clinic's money actually moves. If you have been looking for a healthcare CPA Bradenton FL owners can call and get a straight answer from, you are in the right place.
-
-The accounting, the tax work and the planning questions come to us. You get a clear picture of how the practice is doing without the paperwork piling up on your desk.
+At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare, and we're here to support the practitioners who make it work. We help you understand your financials to plan for equipment and expansion, and we advise you on current IRS requirements to ensure your practice remains compliant. With a trusted financial partner beside you, you can keep your focus on patient care and build a practice that lasts.
 
 <!-- block: checklist-section | variant: standalone -->
-## Where practice finances get stressful
+## How we make practice finances easier
 
-- **Hourly bills that keep you guessing.** When every call to your accountant starts a meter, you hold off on asking. Our services are bundled into one fixed monthly fee, so you can pick up the phone and know what you will pay.
-- **Tax help that only shows up at filing time.** By then the big decisions are already made. Our tax support runs year-round, so planning happens while it can still change the outcome.
-- **No current financial statements.** If you only see your numbers months after the fact, you are making decisions on old information. Reports should be current enough to act on.
-- **Open questions on entity type and retirement plans.** Is your entity the right fit? Which retirement plan makes sense for you? Questions like these stay open for years when no one owns them.
-
-<!-- block: intro-text | variant: left-aligned -->
-## What if you knew your practice numbers all year?
-
-Picture logging in on any given day and seeing exactly where the practice stands. Our secure online platform gives you access to your financial data as it comes in, and CFO-style guidance helps you decide what to do with it, at a fraction of the cost. Learn more about our [Advisory Services](/services/advisory).
+- **Someone you can turn to for answers.** Have a question about your numbers, your taxes or a big decision? Pick up the phone. We are glad to help, and we will explain things in plain English.
+- **Tax support all year long.** Our tax support runs year-round, so planning happens while it can still make a difference, and filing season feels calm instead of rushed.
+- **Current financial statements.** See where your practice stands while the information is fresh, so you can make decisions with confidence.
+- **Clear answers on entity type and retirement plans.** Is your entity the right fit? Which retirement plan makes sense for you? We work through these together and give you guidance you can feel confident in.
 
 <!-- block: feature-grid | variant: 3-col -->
-## Accounting and tax support built around your practice
+## Accounting, tax and advisory support for your practice
 
-### Day-to-day accounting handled for you
+### Accounting and payroll handled for you
 icon: Calculator
 
-Account reconciliation, transactions categorized into QuickBooks and daily expense tracking are all handled for you. Supply orders, equipment leases and staff costs get sorted as they occur, not in a scramble before tax time.
+Account reconciliation, categorized transactions, payroll processing and daily expense tracking are all handled for you. Supply orders, equipment leases and staff costs get sorted as they occur, not in a scramble before tax time.
 
-### Real-time financial reports
+### Online financial reports
 icon: ChartLine
 
 Log in to the secure online platform and see current financial statements whenever you want them. Revenue, expenses and cash position are there before you have to ask.
@@ -64,60 +57,44 @@ Your practice income flows onto your personal return, so both get prepared with 
 ### Advisory for the big decisions
 icon: Lightbulb
 
-Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English. You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
-
-<!-- block: stats-bar | variant: 3-up -->
-## More than 25 years of steady financial support for Bradenton healthcare practices
-
-- **1996**: Year Rehfeldt Group CPAs was founded
-- **25+**: Years of experience
-- **Year-round**: Tax support, not just in March
-
-The team includes four CPAs and an Enrolled Agent, so the person answering your question has the credentials to answer it.
-
-<!-- block: content-split | variant: image-left | image: secure-online-platform-review.jpg | alt: "Clinic owner viewing financial reports on a laptop through a secure online platform" | query: "business owner reviewing financial dashboard laptop" -->
-## What does one fixed monthly fee include?
-
-Everything is bundled into one fixed monthly fee, so the bill stays the same from month to month. The work happens on a secure online platform where you can see your financial data any time you like.
-
-You can reach out with a tax question in any month, not only when a deadline is close. See [everything that is included](/services).
+Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English through our [Advisory Services](/services/advisory). You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
 
 <!-- block: faq-accordion -->
 ## Common questions from healthcare practice owners
 
 **Q: What does a CPA for a medical practice actually do?**
-A: A CPA for a medical practice keeps the day-to-day accounting current, prepares the practice's business tax return, and plans ahead so tax decisions are made before year-end. At Rehfeldt Group CPAs that also includes your personal return, current financial statements and advice on entity type and retirement plans, all under one fixed monthly fee.
+A: A CPA for a medical practice keeps the day-to-day accounting current, prepares the practice's business tax return, and plans ahead so tax decisions are made before year-end. At Rehfeldt Group CPAs that also includes your personal return, current financial statements and advice on entity type and retirement plans, all from one team that knows your practice.
 
 **Q: Do you only work with physicians, or other specialty practices too?**
-A: Specialty healthcare is broader than physicians. We work with chiropractors, dermatologists, med spas, weight loss clinics and other specialty clinics. Each runs a little differently, but they share the same pressures: owner income tied to the practice, equipment and staffing costs, and little time to look at the numbers between patients.
+A: Specialty healthcare is broader than physicians. We work with chiropractors, dermatologists, med spas, weight loss clinics and other specialty clinics. Each runs a little differently, but they share similar needs: owner income tied to the practice, equipment and staffing costs, and little time to look at the numbers between patients. We are happy to help with all of it.
 
 **Q: Can you prepare my personal return as well as the practice's?**
-A: Yes. For practice owners, the two returns are tightly linked, so preparing them together avoids gaps and surprises. This is the heart of physician tax preparation in Bradenton, FL: one team sees how practice income, owner pay and household finances connect, then plans around all three instead of treating them separately.
+A: Yes. For practice owners, the two returns are closely linked, so preparing them together keeps everything lined up. This is the heart of physician tax preparation in Bradenton, FL: one team sees how practice income, owner pay and household finances connect, then plans around all three so you feel supported.
 
 **Q: What is healthcare tax planning, and when should it start?**
-A: Healthcare tax planning means reviewing your practice's numbers during the year, so decisions on equipment purchases, estimated payments and owner compensation happen while they can still change your tax bill. It should start well before December. Because our tax support runs year-round, you can bring questions whenever they come up.
+A: Healthcare tax planning means reviewing your practice's numbers during the year, so decisions on equipment purchases, estimated payments and owner compensation happen while they can still shape your tax bill. It is best to start well before December. Because our tax support runs year-round, you can bring questions whenever they come up.
 
 **Q: How will I see my practice's financial statements?**
-A: Your financial statements live on our secure online platform, and you can log in whenever you want to see them. Because transactions are reconciled and categorized into QuickBooks as the practice runs, the reports reflect where you stand now. That makes it easier to spot a problem in March instead of discovering it in January.
+A: Your financial statements live on our secure online platform, and you can log in whenever you want to see them. Because transactions are reconciled and categorized into QuickBooks as the practice runs, the reports reflect where you stand now. That makes it easy to spot opportunities early and plan with confidence.
 
-**Q: How does the fixed monthly fee work?**
-A: Your accounting, tax support and advice are bundled into one fixed monthly fee, so a quick question does not trigger an hourly charge. You know the cost up front and can call when something comes up. That is the opposite of an hourly arrangement, where people often hold back questions to keep the bill down.
+**Q: How do I get started working with you?**
+A: Start with a friendly conversation. We take the time to understand what matters to you, learn how your practice runs, and explain plainly how we can help. There is no pressure and no jargon, just someone you can turn to for answers. We'd welcome the opportunity to discuss your needs.
 
 **Q: How do I know which entity type or retirement plan is right for my practice?**
 A: It depends on your income, your staff and your goals, which is why we run an entity type analysis and a retirement plan analysis using your actual numbers. You receive a plain-English recommendation with the reasoning behind it. Our entity selection cheat sheet is a good starting point if you want background first.
 
 **Q: Who helps if my practice gets an IRS notice?**
-A: Shulanda Coger, our Enrolled Agent, handles IRS representation, including audit support and notice response. An Enrolled Agent is federally authorized to represent taxpayers before the IRS. If a letter arrives, send it our way before you respond, so the reply is accurate and on time.
+A: Shulanda Coger, our Enrolled Agent, handles IRS representation, including audit support and notice response. An Enrolled Agent is federally authorized to represent taxpayers before the IRS. If a letter arrives, send it our way before you respond, and we will help make sure the reply is accurate and on time.
 
 **Q: Do you work with practices outside Bradenton?**
 A: Yes. Our local clients are in Bradenton, Sarasota and Lakewood Ranch, and we also serve practices across Florida and clients nationwide. Because the work runs on a secure online platform, distance rarely matters. Many conversations can happen by phone or video, with in-person meetings available for local practices.
 
 <!-- block: cta-banner | variant: image-bg | image: friendly-cpa-consultation.jpg | alt: "Smiling accountant shaking hands with a healthcare practice owner at a desk" | query: "accountant greeting client office handshake" -->
-## Ready to hand off the financial side of your practice?
+## Let's talk about your practice's financial health
 
-The first conversation is friendly and pressure-free. Tell us how the practice runs today, and we will tell you plainly how we can help.
+We'd welcome the opportunity to discuss your needs. Tell us how the practice runs today, and we will share how we can help, with thoughtful guidance every step of the way.
 
-[Talk with a healthcare CPA](/contact)
+[Book time to talk with us](/contact)
 
 
 ---
