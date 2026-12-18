@@ -17,7 +17,7 @@ llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, provi
 ---
 
 <!-- block: content-split | variant: image-right | image: chiropractor-reviewing-practice-finances.jpg | alt: "Healthcare practice owner reviewing financial reports with an accountant in a clinic office" | query: "healthcare practice owner meeting accountant" -->
-## Caring for your practice, so you can care for your patients
+## Financial wellness for your practice
 
 You care for your patients. We'd like to care for you. Since 1996, Rehfeldt Group CPAs has been the Sarasota and Bradenton CPA firm for specialty healthcare practices, serving chiropractors, dermatologists, med spas and weight loss clinics. We take the time to understand what matters to you, then handle your accounting, tax work and planning questions with real care.
 
