@@ -32,7 +32,7 @@ At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare
 - **Clear answers on entity type and retirement plans.** Is your entity the right fit? Which retirement plan makes sense for you? We work through these together and give you guidance you can feel confident in.
 
 <!-- block: feature-grid | variant: 3-col -->
-## Accounting and tax support built around your practice
+## Accounting, tax and advisory support for your practice
 
 ### Day-to-day accounting handled for you
 icon: Calculator
@@ -58,6 +58,11 @@ Your practice income flows onto your personal return, so both get prepared with 
 icon: Lightbulb
 
 Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English. You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
+
+### Advisory Services
+icon: Compass
+
+We take the time to get to know your practice, then help you spot issues and find practical solutions. Learn more about our [Advisory Services](/services/advisory) and how we can support your next step.
 
 <!-- block: stats-bar | variant: 3-up -->
 ## More than 25 years of steady financial support for Bradenton healthcare practices
