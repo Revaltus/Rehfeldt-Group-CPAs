@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "trust-estate-planning-cpa.jpg"
 hero_image_alt: "CPA reviewing estate documents with a client at a table in a bright office"
 hero_subhead: "Trust and estate tax returns, projections and accounting handled by a CPA, so you can focus on family"
-hero_headline: "Settling an estate or trust is a lot. We carry the tax and accounting side."
+hero_headline: "Estate and trust planning services that lend support"
 answer_block: "A trust and estate planning CPA in Bradenton, FL prepares the fiduciary income tax returns, estate and gift tax returns (including Form 706) and tax projections that trustees and personal representatives need. Rehfeldt Group CPAs, founded in 1996, also reviews existing revocable trusts and wills from the tax side and assists first-time fiduciaries with the accounting. Services are bundled for a fixed monthly fee."
 eeat_signals: ["Founded in 1996 with over 25 years of experience","Kevin A. Hassall, CPA: estate and legacy tax planning for high-net-worth families","Team of CPAs plus Shulanda Coger, EA, for IRS notices and representation","AICPA affiliation","Fixed monthly fee, secure online platform and year-round tax support"]
 internal_links: [{"url":"/contact","reason":"Primary page CTA","anchor_text":"Book a trust and estate review"},{"url":"/services/tax","reason":"Year-round tax support related to trust and estate returns","anchor_text":"tax support"},{"url":"/who-we-are/kevin-a-hassall-cpa","reason":"Author credential for estate and legacy tax planning","anchor_text":"Kevin A. Hassall, CPA"},{"url":"/services","reason":"Parent services overview","anchor_text":"all services"}]
@@ -21,7 +21,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, p
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Settling an estate or trust is a lot. We carry the tax and accounting side.
+## Estate and trust planning services that lend support
 
 You were named trustee or personal representative, and now there are fiduciary duties, a stack of statements and deadlines nobody explained. We get it. Our Trust & Estate Planning Services take the tax and accounting work off your plate, so you can focus on your family and the decisions only you can make. If you need a trust and estate planning CPA in Bradenton, FL, we can take the tax work from here.
 
