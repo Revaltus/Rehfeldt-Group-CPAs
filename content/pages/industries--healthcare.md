@@ -59,11 +59,6 @@ icon: Lightbulb
 
 Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English. You get a recommendation and the reasoning behind it, not a stack of options to sort through alone.
 
-### Advisory Services
-icon: Compass
-
-We take the time to get to know your practice, then help you spot issues and find practical solutions. Learn more about our [Advisory Services](/services/advisory) and how we can support your next step.
-
 <!-- block: stats-bar | variant: 3-up -->
 ## More than 25 years of steady financial support for Bradenton healthcare practices
 
