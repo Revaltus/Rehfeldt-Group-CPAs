@@ -54,21 +54,6 @@ Thoughtful guidance and expertise every step of the way, including:
 - **25+** Years of experience guiding people through their financial lives
 - **4 CPAs and 1 EA** On the credentialed team
 
-<!-- block: process-steps | variant: vertical -->
-## How do we get started together?
-
-### Discovery call
-Tell us about your business: your accounts, your QuickBooks file, your employees and your pay schedule. We'll listen first, with no pressure.
-
-### Cleanup and setup
-We sort out any backlog for you and connect you to our secure online platform, so your first month starts with a clean slate.
-
-### Monthly rhythm
-We classify transactions, reconcile accounts, run payroll and deliver your financial statements, so you can focus on your patients, clients and family.
-
-### Quarterly check-in
-We sit down with you, answer your questions and look ahead at your taxes together, so nothing catches you off guard.
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Accounting and Payroll
 
