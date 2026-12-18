@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "cpa-advisory-meeting-bradenton.jpg"
 hero_image_alt: "Bradenton CPA walking a business owner through entity type and retirement plan options at a conference table"
 hero_subhead: "Get a clear, written answer on entity type, accounting system setup and retirement plans, without the research or second-guessing"
-hero_headline: "Advisory services for the big business decisions"
+hero_headline: "Big business decisions feel lighter with a CPA who knows your numbers"
 answer_block: "CPA advisory services are decision support from a CPA who knows your financial data, covering entity type analysis, accounting system setup and retirement plan analysis. Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, delivers written recommendations in a secure online environment. Year-round tax support means questions never wait for tax season."
 eeat_signals: ["Founded in 1996, with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch","Credentialed team: Terry E. Rehfeldt, CPA; Kevin A. Hassall, CPA; Rebecca S. Hodge, CPA; Tyler Nguyen, CPA; and Shulanda Coger, EA","Terry E. Rehfeldt, CPA brings nonprofit board leadership with Boys & Girls Club, Salvation Army and YMCA, and advises owners on integrating personal and business planning","AICPA affiliation listed among firm credentials","Work is done in a secure online environment","Year-round tax support"]
 internal_links: [{"url":"/services/tax","reason":"Year-round tax support is part of how advisory is delivered","anchor_text":"tax support"},{"url":"/who-we-are","reason":"Backs up the credentials of the team behind the advice","anchor_text":"Meet the team"},{"url":"/services/accounting","reason":"Related service for owners who set up a new accounting system","anchor_text":"accounting services"},{"url":"/industries/dentists","reason":"Dental practice owners are a primary audience for advisory","anchor_text":"CPA for dentists"}]
@@ -23,12 +23,14 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 <!-- block: intro-text | variant: centered -->
 ## Experienced guidance for the big decisions
 
-We take the time to understand what matters to you. Then we take the research and second-guessing off your plate, so choices about your entity type, accounting system and retirement plan come with a clear, written answer from a CPA who already knows your business.
+Running a business means making important decisions, often with questions that don't have easy answers. Many owners carry these questions on their own and make decisions without a clear view of their numbers. 
+
+At Rehfeldt Group CPAs, we believe your financial information should do more than meet filing requirements. It should help you lead your business with clarity. We turn financial statements into practical insight through budgeting and forecasting, cash flow planning, profitability analysis, year-round tax planning, and guidance on entity structure, growth, and succession. We bring hands-on experience with businesses, practices, and estates and trusts, so our advice reflects the realities of your industry. We listen first, explain options, and stay with you as your goals change, so every decision you make rests on a confident, well-informed plan.
 
 <!-- block: checklist-section | variant: standalone -->
 ## What we handle for you
 
-You shouldn't have to become an expert in tax structures or retirement plans to run your business well. Here is what we take off your plate.
+You shouldn't have to become an expert in tax structures or retirement plans to run your business well. Here is how we help:
 
 - **"I'm not sure my entity type is costing me in taxes."** We compare your current setup with the alternatives using your real numbers and give you a written recommendation.
 - **"My accounting setup doesn't fit how I work."** We build your accounting system and reporting around how your business actually earns and spends money.
@@ -93,7 +95,7 @@ A: Yes. We bring CFO-style guidance to owners without the cost of a full-time ex
 A: We work with clients in Bradenton, Sarasota, Lakewood Ranch and across Manatee County first, then statewide in Florida and nationwide. Because work happens in a secure online environment, you do not need to visit our office. Meet the credentialed CPAs and Enrolled Agent on our [team page](/who-we-are).
 
 <!-- block: cta-banner | variant: image-bg | image: cpa-consultation-bradenton.jpg | alt: "Friendly CPA talking with a client across a table in a bright office" | query: "CPA client consultation friendly office" -->
-## Talk through your business with a CPA
+## Your business success matters to us
 
 You don't have to navigate this alone. We'd welcome the opportunity to discuss your needs, with no pressure and no homework.
 
