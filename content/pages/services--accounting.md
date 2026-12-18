@@ -31,7 +31,7 @@ Running a practice or a business can be a lot. At Rehfeldt Group CPAs, we take t
 If the paperwork has been keeping you up at night, it may be time to let us help. Here is how our accounting and payroll services work when we step in and the tasks really leave your desk:
 
 - **Accounts that never quite reconcile.** We reconcile your accounts every month, so your balances match the bank and card statements and you can stop second-guessing them.
-- **Transactions stacking up in QuickBooks.** We classify transactions and track expenses daily, so nothing piles up and nothing gets forgotten.
+- **Transactions stacking up in your books.** We classify transactions and track expenses daily, so nothing piles up and nothing gets forgotten.
 - **Waiting on numbers.** You have online access to financial reports, so you can see where you stand whenever you want.
 - **Payroll deadlines.** Our team runs your payroll, so the people who count on you get paid correctly and on time, and the deadlines are ours to watch.
 
@@ -40,8 +40,8 @@ If the paperwork has been keeping you up at night, it may be time to let us help
 
 Thoughtful guidance and expertise every step of the way, including:
 
-- Reconciled accounts and transactions categorized in QuickBooks
-- Financial statements and reporting explained in plain English, so you feel confident reading them
+- Reconciled accounts and categorized transactions
+- Financial statements and reporting in simple explanations, so you feel confident reading them
 - Payroll processing, run by our team so it's one less thing to worry about
 - [Tax planning and tax preparation](/services/tax), with tax support available year-round
 - Quarterly business consulting: someone you can turn to for answers about what the numbers are saying
