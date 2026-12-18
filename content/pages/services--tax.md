@@ -8,7 +8,7 @@ secondary_keywords: ["CPA for dentists Bradenton FL","accountant for healthcare 
 canonical_url: "https://www.rehfeldtgroupcpa.com/services/tax"
 schema_markup: "Service"
 hero: "page-header"
-hero_headline: "Taxes off your plate, all year long"
+hero_headline: "Dependable tax support, all year long"
 hero_subhead: "Know your deadlines, your estimates and your numbers, with an experienced team handling the preparation and planning"
 hero_image_alt: "CPA and client reviewing tax documents together in a Bradenton office"
 answer_block: "Business and personal tax services cover tax preparation, electronic filing and year-round tax planning for companies and individuals. Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, provides them for dentists, specialty healthcare practices, real estate investors, service-based businesses, families and trustees in Bradenton, Sarasota and Lakewood Ranch."
@@ -28,7 +28,7 @@ At Rehfeldt Group CPAs, we understand that these concerns are about more than nu
 <!-- block: checklist-section | variant: standalone -->
 ## What we handle for you
 
-You don't have to navigate this alone. Here is what we take off your plate:
+You don't have to navigate this alone. Here is how we lighten the load:
 
 - **"I never know what I'll owe until it's too late."** We plan through the year, so estimates and year-end numbers don't catch you off guard.
 - **"Every property and entity makes my return more complicated."** We prepare your business, rental and personal returns together so they all line up.
@@ -95,7 +95,7 @@ A: Well before December. Equipment generally has to be placed in service by Dece
 A: Yes. We serve clients in Bradenton, Sarasota, Lakewood Ranch and across Manatee County, and we also work with clients throughout Florida and nationwide. Because documents and financial data live in a secure, online environment, you can work with us without driving to an office.
 
 <!-- block: cta-banner | variant: image-bg | image: tax-planning-consultation.jpg | alt: "CPA meeting with a business owner to discuss tax planning in an office" | query: "CPA consultation business owner office meeting" -->
-## Let's take taxes off your plate
+## Let us handle your taxes with care
 
 We'd welcome the opportunity to discuss your needs. Tell us about your business or personal tax situation, and we'll walk through what year-round support looks like.
 
