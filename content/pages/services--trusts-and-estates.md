@@ -28,7 +28,7 @@ Being named an executor, trustee, fiduciary, or personal representative is a mea
 At Rehfeldt Group CPAs, we serve as the bridge between the estate plan and the people responsible for carrying it out. Our team helps translate the terms of wills and trust documents into clear, practical steps with an explanation of the tax consequences depending on the trust's setup, and how income and distributions will be taxed to the trust or its beneficiaries. We work alongside your estate planning attorney, and we offer patient, knowledgeable guidance through it all, so you can fulfill your role with confidence and honor the wishes of the person who placed their trust in you.
 
 <!-- block: checklist-section | variant: standalone -->
-## How we help with trust and estate planning
+## What we handle for you
 
 We're here when you need us. Here's how we help:
 
