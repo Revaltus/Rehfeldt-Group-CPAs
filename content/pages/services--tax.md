@@ -10,6 +10,7 @@ schema_markup: "Service"
 hero: "hero-split"
 hero_headline: "Dependable tax support, all year long"
 hero_subhead: "Know your deadlines, your estimates and your numbers, with an experienced team handling the preparation and planning"
+hero_image: "tax-planning-consultation.jpg"
 hero_image_alt: "CPA and client reviewing tax documents together in a Bradenton office"
 answer_block: "Business and personal tax services cover tax preparation, electronic filing and year-round tax planning for companies and individuals. Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996, provides them for dentists, specialty healthcare practices, real estate investors, service-based businesses, families and trustees in Bradenton, Sarasota and Lakewood Ranch."
 eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch","Credentialed team: Terry E. Rehfeldt, CPA; Kevin A. Hassall, CPA; Rebecca S. Hodge, CPA; Tyler Nguyen, CPA; and Shulanda Coger, EA","Shulanda Coger, EA, leads IRS representation including audit support and notice response","Kevin A. Hassall, CPA, provides individual tax planning for retirees and executives with complex personal tax situations","Rebecca S. Hodge, CPA, advises growing private businesses and professionals with multi-state filings","Work is done in a secure, online environment","Year-round tax support, not just at filing time","AICPA credential listed for the firm"]
