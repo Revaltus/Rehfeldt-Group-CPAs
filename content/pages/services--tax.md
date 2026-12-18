@@ -95,7 +95,7 @@ A: Well before December. Equipment generally has to be placed in service by Dece
 A: Yes. We serve clients in Bradenton, Sarasota, Lakewood Ranch and across Manatee County, and we also work with clients throughout Florida and nationwide. Because documents and financial data live in a secure, online environment, you can work with us without driving to an office.
 
 <!-- block: cta-banner | variant: image-bg | image: tax-planning-consultation.jpg | alt: "CPA meeting with a business owner to discuss tax planning in an office" | query: "CPA consultation business owner office meeting" -->
-## Let us handle your taxes with care
+## Trust your business and personal taxes to our team
 
 We'd welcome the opportunity to discuss your needs. Tell us about your business or personal tax situation, and we'll walk through what year-round support looks like.
 
