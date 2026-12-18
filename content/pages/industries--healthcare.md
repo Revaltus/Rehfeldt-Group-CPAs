@@ -31,11 +31,6 @@ At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare
 - **Current financial statements.** See where your practice stands while the information is fresh, so you can make decisions with confidence.
 - **Clear answers on entity type and retirement plans.** Is your entity the right fit? Which retirement plan makes sense for you? We work through these together and give you guidance you can feel confident in.
 
-<!-- block: intro-text | variant: left-aligned -->
-## Imagine knowing your practice numbers all year
-
-Picture logging in on any given day and seeing exactly where the practice stands, with a team nearby to help you make sense of it. Our secure online platform gives you access to your financial data as it comes in, and CFO-style guidance helps you decide what to do with it, at a fraction of the cost. Learn more about our [Advisory Services](/services/advisory).
-
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting and tax support built around your practice
 
