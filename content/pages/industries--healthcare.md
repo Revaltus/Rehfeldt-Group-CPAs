@@ -19,11 +19,9 @@ llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, provi
 <!-- block: content-split | variant: image-right | image: chiropractor-reviewing-practice-finances.jpg | alt: "Healthcare practice owner reviewing financial reports with an accountant in a clinic office" | query: "healthcare practice owner meeting accountant" -->
 ## Financial wellness for your practice
 
-You care for your patients. We'd like to care for you. Since 1996, Rehfeldt Group CPAs has been the Sarasota and Bradenton CPA firm for specialty healthcare practices, serving chiropractors, dermatologists, med spas and weight loss clinics. We take the time to understand what matters to you, then handle your accounting, tax work and planning questions with real care.
+Running a specialty healthcare practice means caring for patients while also managing everything it takes to keep a business healthy. Chiropractors, dermatologists, and med spa owners often coordinate insurance reimbursements alongside cash-pay services, costly equipment purchases, provider compensation, retail product sales, and inventory of treatments and supplies. It's natural to wonder whether your practice is as profitable as it could be, whether your books show the full picture, and whether you're making the most of the tax opportunities available to you. 
 
-After more than 25 years, we know how a clinic's money actually moves, and we love making it simpler. If you are looking for a healthcare CPA in Bradenton, FL who will listen, explain things plainly and follow through, you are in good hands.
-
-The accounting, the tax work and the planning questions come to us. You get a clear picture of how your practice is doing, and you don't have to navigate any of it alone.
+At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare, and we're here to support the practitioners who make it work. We help you understand your financials to plan for equipment and expansion, and we advise you on current IRS requirements to ensure your practice remains compliant. With a trusted financial partner beside you, you can keep your focus on patient care and build a practice that lasts.
 
 <!-- block: checklist-section | variant: standalone -->
 ## How we make practice finances easier
