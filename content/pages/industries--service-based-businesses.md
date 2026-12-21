@@ -1,70 +1,69 @@
 ---
 title: "Service-based Businesses | Rehfeldt Group CPAs"
 url: "/industries/service-based-businesses"
-meta_title: "CPA for Service-Based Businesses Bradenton FL | Rehfeldt"
-meta_description: "Rehfeldt Group CPAs helps Bradenton service businesses with accounting, year-round tax advice and advisory for one fixed monthly fee. Book a free consultation."
-target_keyword: "CPA for service-based businesses Bradenton FL"
-secondary_keywords: ["accountant for service businesses Bradenton","tax accountant for service based business Bradenton FL","CPA firm near me Bradenton FL","small business accountant Bradenton FL","service business tax planning Bradenton","accounting firm for service providers Manatee County FL"]
+meta_title: "CPA for Small Service Businesses Near Bradenton | Rehfeldt"
+meta_description: "Rehfeldt Group CPAs is a CPA for small service businesses near Bradenton: accounting, year-round tax planning and advisory. Book time to talk."
+target_keyword: "CPA for small service businesses near Bradenton"
+secondary_keywords: ["CPA for service-based businesses Bradenton FL","accountant for service businesses Bradenton","small business accountant Bradenton FL","service business tax planning Bradenton","owner pay versus profit CPA Sarasota","accounting firm for service providers Lakewood Ranch"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/industries/service-based-businesses"
 schema_markup: "Service"
 hero: "page-header"
 hero_subhead: "See your numbers any day, and hand the accounting and tax details to a team that handles them"
-answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm, founded in 1996, that handles day-to-day accounting, business tax preparation, year-round tax advice and advisory for service-based businesses. Services are bundled for a fixed monthly fee with no surprise hourly bills, and clients see their financial data on a secure online platform."
-eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch businesses","Rebecca S. Hodge, CPA, can speak to business tax planning for growing private companies","Terry E. Rehfeldt, CPA, advises business owners on integrating personal and business planning, including succession, exit and retirement","Shulanda Coger, EA, an Enrolled Agent, supports IRS audit and notice response","AICPA affiliation","Fixed monthly fee and a secure online platform with real-time access to financial data"]
-internal_links: [{"url":"/services/advisory","reason":"Links the real-time numbers question to the firm's core advisory service page","anchor_text":"see how our advisory services work"},{"url":"/services/accounting","reason":"Connects the day-to-day accounting card to the full accounting service page","anchor_text":"See our accounting services"},{"url":"/services/tax","reason":"Connects the tax planning card to the tax service page","anchor_text":"Explore our tax services"},{"url":"/resources/blog/the-ultimate-cheat-sheet-for-business-entity-selection","reason":"Supports the entity type question with a deeper resource","anchor_text":"business entity selection cheat sheet"}]
+answer_block: "Rehfeldt Group CPAs is a CPA for small service businesses near Bradenton, FL, founded in 1996. The firm handles accounting and payroll, business and personal tax preparation, year-round tax planning and advisory, with clear financial statements on a secure online platform."
+eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch businesses","Rebecca S. Hodge, CPA, can speak to business tax planning for private companies","Terry E. Rehfeldt, CPA, advises business owners on integrating personal and business planning, including succession, exit and retirement","Shulanda Coger, EA, an Enrolled Agent, supports IRS audit and notice response","AICPA affiliation","Year-round tax support and a secure online environment with online financial statements"]
+internal_links: [{"url":"/services/advisory","reason":"Connects the advisory card to the firm's advisory service page","anchor_text":"Advisory Services"},{"url":"/services/accounting","reason":"Connects the day-to-day accounting card to the full accounting service page","anchor_text":"See our accounting services"},{"url":"/services/tax","reason":"Connects the tax planning card to the tax service page","anchor_text":"Explore our tax services"},{"url":"/resources/blog/the-ultimate-cheat-sheet-for-business-entity-selection","reason":"Supports the entity type question with a deeper resource","anchor_text":"business entity selection cheat sheet"}]
 faq_block: [{"answer":"Yes. Our home base is Bradenton, and we regularly work with owners in Sarasota, Lakewood Ranch and St. Petersburg. Beyond those cities we serve clients across Florida and nationwide. Because the work runs on a secure online platform, you can share documents and check your financial data from anywhere, so distance never slows anything down.","question":"Do you work with service businesses outside Bradenton?"},{"answer":"Yes. Rehfeldt Group CPAs is based in Bradenton, in Manatee County, and has worked with business owners since 1996. We also serve Sarasota and Lakewood Ranch, with clients across Florida and nationwide through our secure online platform. Service providers get accounting, business tax planning and advisory handled by one team for a fixed monthly fee.","question":"Are you an accounting firm for service providers in Manatee County?"},{"answer":"Your services are bundled into one fixed monthly fee instead of an hourly meter, so you know the cost before the month starts. It covers day-to-day accounting such as account reconciliation and categorizing transactions into QuickBooks, access to your financial reports, and year-round tax support. We confirm the exact scope with you during your consultation.","question":"What does the fixed monthly fee cover?"},{"answer":"We look at your numbers throughout the year, not just in March. Business tax preparation and electronic filing happen at filing time, but the planning happens before that: reviewing estimated payments, big purchases and hiring decisions while there's still time to act. Ask a question in any month and tax support is available.","question":"How does service business tax planning work through the year?"},{"answer":"Revisit it when the business changes: higher revenue, a new owner, added employees, or a move from side income to full-time work. An entity type analysis compares your current structure, such as a sole proprietorship, LLC or S corporation, against how the business runs today. Our business entity selection cheat sheet is a good place to start reading.","question":"When should I revisit my business entity type?"},{"answer":"Yes. Your financial statements and reports sit on the secure online platform and update as your transactions are categorized in QuickBooks. You can check where the business stands on a Tuesday afternoon without calling anyone. If a number looks off, ask and we'll walk you through what it means and what to do about it.","question":"Can I see my financial statements whenever I want?"},{"answer":"Yes. A retirement plan analysis looks at the options open to a business owner and how they fit your income, your team and your tax picture. Terry E. Rehfeldt, CPA, also advises owners on bringing personal and business planning together, including succession, exit and retirement, so your own future gets as much attention as the business.","question":"Do you help business owners plan for their own retirement?"},{"answer":"Send it to us before you respond. Shulanda Coger, EA, an Enrolled Agent, supports clients with IRS representation, including audit support and notice response. Enrolled Agents are federally authorized to represent taxpayers before the IRS. The sooner we see the notice, the more time there is to answer it properly.","question":"What should I do if my business gets an IRS notice?"}]
-llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, serves service-based businesses with day-to-day accounting, business tax preparation and planning, year-round tax advice and advisory for a fixed monthly fee, with real-time financial reports on a secure online platform."
+llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, is a CPA for small service businesses near Bradenton, offering accounting and payroll, business and personal tax planning, and advisory, with financial statements on a secure online platform."
 ---
 
-<!-- block: content-split | variant: image-right | image: service-business-owner-meeting.jpg | alt: "Accountant and service business owner reviewing financial reports together on a laptop" | query: "accountant meeting small business owner" -->
-## Your business runs on your time, so your accounting shouldn't
+<!-- block: intro-text | variant: centered -->
+## Financial wellness for your service business
 
-Rehfeldt Group CPAs is a CPA firm for service-based businesses in Bradenton, FL, handling accounting, tax and advisory work for owners in Bradenton, Sarasota and Lakewood Ranch. Everything runs on a secure online platform for one fixed monthly fee, with no surprise hourly bills, so the paperwork stops getting squeezed out by the work you deliver.
+Running a service business means your time is the product. You're serving clients, leading a team and solving problems all day, and the finances often wait until the evening. Many owners wonder whether the business is truly profitable, whether the books show the full picture, and whether tax opportunities are slipping by.
 
-Rehfeldt Group CPAs has been taking that load off business owners' plates since 1996. After more than 25 years, we know how a service business actually runs.
+At Rehfeldt Group CPAs, we understand how a service business really runs. Since 1996, we've supported owners in Bradenton, Sarasota and Lakewood Ranch with accounting, tax and advisory work on a secure online platform. We take the time to understand what matters to you, so you can focus on your clients while we handle the numbers.
 
-Your accounting lives on a secure online platform, so your financial data is there whenever you want it. Everything is bundled into a fixed monthly fee, which means no surprise hourly bills. If you've been looking for an accountant for service businesses Bradenton owners can call without watching the clock, this is how we work.
+<!-- block: content-split | variant: image-right | image: service-business-owner-meeting.jpg | alt: "Service business owner and CPA reviewing monthly financial statements together on a laptop" | query: "accountant meeting service business owner reviewing financial statements" -->
+## The issues service-based businesses face.
 
-<!-- block: checklist-section | variant: standalone -->
-## Where do service business owners get stuck?
+- **Uneven cash flow:** Clients pay on different schedules while payroll and rent come due on fixed dates, so a strong month can still feel tight.
+- **Owner pay versus profit:** It's hard to know what you can safely take home when your paycheck and the business's profit aren't the same number.
+- **An entity structure that no longer fits:** The sole proprietorship, LLC or S corporation you chose years ago may not match the business you run today.
+- **Tax surprises at filing time:** Without year-round planning, estimated payments and deductions get sorted out too late to help.
+- **Late or unclear financial statements:** Without clear monthly financial statements, decisions rest on guesses instead of current numbers.
 
-- **You can't see current numbers.** Decisions made on a report that's weeks old are guesses. Real-time access to your financial reports lets you check where things stand any day you like.
-- **April brings tax surprises.** A bill you didn't see coming is usually a planning gap, not bad luck. Year-round tax advice means you hear about it while there's still time to plan.
-- **You're not sure your entity type still fits.** The structure you picked at the start may not match the business you run now. An entity type analysis tells you whether it does.
-- **There's no clear retirement plan for you.** Employees get attention, and the owner's plan often waits. A retirement plan analysis puts your own future on the list.
+<!-- block: content-prose -->
+## How we help.
 
-<!-- block: intro-text | variant: left-aligned -->
-## What if you knew your numbers in real time?
-
-Imagine opening a report on a Tuesday and seeing exactly where the business stands. We get to know your business, spot what's slowing it down, and suggest practical fixes in plain English. If you'd like to see how it works, [see how our advisory services work](/services/advisory).
+Accurate accounting means your records are current, so you can see whether the business is really profitable. Clear financial statements and cash flow planning show what's coming before it arrives. Proactive, year-round tax planning keeps April from bringing surprises. And we help you build a structure and an owner pay plan around your goals, with thoughtful guidance every step of the way.
 
 <!-- block: feature-grid | variant: 3-col -->
-## How does Rehfeldt Group CPAs help service businesses in Bradenton?
+## Accounting, tax and advisory support for your business.
 
-### Day-to-day accounting, handled
+### Accounting and payroll handled for you
 icon: Calculator
 
-Our team handles account reconciliation and categorizes your transactions into QuickBooks, so your records stay current without you touching them. Think of us as the small business accountant Bradenton FL owners call so they can stay focused on the work. [See our accounting services](/services/accounting).
+We handle account reconciliation, categorize transactions into QuickBooks and run payroll for a fixed monthly fee. Your records stay current without you touching them. [See our accounting services](/services/accounting).
 
-### Real-time financial reports
+### Online financial reports
 icon: ChartLine
 
-Log in to the secure online platform and see your financial statements and reports as they stand today. No waiting for month-end, and no emailing files back and forth.
+Log in to our secure online platform and see your financial statements as they stand today. No waiting and no emailing files back and forth.
 
 ### Business tax preparation and planning
 icon: FileCheck
 
-Your business return is prepared and filed electronically, backed by service business tax planning Bradenton owners can count on. The return reflects a plan made during the year, not a scramble in March. [Explore our tax services](/services/tax).
+Your business return is prepared and filed electronically, backed by year-round planning. Tax support is available all year, so questions don't wait for filing season. [Explore our tax services](/services/tax).
 
-### Year-round tax advice
-icon: Calendar
+### Personal tax preparation for owners
+icon: User
 
-Thinking about a new vehicle, a hire, or a price increase? Ask before you act. Tax support is available all year, so questions don't wait until filing season.
+Your business income flows onto your personal return. We prepare both together, so owner pay and personal taxes are planned as one picture.
 
 ### Advisory for the big decisions
 icon: Lightbulb
 
-Entity type analysis, accounting system setup and retirement plan analysis, explained without jargon. It's CFO-style guidance at a fraction of the cost.
+Entity type analysis, accounting system setup and retirement plan analysis, explained in plain English. Learn more about our [Advisory Services](/services/advisory).
 
 <!-- block: faq-accordion -->
 ## Common questions from service business owners
@@ -94,11 +93,11 @@ A: Yes. A retirement plan analysis looks at the options open to a business owner
 A: Send it to us before you respond. Shulanda Coger, EA, an Enrolled Agent, supports clients with IRS representation, including audit support and notice response. Enrolled Agents are federally authorized to represent taxpayers before the IRS. The sooner we see the notice, the more time there is to answer it properly.
 
 <!-- block: cta-banner | variant: image-bg | image: service-owner-bright-office.jpg | alt: "Service business owner smiling at a desk in a bright, modern office" | query: "small business owner office smiling" -->
-## Ready to stop worrying about your accounting and taxes?
+## Ready to take the numbers off your plate?
 
-Hand us the details. Our CPA firm near Bradenton handles the accounting, the filing and the planning, so you can get back to your clients.
+You don't have to navigate this alone. We'd welcome the opportunity to discuss your needs, and we'll handle the details so you can get back to your clients.
 
-[Book a free consultation](/contact)
+[Book time to talk with us](/contact)
 
 
 ---
