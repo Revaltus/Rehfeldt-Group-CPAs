@@ -17,11 +17,13 @@ llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, is a 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Financial wellness for your service business
+## Steady guidance for service-based businesses
 
-Running a service business means your time is the product. You're serving clients, leading a team and solving problems all day, and the finances often wait until the evening. Many owners wonder whether the business is truly profitable, whether the books show the full picture, and whether tax opportunities are slipping by.
+Service-based businesses keep communities running, and their owners often work long hours both in the field and behind the scenes. Daycare centers, landscaping companies, pressure washing businesses, and other service providers commonly manage seasonal or uneven cash flow, payroll for hourly and seasonal staff, vehicle and equipment costs, and pricing that has to cover labor, fuel, and supplies while staying competitive. Daycare owners may also be tracking tuition payments, staffing costs, and program funding. Field service companies often need to understand job costs and decide when to add crews, trucks, or new equipment.
 
-At Rehfeldt Group CPAs, we understand how a service business really runs. Since 1996, we've supported owners in Bradenton, Sarasota and Lakewood Ranch with accounting, tax and advisory work on a secure online platform. We take the time to understand what matters to you, so you can focus on your clients while we handle the numbers.
+As the business grows, the questions grow too: Are workers classified correctly? Is the business structured in the most tax-efficient way? Are estimated taxes on track?
+
+At Rehfeldt Group CPAs, we understand how service businesses operate, and we value the dedication it takes to build one. Our Bradenton-based team serves owners in Sarasota, Lakewood Ranch, throughout Florida and across the United States. We provide accounting, payroll support, tax preparation, year-round tax planning, and advisory services designed around the way you work. With clear numbers and proactive planning, you can grow your business with confidence and keep doing what you do best.
 
 <!-- block: content-split | variant: image-right | image: service-business-owner-meeting.jpg | alt: "Service business owner and CPA reviewing monthly financial statements together on a laptop" | query: "accountant meeting service business owner reviewing financial statements" -->
 ## The issues service-based businesses face.
