@@ -24,12 +24,13 @@ Running a specialty healthcare practice means caring for patients while also man
 At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare, and we're here to support the practitioners who make it work. We help you understand your financials to plan for equipment and expansion, and we advise you on current IRS requirements to ensure your practice remains compliant. With a trusted financial partner beside you, you can keep your focus on patient care and build a practice that lasts.
 
 <!-- block: checklist-section | variant: standalone -->
-## How we make practice finances easier
+## The issues specialty healthcare practices face
 
-- **Someone you can turn to for answers.** Have a question about your numbers, your taxes or a big decision? Pick up the phone. We are glad to help, and we will explain things in plain English.
-- **Tax support all year long.** Our tax support runs year-round, so planning happens while it can still make a difference, and filing season feels calm instead of rushed.
-- **Current financial statements.** See where your practice stands while the information is fresh, so you can make decisions with confidence.
-- **Clear answers on entity type and retirement plans.** Is your entity the right fit? Which retirement plan makes sense for you? We work through these together and give you guidance you can feel confident in.
+- **Unpredictable cash flow:** When insurance reimbursements, cash-pay services, and prepaid packages all come in on different timelines, it's hard to know what the practice has actually earned and what's available to spend.
+- **Costly equipment decisions:** Lasers, imaging systems, and treatment devices are major investments, and choosing whether to buy, lease, or finance them affects both cash flow and taxes.
+- **Complex payroll and provider pay:** Commission and production-based pay, plus correctly classifying employees and contractors, make payroll one of the most detailed parts of running a practice.
+- **Limited view of profitability:** Without clear financial reporting, it's difficult to tell which services, providers, or products are truly driving the practice forward.
+- **Tax planning and business structure:** As a practice grows, the wrong entity structure or a lack of year-round planning can lead to higher taxes and year-end surprises.
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your practice
