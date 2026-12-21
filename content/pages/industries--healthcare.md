@@ -32,6 +32,11 @@ At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare
 - **Limited view of profitability:** Without clear financial reporting, it's difficult to tell which services, providers, or products are truly driving the practice forward.
 - **Tax planning and business structure:** As a practice grows, the wrong entity structure or a lack of year-round planning can lead to higher taxes and year-end surprises.
 
+<!-- block: content-prose -->
+## How We Help
+
+Rehfeldt Group CPAs provides accurate accounting, clear financial reporting, and cash flow planning, so you always know where your practice stands and what it can afford. We guide you through equipment and growth decisions, support compliant provider compensation, and show you which services and providers contribute most to your bottom line. With proactive, year-round tax planning and a business structure designed around your goals, we give you the confidence to grow your practice while keeping your focus on patient care.
+
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your practice
 
