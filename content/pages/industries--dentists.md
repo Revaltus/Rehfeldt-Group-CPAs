@@ -2,84 +2,71 @@
 title: "Dentists | Rehfeldt Group CPAs"
 url: "/industries/dentists"
 meta_title: "CPA for Dentists Bradenton FL | Rehfeldt Group CPAs"
-meta_description: "Rehfeldt Group CPAs: Bradenton CPA for dentists and specialty dentists. Tax, accounting and advisory for one fixed monthly fee since 1996. Talk with us."
+meta_description: "CPA for dentists in Bradenton, FL. Tax, accounting and advisory for dentists and specialty dentists, with year-round support since 1996."
 target_keyword: "CPA for dentists Bradenton FL"
-secondary_keywords: ["dental practice accountant Bradenton","dentist tax accountant Bradenton FL","dental CPA firm near me","accountant for dental offices Manatee County","dental practice tax planning Florida","dental office accounting services Sarasota Bradenton","dental practice financial advisor Bradenton"]
+secondary_keywords: ["dental practice accountant Bradenton","dentist tax accountant Bradenton FL","CPA for specialty dentists Bradenton","accountant for orthodontists and endodontists Sarasota","dental practice tax planning Florida","dental office accounting Lakewood Ranch","dental practice financial advisor Bradenton"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/industries/dentists"
 schema_markup: "Service"
 hero: "page-header"
 hero_subhead: "Know where your practice stands every month, and keep tax surprises and hourly bills off your desk"
-answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 that serves dentists and specialty dentists with tax planning and preparation, accounting, and advisory services. Services are bundled for a fixed monthly fee, with year-round tax support and real-time access to financial reports on a secure online platform."
-eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch","Dentists and specialty dentists are among the firm's ideal long-time clients","Team of CPAs (Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge, Tyler Nguyen) and an Enrolled Agent (Shulanda Coger)","AICPA credentials listed for the firm","Fixed monthly fee, year-round tax support and secure online platform with access to financial data"]
-internal_links: [{"url":"/services/advisory","reason":"Core advisory service page referenced in the solution section","anchor_text":"Advisory Services"},{"url":"/services/tax","reason":"Supports the dental practice tax planning card","anchor_text":"tax services"},{"url":"/services/accounting","reason":"Supports the Accounting and Payroll card","anchor_text":"accounting"},{"url":"/services","reason":"Shows what the fixed monthly fee covers","anchor_text":"everything we offer"}]
+answer_block: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 that serves dentists and specialty dentists with accounting and payroll, business and personal tax preparation and planning, and advisory services. Clients get year-round tax support and online access to financial statements in a secure online environment."
+eeat_signals: ["Founded in 1996 with over 25 years of experience serving Bradenton, Sarasota and Lakewood Ranch","Dentists and specialty dentists are among the firm's ideal clients","Team of CPAs (Terry E. Rehfeldt, Kevin A. Hassall, Rebecca S. Hodge, Tyler Nguyen) and an Enrolled Agent (Shulanda Coger)","AICPA credentials listed for the firm","Year-round tax support and a secure online environment with access to financial data"]
+internal_links: [{"url":"/services/advisory","reason":"Supports the advisory card for big practice decisions","anchor_text":"Advisory Services"},{"url":"/services/tax","reason":"Supports the business tax planning card","anchor_text":"tax services"},{"url":"/services/accounting","reason":"Supports the accounting and payroll card","anchor_text":"accounting"}]
 faq_block: [{"answer":"A CPA who works with dental practices handles the tax return, the day-to-day accounting and the planning around them. That includes practice and personal returns, financial statements, and advice on entity type, equipment purchases and retirement plans. At Rehfeldt Group CPAs, those services are bundled for a fixed monthly fee.","question":"What does a CPA for dentists in Bradenton, FL actually do?"},{"answer":"Yes. We prepare business and personal returns and e-file them, and one team looks at both. That matters for dentists because owner pay, distributions, retirement contributions and practice purchases all affect your personal tax at the same time. Seeing both returns together avoids planning one at the expense of the other.","question":"Can you do both my practice return and my personal return?"},{"answer":"Before you sign for a new chair, scanner or imaging system, talk to us. Tax rules such as Section 179 and bonus depreciation can let owners deduct some equipment costs sooner, subject to limits. We run the numbers with your cash flow and year-end tax picture in mind, so the purchase makes sense for both.","question":"How should I think about buying equipment for my practice?"},{"answer":"We work with both. Orthodontists, periodontists, endodontists, oral surgeons, pediatric dentists and general practices all appear on our client list of dentists and specialty dentists. Billing patterns and overhead differ between specialties, so we get to know how your practice runs before recommending anything.","question":"Do you work with specialty dentists, or only general practices?"},{"answer":"Probably. We serve dentists and other practice owners in Bradenton, Sarasota and Lakewood Ranch first, and we also work with clients across Florida and nationwide. Because everything runs on a secure online platform, you don't need to be down the street. Local practices in Manatee County can also meet us at our Bradenton office.","question":"I'm a dental practice owner outside Bradenton. Can you still help?"},{"answer":"The fixed monthly fee bundles the services we agree to provide for your practice, so there are no surprise hourly bills when you call with a question. The scope depends on what you need, whether that's accounting, tax support, advisory or a mix. We confirm it up front, before any work begins.","question":"What does the fixed monthly fee cover?"},{"answer":"Log in to our secure online platform, where your financial data and reports are available in real time. Because we keep your transactions categorized in QuickBooks throughout the month, the reports reflect where things stand now, not where they stood at the last close. You can check them anytime.","question":"How do I see my practice's financial statements during the month?"},{"answer":"Yes. Retirement plan analysis for you and your team is part of what we do, and Terry E. Rehfeldt, CPA advises business owners on succession, exit and retirement alongside personal financial planning. The earlier we start talking, the more options you have for timing, structure and tax.","question":"Can you help me plan for selling the practice or retiring?"},{"answer":"Send it to us before you respond. Shulanda Coger, EA, an Enrolled Agent, supports clients with IRS notices, audits and tax reviews. Most notices have a deadline, and the right reply depends on what the letter actually says. Having a professional read it first usually takes the stress out of the situation.","question":"What if I get a letter from the IRS?"}]
-llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996, serves dentists and specialty dentists with tax planning and preparation, accounting, entity type analysis and retirement plan analysis, bundled for a fixed monthly fee with real-time financial reports on a secure online platform."
+llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996, serves dentists and specialty dentists with accounting and payroll, business and personal tax planning, entity type analysis and retirement plan analysis, with year-round tax support and online financial statements in a secure online environment."
 ---
 
-<!-- block: content-split | variant: image-right | image: dentist-practice-owner-office.jpg | alt: "Dentist and accountant reviewing practice financial reports together at a desk" | query: "dentist reviewing finances with accountant" -->
-## Your practice is busy. Your accounting shouldn't add to it.
-
-Rehfeldt Group CPAs is a Bradenton CPA firm that handles the accounting and tax side of practice ownership for dentists and specialty dentists. Founded in 1996, we work for a fixed monthly fee, so between chair time, associates and the next equipment purchase, accounting never adds to your evenings.
-
-Looking for a CPA for dentists in Bradenton, FL? Dentists and specialty dentists have been clients of Rehfeldt Group CPAs since we opened in 1996. We handle the accounting and tax side of practice ownership, so you can stay focused on patients.
-
-Everything runs through a secure online platform, with access to your financial data whenever you want to look. No waiting on a callback to find out where the practice stands.
-
-<!-- block: checklist-section | variant: standalone -->
-## Where do dental practice finances get stressful?
-
-- **Tax surprises.** A strong production year can turn into a bill nobody saw coming when planning only happens in March. Our tax support is available year-round, so equipment buys, owner pay and estimates get a look before the deadline.
-- **Late financial statements.** If last month's numbers show up well into the next month, they can't guide any decision. You get real-time access to financial reports instead.
-- **An ownership structure nobody has revisited.** The entity you picked when you opened or bought in may not fit the practice you run today. An entity type analysis tells you whether it still does.
-- **Unpredictable hourly bills.** It's hard to call your accountant when every question might start a meter. Our services are bundled for a fixed monthly fee, so you can ask.
-
 <!-- block: intro-text | variant: centered -->
-## What if you knew your numbers every month?
+## Financial wellness for your dental practice
 
-We get to know your practice first: how you staff, what you plan to buy and where you want to be in five years. Then we spot problems and find solutions before they become expensive surprises. That is the idea behind our [Advisory Services](/services/advisory).
+Running a dental practice means long days at the chair, a team to lead and equipment that is never cheap. Many owners quietly wonder whether the practice is as profitable as it should be, whether the books show the full picture, and whether tax opportunities are slipping by.
+
+At Rehfeldt Group CPAs, we understand how your practice runs, whether you are a general dentist, endodontist, orthodontist or oral surgeon. We take the time to understand what matters to you, then handle the accounting, tax and planning around it. You focus on your patients, and we handle the numbers.
+
+<!-- block: content-split | variant: image-right | image: dentist-practice-owner-office.jpg | alt: "Dentist and accountant reviewing practice financial statements together at a desk" | query: "dentist reviewing finances with accountant" -->
+## The issues dentists and specialty dentists face.
+
+- **Tax surprises:** Without year-round planning, a strong production year can turn into a bill nobody expected.
+- **Late financial statements:** Numbers that arrive long after the month closes can't help you make decisions today.
+- **Ownership structure:** The entity you chose when you opened or bought in may no longer fit the practice you run.
+- **Equipment and technology purchases:** Chairs, scanners and imaging systems are big outlays, and the timing affects both cash flow and taxes.
+- **Associate pay:** Paying associates fairly while protecting your own take-home takes careful planning.
+
+<!-- block: content-prose -->
+## How we help.
+
+We keep your accounting accurate, so you can trust the numbers behind every decision. Clear financial statements arrive while the month is still fresh, which solves the late reporting problem. Cash flow planning helps you time equipment, technology and associate pay with confidence. Proactive, year-round tax planning means fewer surprises, and we look at your ownership structure so it is built around your goals. You don't have to navigate this alone.
 
 <!-- block: feature-grid | variant: 3-col -->
-## How does Rehfeldt Group CPAs help dental practices?
+## Accounting, tax and advisory support for your dental practice.
 
-### Dental practice tax planning and preparation
-icon: FileCheck
-
-As your dentist tax accountant in Bradenton, FL, we prepare business and personal returns and e-file them for you. Advice continues year-round, so decisions about equipment, owner compensation and estimated payments are made with the tax result in view. See our [tax services](/services/tax).
-
-### Accounting and Payroll, handled for you
+### Accounting and payroll, handled for you
 icon: Calculator
 
-Your dental practice accountant in Bradenton takes the daily work off your team. We reconcile accounts, classify daily transactions, track expenses and categorize everything into QuickBooks. Learn more about [accounting](/services/accounting).
+We take the daily accounting and payroll for your practice off your team's plate. Transactions are reconciled and categorized in QuickBooks, so your records stay current. Learn more about [accounting](/services/accounting).
 
-### Real-time financial reports
+### Online financial reports
 icon: ChartLine
 
-Your financial statements and reports are available on our secure online platform, not mailed to you weeks later. Check overhead and cash position when you need to.
+Your financial statements are available in our secure online environment, so you can check overhead and cash position when you want to, not weeks after the month ends.
 
-### Entity type analysis
-icon: Building
+### Business tax preparation and planning
+icon: FileCheck
 
-Is your practice set up the right way for the way you own it now? We review your entity type and tell you plainly whether a change would help. It's a useful check before you add a partner or buy into a second location.
+We prepare and e-file your practice return and plan with you all year. Equipment, technology and associate pay decisions get a tax review before you commit. See our [tax services](/services/tax).
 
-### Retirement plan analysis
-icon: PiggyBank
+### Personal tax preparation for dentists
+icon: User
 
-We look at retirement plan options for you as the owner and for your team. The goal is a plan that fits your cash flow and helps you build your own nest egg without making payroll harder.
+Owner pay, distributions and retirement contributions all shape your personal return. We prepare it with your practice return in view, so one team sees the whole picture.
 
-<!-- block: intro-text | variant: centered -->
-## Founded in 1996, and still right here in Bradenton
+### Advisory for the big decisions
+icon: Compass
 
-Rehfeldt Group CPAs has served Bradenton, Sarasota and Lakewood Ranch for more than 25 years. CPAs and an Enrolled Agent work together on one team, so tax, accounting and advisory questions land with people who already know your file.
-
-<!-- block: content-split | variant: image-left | image: secure-online-platform-review.jpg | alt: "Dental practice owner viewing financial dashboard on a laptop in a modern office" | query: "business owner reviewing financial dashboard laptop" -->
-## How does a fixed monthly fee and secure online platform work for your practice?
-
-We learn how your practice operates, set up your accounting on the secure online platform and take over the daily work. You see reports whenever you like, and you reach us during tax season and all the other months too.
-
-The fee is fixed and monthly, so you can pick up the phone with a question. Want to know what's covered? Take a look at [everything we offer](/services).
+Buying into a practice, adding a partner or opening a second location deserves a second set of eyes. Our [Advisory Services](/services/advisory) include entity type and retirement plan analysis.
 
 <!-- block: faq-accordion -->
-## Common questions from dentists
+## Common questions from dental practice owners
 
 **Q: What does a CPA for dentists in Bradenton, FL actually do?**
 A: A CPA who works with dental practices handles the tax return, the day-to-day accounting and the planning around them. That includes practice and personal returns, financial statements, and advice on entity type, equipment purchases and retirement plans. At Rehfeldt Group CPAs, those services are bundled for a fixed monthly fee.
@@ -109,11 +96,11 @@ A: Yes. Retirement plan analysis for you and your team is part of what we do, an
 A: Send it to us before you respond. Shulanda Coger, EA, an Enrolled Agent, supports clients with IRS notices, audits and tax reviews. Most notices have a deadline, and the right reply depends on what the letter actually says. Having a professional read it first usually takes the stress out of the situation.
 
 <!-- block: cta-banner | variant: image-bg | image: dental-office-consultation.jpg | query: "dentist consultation accountant office meeting" -->
-## Ready to get your dental practice numbers off your plate?
+## Ready to take the numbers off your plate?
 
-Tell us about your practice. We'll listen, answer your questions and show you how we'd take the accounting and tax work off your desk.
+Tell us about your practice, and we will listen first. We'd welcome the opportunity to discuss your needs.
 
-[Talk with a dental CPA](/contact)
+[Book time to talk with us](/contact)
 
 ---
 ## SEO & AIO Metadata
