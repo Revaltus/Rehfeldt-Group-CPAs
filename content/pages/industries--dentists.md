@@ -17,7 +17,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Financial wellness for your dental practice
+## Detail-driven accounting for precision dentistry
 
 Running a dental practice means long days at the chair, a team to lead and equipment that is never cheap. Many owners quietly wonder whether the practice is as profitable as it should be, whether the books show the full picture, and whether tax opportunities are slipping by.
 
