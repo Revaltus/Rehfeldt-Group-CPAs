@@ -23,7 +23,7 @@ Running a specialty healthcare practice means caring for patients while also man
 
 At Rehfeldt Group CPAs, we understand the financial side of specialty healthcare, and we're here to support the practitioners who make it work. We help you understand your financials to plan for equipment and expansion, and we advise you on current IRS requirements to ensure your practice remains compliant. With a trusted financial partner beside you, you can keep your focus on patient care and build a practice that lasts.
 
-<!-- block: checklist-section | variant: standalone -->
+<!-- block: content-split | variant: image-right | image: healthcare-practice-owner-reviewing-finances.jpg | alt: "Healthcare practice owner reviewing financial reports at a desk" | query: "healthcare practice owner reviewing financial reports clinic office" -->
 ## The issues specialty healthcare practices face
 
 - **Unpredictable cash flow:** When insurance reimbursements, cash-pay services, and prepaid packages all come in on different timelines, it's hard to know what the practice has actually earned and what's available to spend.
