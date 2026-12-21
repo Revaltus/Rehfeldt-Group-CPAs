@@ -35,7 +35,7 @@ At Rehfeldt Group CPAs, we understand how your practice runs, whether you are a 
 <!-- block: content-prose -->
 ## How we help.
 
-We keep your accounting accurate, so you can trust the numbers behind every decision. Clear financial statements arrive while the month is still fresh, which solves the late reporting problem. Cash flow planning helps you time equipment, technology and associate pay with confidence. Proactive, year-round tax planning means fewer surprises, and we look at your ownership structure so it is built around your goals. You don't have to navigate this alone.
+We keep your accounting accurate, so you can trust the numbers behind every decision. Clear financial statements arrive while the month is still fresh, which solves the late reporting problem. Cash flow planning helps you time equipment, technology and associate pay with confidence. Proactive, year-round tax planning means fewer surprises, and we look at your ownership structure so it's built around your goals. 
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your dental practice.
