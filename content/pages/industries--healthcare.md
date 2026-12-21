@@ -16,7 +16,7 @@ faq_block: [{"question":"What does a CPA for a medical practice actually do?","a
 llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, provides accounting, tax and advisory services to specialty healthcare practices (chiropractors, dermatologists, med spas, weight loss clinics) with year-round tax support, secure online access to financial data and a caring, personal approach."
 ---
 
-<!-- block: content-split | variant: image-right | image: chiropractor-reviewing-practice-finances.jpg | alt: "Healthcare practice owner reviewing financial reports with an accountant in a clinic office" | query: "healthcare practice owner meeting accountant" -->
+<!-- block: intro-text | variant: centered -->
 ## Financial wellness for your practice
 
 Running a specialty healthcare practice means caring for patients while also managing everything it takes to keep a business healthy. Chiropractors, dermatologists, and med spa owners often coordinate insurance reimbursements alongside cash-pay services, costly equipment purchases, provider compensation, retail product sales, and inventory of treatments and supplies. It's natural to wonder whether your practice is as profitable as it could be, whether your books show the full picture, and whether you're making the most of the tax opportunities available to you. 
