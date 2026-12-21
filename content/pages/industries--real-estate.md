@@ -17,11 +17,11 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Financial wellness for your real estate portfolio
+## Clear Financial Strategy for Every Property and Portfolio
 
-Owning rental property means juggling tenants, repairs and rent, while also keeping track of what each property really earns. Many investors worry about whether their books show the full picture, whether depreciation is being claimed, and whether tax opportunities are slipping by.
+Real estate investing offers great opportunities, and it also comes with financial and tax decisions that can shape your long-term results. Whether you buy, finance, improve, manage, or fund properties, you may face questions about how to structure ownership, track income and expenses across several properties, separate repairs from capital improvements, and make the most of depreciation. Larger decisions bring their own considerations: Is a cost segregation study worthwhile? How should a 1031 exchange be timed? How do passive activity rules affect your losses? Does a fix-and-flip project carry different tax treatment than a long-term rental?
 
-At Rehfeldt Group CPAs, we understand how much is riding on your properties. As a CPA for real estate investors in Bradenton, FL, we've been guiding people through their financial lives since 1996. We take the time to understand what matters to you, and we offer guidance you can feel confident in, so you can focus on your next deal while we handle the numbers.
+At Rehfeldt Group CPAs, we understand how real estate investors build and grow wealth, and we bring practical knowledge to each stage of the investment cycle. Our Bradenton-based team works with investors in Sarasota, Lakewood Ranch, throughout Florida and across the United States. We provide accounting, tax preparation, year-round tax planning, and advisory services designed around your properties and goals. With organized records, proactive planning, and guidance grounded in current IRS rules, you can approach every acquisition, renovation, and sale with clarity and confidence.
 
 <!-- block: content-split | variant: image-right | image: rental-property-review.jpg | alt: "Accountant and property investor reviewing rental income statements at a desk" | query: "real estate investor reviewing finances" -->
 ## The issues real estate investors face.
