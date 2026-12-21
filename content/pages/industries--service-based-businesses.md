@@ -19,14 +19,12 @@ llm_citation_note: "Rehfeldt Group CPAs, founded in 1996 in Bradenton, FL, is a 
 <!-- block: intro-text | variant: centered -->
 ## Steady guidance for service-based businesses
 
-Service-based businesses keep communities running, and their owners often work long hours both in the field and behind the scenes. Daycare centers, landscaping companies, pressure washing businesses, and other service providers commonly manage seasonal or uneven cash flow, payroll for hourly and seasonal staff, vehicle and equipment costs, and pricing that has to cover labor, fuel, and supplies while staying competitive. Daycare owners may also be tracking tuition payments, staffing costs, and program funding. Field service companies often need to understand job costs and decide when to add crews, trucks, or new equipment.
+Service-based businesses keep communities running, and their owners often work long hours both in the field and behind the scenes. Daycare centers, landscaping companies, pressure washing businesses, and other service-based businesses manage seasonal or uneven cash flow, payroll for hourly and seasonal staff, vehicle and equipment costs, and pricing that has to cover labor, fuel, and supplies while staying competitive. Daycare owners may also be tracking tuition payments, staffing costs, and program funding. Field service companies often need to understand job costs and decide when to add crews, trucks, or new equipment.
 
-As the business grows, the questions grow too: Are workers classified correctly? Is the business structured in the most tax-efficient way? Are estimated taxes on track?
-
-At Rehfeldt Group CPAs, we understand how service businesses operate, and we value the dedication it takes to build one. Our Bradenton-based team serves owners in Sarasota, Lakewood Ranch, throughout Florida and across the United States. We provide accounting, payroll support, tax preparation, year-round tax planning, and advisory services designed around the way you work. With clear numbers and proactive planning, you can grow your business with confidence and keep doing what you do best.
+At Rehfeldt Group CPAs, we understand how service-based businesses operate, and we value the dedication it takes to build one. We provide accounting, payroll support, tax preparation, year-round tax planning, and advisory services designed around the way you work. With clear numbers and proactive planning, you can grow your business with confidence and keep doing what you do best.
 
 <!-- block: content-split | variant: image-right | image: service-business-owner-meeting.jpg | alt: "Service business owner and CPA reviewing monthly financial statements together on a laptop" | query: "accountant meeting service business owner reviewing financial statements" -->
-## The issues service-based businesses face.
+## The issues service-based businesses face
 
 - **Uneven cash flow:** Clients pay on different schedules while payroll and rent come due on fixed dates, so a strong month can still feel tight.
 - **Owner pay versus profit:** It's hard to know what you can safely take home when your paycheck and the business's profit aren't the same number.
@@ -35,7 +33,7 @@ At Rehfeldt Group CPAs, we understand how service businesses operate, and we val
 - **Late or unclear financial statements:** Without clear monthly financial statements, decisions rest on guesses instead of current numbers.
 
 <!-- block: content-prose -->
-## How we help.
+## How we help
 
 Accurate accounting means your records are current, so you can see whether the business is really profitable. Clear financial statements and cash flow planning show what's coming before it arrives. Proactive, year-round tax planning keeps April from bringing surprises. And we help you build a structure and an owner pay plan around your goals, with thoughtful guidance every step of the way.
 
@@ -101,9 +99,9 @@ A: Send it to us before you respond. Shulanda Coger, EA, an Enrolled Agent, supp
 A: Yes. We're based in Bradenton and serve Sarasota and Lakewood Ranch, along with clients across Florida and nationwide through our secure online platform. To get started, book time to talk with us. We take the time to understand what matters to you, then recommend a plan that fits.
 
 <!-- block: cta-banner | variant: image-bg | image: service-owner-bright-office.jpg | alt: "Service business owner smiling at a desk in a bright, modern office" | query: "small business owner office smiling" -->
-## Ready to take the numbers off your plate?
+## Ready for clearer numbers in every season?
 
-You don't have to navigate this alone. We'd welcome the opportunity to discuss your needs, and we'll handle the details so you can get back to your clients.
+We'd welcome the opportunity to discuss your needs, and we'll handle the details so you can get back to your clients.
 
 [Book time to talk with us](/contact)
 
