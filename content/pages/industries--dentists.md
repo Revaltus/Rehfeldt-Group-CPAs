@@ -19,12 +19,12 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 <!-- block: intro-text | variant: centered -->
 ## Detail-driven accounting for precision dentistry
 
-Running a dental practice means long days at the chair, a team to lead and equipment that is never cheap. Many owners quietly wonder whether the practice is as profitable as it should be, whether the books show the full picture, and whether tax opportunities are slipping by.
+Dentists and dental specialists spend their days delivering skilled, detail-oriented care, and the business side of a practice deserves the same level of attention. General dentists, orthodontists, endodontists, and oral surgeons often manage insurance reimbursements and patient collections, costly technology such as digital imaging and CBCT scanners, associate and hygienist compensation, lab and supply costs, and debt from starting or acquiring a practice. Orthodontic practices face an added layer with treatment plans paid over many months. 
 
-At Rehfeldt Group CPAs, we understand how your practice runs, whether you are a general dentist, endodontist, orthodontist or oral surgeon. We take the time to understand what matters to you, then handle the accounting, tax and planning around it. You focus on your patients, and we handle the numbers.
+At Rehfeldt Group CPAs, we understand the financial realities of dental and specialty dental practices. With clear financial reporting, proactive planning, and steady guidance, we give you the confidence to make smart decisions and build a thriving practice while you focus on caring for your patients.
 
 <!-- block: content-split | variant: image-right | image: dentist-practice-owner-office.jpg | alt: "Dentist and accountant reviewing practice financial statements together at a desk" | query: "dentist reviewing finances with accountant" -->
-## The issues dentists and specialty dentists face.
+## The issues dentists and specialty dentists face
 
 - **Tax surprises:** Without year-round planning, a strong production year can turn into a bill nobody expected.
 - **Late financial statements:** Numbers that arrive long after the month closes can't help you make decisions today.
@@ -33,9 +33,9 @@ At Rehfeldt Group CPAs, we understand how your practice runs, whether you are a 
 - **Associate pay:** Paying associates fairly while protecting your own take-home takes careful planning.
 
 <!-- block: content-prose -->
-## How we help.
+## How we help
 
-We keep your accounting accurate, so you can trust the numbers behind every decision. Clear financial statements arrive while the month is still fresh, which solves the late reporting problem. Cash flow planning helps you time equipment, technology and associate pay with confidence. Proactive, year-round tax planning means fewer surprises, and we look at your ownership structure so it's built around your goals. 
+We keep your accounting accurate, so you can trust the numbers behind every decision. Clear financial statements arrive while the month is still fresh, which solves the late reporting problem. Cash flow planning helps you time equipment, technology and associate pay with confidence. Proactive, year-round tax planning means fewer surprises, and we look at your ownership structure so it's built around your goals.
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your dental practice.
@@ -99,9 +99,9 @@ A: Send it to us before you respond. Shulanda Coger, EA, an Enrolled Agent, supp
 A: Yes. We serve Bradenton, Sarasota and Lakewood Ranch first, then dentists across Florida and nationwide, all in a secure online environment. To get started, reach out through our contact page. We'll listen to how your practice runs and talk through how we can help. We'd welcome the opportunity to discuss your needs.
 
 <!-- block: cta-banner | variant: image-bg | image: dental-office-consultation.jpg | query: "dentist consultation accountant office meeting" -->
-## Ready to take the numbers off your plate?
+## Ready to build a stronger future for your dental practice?
 
-Tell us about your practice, and we will listen first. We'd welcome the opportunity to discuss your needs.
+We'd welcome the opportunity to hear about your practice and discuss your needs.
 
 [Book time to talk with us](/contact)
 
