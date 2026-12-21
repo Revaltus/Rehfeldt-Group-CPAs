@@ -19,7 +19,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 <!-- block: intro-text | variant: centered -->
 ## Detail-driven accounting for precision dentistry
 
-Dentists and dental specialists spend their days delivering skilled, detail-oriented care, and the business side of a practice deserves the same level of attention. General dentists, orthodontists, endodontists, and oral surgeons often manage insurance reimbursements, costly technology such as digital imaging and CBCT scanners, associate and hygienist compensation, lab and supply costs, and debt from starting or acquiring a practice. Orthodontic practices face an added layer with treatment plans paid over many months. 
+Dentists and dental specialists spend their days delivering skilled, detail-oriented care, and the business side of a practice deserves the same level of attention. General dentists, orthodontists, endodontists, and oral surgeons often manage insurance reimbursements, costly technology, associate and hygienist compensation, lab and supply costs, and debt from starting or acquiring a practice. Orthodontic practices face an added layer with treatment plans paid over many months.
 
 At Rehfeldt Group CPAs, we understand the financial realities of dental and specialty dental practices. With clear financial reporting, proactive planning, and steady guidance, we give you the confidence to make smart decisions and build a thriving practice while you focus on caring for your patients.
 
