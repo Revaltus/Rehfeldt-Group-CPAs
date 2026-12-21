@@ -17,14 +17,14 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Clear Financial Strategy for Every Property and Portfolio
+## Clear financial strategy for every property and portfolio
 
-Real estate investing offers great opportunities, and it also comes with financial and tax decisions that can shape your long-term results. Whether you buy, finance, improve, manage, or fund properties, you may face questions about how to structure ownership, track income and expenses across several properties, separate repairs from capital improvements, and make the most of depreciation. Larger decisions bring their own considerations: Is a cost segregation study worthwhile? How should a 1031 exchange be timed? How do passive activity rules affect your losses? Does a fix-and-flip project carry different tax treatment than a long-term rental?
+Real estate investing offers great opportunities, and it also comes with financial and tax decisions that can shape your long-term results. Whether you buy, finance, improve, manage, or fund properties, you may face questions about how to structure ownership, track income and expenses across several properties, separate repairs from capital improvements, and make the most of depreciation. 
 
-At Rehfeldt Group CPAs, we understand how real estate investors build and grow wealth, and we bring practical knowledge to each stage of the investment cycle. Our Bradenton-based team works with investors in Sarasota, Lakewood Ranch, throughout Florida and across the United States. We provide accounting, tax preparation, year-round tax planning, and advisory services designed around your properties and goals. With organized records, proactive planning, and guidance grounded in current IRS rules, you can approach every acquisition, renovation, and sale with clarity and confidence.
+At Rehfeldt Group CPAs, we understand how real estate investors build and grow wealth, and we bring practical knowledge to each stage of the investment cycle. We provide accounting, tax preparation, year-round tax planning, and advisory services designed around your properties and goals. With organized records, proactive planning, and guidance grounded in current IRS rules, you can approach every acquisition, renovation, and sale with clarity and confidence.
 
 <!-- block: content-split | variant: image-right | image: rental-property-review.jpg | alt: "Accountant and property investor reviewing rental income statements at a desk" | query: "real estate investor reviewing finances" -->
-## The issues real estate investors face.
+## The issues real estate investors face
 
 - **Unclaimed depreciation:** It's one of the biggest deductions a rental offers, and it's easy to miss or set up wrong.
 - **Passive loss limits:** Rental losses are often limited as passive, so how much you can use depends on your situation.
@@ -33,9 +33,9 @@ At Rehfeldt Group CPAs, we understand how real estate investors build and grow w
 - **Entity structure questions:** Holding properties in the wrong structure can cost you in taxes and add complexity.
 
 <!-- block: content-prose -->
-## How we help.
+## How we help
 
-Accurate accounting for each property shows what it really earns. Clear financial statements give you the full picture, and cash flow planning helps you prepare for repairs, vacancies and your next purchase. Proactive, year-round tax planning keeps depreciation, passive loss and short-term rental rules from becoming surprises, and we help you build an ownership structure around your goals. You don't have to navigate this alone.
+Accurate accounting for each property shows what it really earns. Clear financial statements give you the full picture, and cash flow planning helps you prepare for repairs, vacancies and your next purchase. Proactive, year-round tax planning keeps depreciation, passive loss and short-term rental rules from becoming surprises, and we help you build an ownership structure around your goals. 
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your portfolio.
@@ -99,9 +99,9 @@ A: Send it to us right away. Shulanda Coger, EA, is an Enrolled Agent who can re
 A: Yes. We start with Bradenton, Sarasota and Lakewood Ranch, work with clients across Florida, and serve clients nationwide. Our online environment means no office visit is required. To get started, book time to talk with us. We'd welcome the opportunity to discuss your needs and explain how we can help.
 
 <!-- block: cta-banner | variant: image-bg | image: florida-rental-home.jpg | alt: "Single-story Florida rental home with palm trees and a tidy front yard" | query: "Florida rental home exterior" -->
-## Ready to know what your properties really earn?
+## Ready to make your next investment with confidence?
 
-You don't have to sort through the numbers alone. We'd welcome the opportunity to discuss your needs and show you what thoughtful guidance looks like.
+You don't have to sort through the numbers alone. We'd welcome the opportunity to discuss your needs and develop a strategy to help you succeed.
 
 [Book time to talk with us](/contact)
 
