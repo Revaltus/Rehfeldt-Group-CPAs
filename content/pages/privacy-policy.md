@@ -12,10 +12,10 @@ hero: page-header
 <!-- block: content-prose -->
 ## Our Commitment to Your Privacy
 
-**Effective Date:** December 21, 2026  
+**Effective Date:** December 21, 2026\
 **Last Updated:** December 21, 2026
 
-[ Firm Legal Name ] (“we,” “our,” or “us”) respects your privacy and is committed to protecting the personal, financial, and confidential information you share with us. This Privacy Policy explains how we collect, use, maintain, and protect information when you visit our website, communicate with our firm, or use our online services.
+Rehfeldt Group CPAs (“we,” “our,” or “us”) respects your privacy and is committed to protecting the personal, financial, and confidential information you share with us. This Privacy Policy explains how we collect, use, maintain, and protect information when you visit our website, communicate with our firm, or use our online services.
 
 Our firm provides tax preparation, accounting and payroll services, and business advisory services to individuals and businesses in Florida and other states. Because our work often involves sensitive personal and financial information, we take our responsibility to protect that information seriously.
 
@@ -83,13 +83,11 @@ Our website does not use advertising pixels for targeted advertising. However, G
 
 You can manage cookies through your browser settings. Disabling cookies may affect certain website features. You may also review Google's information about its analytics practices and available privacy controls.
 
-## 4. Website Forms, WordPress, Gravity Forms, and Mailchimp
+## 4. Website Forms, WordPress, and Gravity Forms
 
 Our website is built using WordPress and may use Gravity Forms to collect information submitted through contact forms and other online forms.
 
 When you submit a form, the information you provide may be transmitted to us and stored within our website or related systems, depending on our website configuration. We use this information to respond to your inquiry and provide requested information or services.
-
-We may also use Mailchimp to manage newsletter subscriptions and email communications. If you subscribe to our newsletter, your contact information may be transferred to Mailchimp for email distribution and related administration.
 
 You may unsubscribe from marketing emails at any time by using the unsubscribe link included in the message.
 
@@ -267,9 +265,9 @@ When changes are made, we will revise the “Last Updated” date at the beginni
 
 If you have questions about this Privacy Policy or our privacy practices, please contact us:
 
-**[Firm Legal Name]**  
-[Street Address]  
-[City], Florida [ZIP Code]  
-[Phone Number]  
-[Privacy or General Contact Email]  
-[Website URL]
+**Rehfeldt Group CPAs**\
+3201 26th St W\
+Bradenton, Florida 34205\
+(941) 739-0920\
+info@trgcpas.com\
+rehfeldtgroupcpa.com
