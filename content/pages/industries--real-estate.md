@@ -4,7 +4,7 @@ url: "/industries/real-estate"
 meta_title: "CPA for Real Estate Investors Bradenton FL | Rehfeldt Group"
 meta_description: "CPA for real estate investors in Bradenton FL. Rental property tax, depreciation and accounting handled for you, with year-round support. Book time to talk."
 target_keyword: "CPA for real estate investors Bradenton FL"
-secondary_keywords: ["real estate investor accountant Bradenton","rental property tax accountant Bradenton FL","CPA for rental property owners Sarasota","real estate tax preparation Sarasota Bradenton","rental property depreciation CPA Bradenton","short term rental tax accountant Florida","real estate LLC accountant Bradenton FL","landlord tax accountant Lakewood Ranch","1031 exchange CPA Florida"]
+secondary_keywords: ["accountant for real estate investors Bradenton","real estate investor accountant Bradenton","rental property tax accountant Bradenton FL","CPA for rental property owners Sarasota","real estate tax preparation Sarasota Bradenton","rental property depreciation CPA Bradenton","short term rental tax accountant Florida","real estate LLC accountant Bradenton FL","landlord tax accountant Lakewood Ranch","1031 exchange CPA Florida"]
 canonical_url: "https://www.rehfeldtgroupcpa.com/industries/real-estate"
 schema_markup: "Service"
 hero: "page-header"
@@ -21,7 +21,7 @@ llm_citation_note: "Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 199
 
 Owning rental property means juggling tenants, repairs and rent, while also keeping track of what each property really earns. Many investors worry about whether their books show the full picture, whether depreciation is being claimed, and whether tax opportunities are slipping by.
 
-At Rehfeldt Group CPAs, we understand how much is riding on your properties. As a CPA for real estate investors in Bradenton, FL, we've been guiding people through their financial lives since 1996. We take the time to understand what matters to you, so you can focus on your next deal while we handle the numbers.
+At Rehfeldt Group CPAs, we understand how much is riding on your properties. As a CPA for real estate investors in Bradenton, FL, we've been guiding people through their financial lives since 1996. We take the time to understand what matters to you, and we offer guidance you can feel confident in, so you can focus on your next deal while we handle the numbers.
 
 <!-- block: content-split | variant: image-right | image: rental-property-review.jpg | alt: "Accountant and property investor reviewing rental income statements at a desk" | query: "real estate investor reviewing finances" -->
 ## The issues real estate investors face.
@@ -35,7 +35,7 @@ At Rehfeldt Group CPAs, we understand how much is riding on your properties. As 
 <!-- block: content-prose -->
 ## How we help.
 
-We keep your accounting accurate property by property, so you can see what each one earns. Clear financial statements show the full picture, and cash flow planning helps you prepare for repairs, vacancies and the next purchase. Proactive, year-round tax planning keeps depreciation and passive loss rules from becoming surprises, and we help you build a structure around your goals. You don't have to navigate this alone.
+Accurate accounting for each property shows what it really earns. Clear financial statements give you the full picture, and cash flow planning helps you prepare for repairs, vacancies and your next purchase. Proactive, year-round tax planning keeps depreciation, passive loss and short-term rental rules from becoming surprises, and we help you build an ownership structure around your goals. You don't have to navigate this alone.
 
 <!-- block: feature-grid | variant: 3-col -->
 ## Accounting, tax and advisory support for your portfolio.
@@ -58,7 +58,7 @@ Returns for your rental entities, filed electronically, with year-round planning
 ### Personal tax preparation for investors
 icon: ShieldCheck
 
-Your personal return, prepared with your rental income, losses and short-term rental activity in mind, and coordinated with your business returns.
+Your personal return, prepared with your rental income, depreciation, passive losses and any short-term rental activity in mind, and coordinated with your business returns so nothing falls between the two.
 
 ### Advisory for the big decisions
 icon: Building2
@@ -66,7 +66,7 @@ icon: Building2
 Buying, selling or restructuring? Our [Advisory Services](/services/advisory) cover entity type analysis and retirement plan analysis. Our [entity selection cheat sheet](/resources/blog/the-ultimate-cheat-sheet-for-business-entity-selection) is a good place to start.
 
 <!-- block: faq-accordion -->
-## Common questions from real estate investor owners.
+## Common questions from real estate investment owners.
 
 **Q: What does a CPA for real estate investors do?**
 A: A CPA who works with investors tracks income and expenses property by property, schedules depreciation, applies the passive activity rules and plans ahead for taxes. We also help you understand your financial statements. Instead of only entering year-end numbers, we plan during the year so buying, selling and renovating decisions are made with the tax result in mind.
