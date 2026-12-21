@@ -19,10 +19,12 @@ llm_citation_note: "Rehfeldt Group CPAs, an estate planning CPA firm in Bradento
 <!-- block: intro-text | variant: centered -->
 ## Reliable support for executors, trustees and fiduciaries
 
-Managing an estate or trust is an important responsibility, and it often comes at a time when emotions are already running high. Executors, trustees, fiduciaries, and personal representatives are trusted to carry out someone's wishes, and the job usually comes with unfamiliar paperwork and strict deadlines. Common questions include: Which tax returns are due, and when? How should assets be valued and recorded? How will distributions be taxed to the trust or to its beneficiaries? How do I keep records that satisfy beneficiaries, attorneys, and the IRS? Many fiduciaries are also balancing their own careers and families. Some are overseeing a trust that will continue for years, while others are settling an estate as efficiently as possible. At Rehfeldt Group CPAs, we understand the weight of this role, and we're here to make it more manageable. Our Bradenton-based team serves fiduciaries in Sarasota, Lakewood Ranch, throughout Florida and across the United States. We prepare final individual, fiduciary, and estate tax returns, explain the tax effects of trust terms and distributions, and keep thorough, organized records. We work closely with your estate planning attorney and translate complex documents into clear next steps, so you can fulfill your duties with confidence and honor the trust placed in you.
+Managing an estate or trust is an important responsibility, and it often comes at a time when emotions are already running high. Executors, trustees, fiduciaries, and personal representatives are trusted to carry out someone's wishes, and the job usually comes with unfamiliar paperwork and strict deadlines. Many fiduciaries are also balancing their own careers and families. Some are overseeing a trust that will continue for years, while others are settling an estate as efficiently as possible. 
+
+At Rehfeldt Group CPAs, we understand the weight of this role, and we're here to make it more manageable. We prepare final individual, fiduciary, and estate tax returns, explain the tax effects of trust terms and distributions, and keep thorough, organized records. We work closely with your estate planning attorney and translate complex documents into clear next steps, so you can fulfill your duties with confidence and honor the trust placed in you.
 
 <!-- block: content-split | variant: image-right | image: trustee-reviewing-estate-paperwork.jpg | alt: "Trustee reviewing estate paperwork with a CPA at a desk" | query: "trustee reviewing estate documents accountant" -->
-## The issues trustees and executors face.
+## The issues trustees and executors face
 
 - **Separate tax deadlines:** The final personal return and Form 1041 run on different clocks, and it's easy to track one and miss the other.
 - **Estate and gift tax filings:** Knowing which returns apply, including for a gift made years ago, isn't always obvious.
@@ -31,7 +33,7 @@ Managing an estate or trust is an important responsibility, and it often comes a
 - **Outdated trusts and wills:** A revocable trust or will that was never reviewed against current tax rules may not work the way the family expects.
 
 <!-- block: content-prose -->
-## How we help.
+## How we help
 
 We keep the estate or trust's accounting accurate and give you clear financial statements, so you can answer beneficiaries with confidence. We plan cash flow and project the tax before distributions, so the bill never comes as a surprise. We prepare Form 1041, estate and gift tax returns and the final personal return on time, with year-round tax support behind them. We also review your existing revocable trust or will from the tax side, so the structure fits your family's goals. You don't have to navigate this alone.
 
@@ -97,7 +99,7 @@ A: Yes. Shulanda Coger, EA, is an Enrolled Agent who helps with IRS notices, aud
 A: Yes. We're based in Bradenton and regularly serve clients in Sarasota and Lakewood Ranch, as well as across Florida and nationwide. To get started, book a conversation with us. We'll take the time to understand what matters to you, talk through the estate or trust, and outline next steps before any work begins.
 
 <!-- block: cta-banner | variant: image-bg | image: family-meeting-with-advisor.jpg | alt: "Family meeting with a financial advisor in a bright office" | query: "family meeting financial advisor office" -->
-## Ready to hand off the trust and estate tax work?
+## Ready for clear answers and peace of mind?
 
 We'd welcome the opportunity to discuss your needs, and we'll walk you through what's due and what the estate may owe. You don't have to navigate this alone.
 
