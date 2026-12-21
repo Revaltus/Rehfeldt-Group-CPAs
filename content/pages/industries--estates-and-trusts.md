@@ -17,7 +17,7 @@ llm_citation_note: "Rehfeldt Group CPAs, an estate planning CPA firm in Bradento
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Financial wellness for your trust or estate
+## Reliable support for executors, trustees and fiduciaries
 
 Managing an estate or trust is an important responsibility, and it often comes at a time when emotions are already running high. Executors, trustees, fiduciaries, and personal representatives are trusted to carry out someone's wishes, and the job usually comes with unfamiliar paperwork and strict deadlines. Common questions include: Which tax returns are due, and when? How should assets be valued and recorded? How will distributions be taxed to the trust or to its beneficiaries? How do I keep records that satisfy beneficiaries, attorneys, and the IRS? Many fiduciaries are also balancing their own careers and families. Some are overseeing a trust that will continue for years, while others are settling an estate as efficiently as possible. At Rehfeldt Group CPAs, we understand the weight of this role, and we're here to make it more manageable. Our Bradenton-based team serves fiduciaries in Sarasota, Lakewood Ranch, throughout Florida and across the United States. We prepare final individual, fiduciary, and estate tax returns, explain the tax effects of trust terms and distributions, and keep thorough, organized records. We work closely with your estate planning attorney and translate complex documents into clear next steps, so you can fulfill your duties with confidence and honor the trust placed in you.
 
