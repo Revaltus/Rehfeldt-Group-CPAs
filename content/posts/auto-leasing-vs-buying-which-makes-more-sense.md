@@ -33,7 +33,7 @@ The real comparison is total cost over a fixed period, minus whatever you still 
 
 ## What three years of each costs
 
-Here is an illustrative example. Say you are looking at a $48,000 SUV. The lease and loan terms below are typical of what dealers quote, but your numbers will differ.
+Here is an illustrative example. Say you are looking at a $48,000 SUV. The lease and loan terms below are typical of what dealers quote, but your numbers will differ. 
 
 | | Lease (36 months) | Buy (60-month loan, sold at month 36) |
 |---|---|---|
