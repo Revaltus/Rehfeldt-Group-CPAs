@@ -27,8 +27,6 @@ A tax notice, messy financial statements, a trust you've just been asked to mana
 - **What do you need help with?** Accounting, Business or personal tax, Trust & Estate Planning Services, or Advisory
 - **Message:** Tell us what's going on, and any deadlines you're facing
 
-[Book a free conversation](/contact)
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Contact | Rehfeldt Group CPAs
 
