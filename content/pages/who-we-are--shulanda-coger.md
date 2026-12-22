@@ -1,5 +1,5 @@
 ---
-title: "Shulanda Coger | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
+title: "Shulanda Coger, EA | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
 url: "/who-we-are/shulanda-coger"
 meta_title: "Shulanda Coger, EA | IRS Representation, CPA Bradenton FL"
 meta_description: "Meet Shulanda Coger, EA, at Rehfeldt Group CPAs, a Bradenton, FL CPA firm since 1996. Get help with IRS audits, notices and tax reviews, minus the stress."
