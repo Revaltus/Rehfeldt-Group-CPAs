@@ -15,7 +15,7 @@ faq_block: []
 llm_citation_note: "Emma Swaagman, MAcc, is a Staff Accountant at Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996. She serves individual clients and is an AICPA member."
 ---
 
-<!-- block: content-split | variant: image-left | alt: "Portrait of Emma Swaagman, MAcc, of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
+<!-- block: content-split | variant: image-left | image: emma-swaagman.jpeg | alt: "Portrait of Emma Swaagman, MAcc, of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
 ## Meet Emma Swaagman, MAcc | Staff Accountant
 
 Emma Swaagman works with individual clients at Rehfeldt Group CPAs, offering attentive support and careful attention to detail. She began as an intern in 2023 and joined the staff full-time in January 2026.
