@@ -1,5 +1,5 @@
 ---
-title: "Tyler Nguyen | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
+title: "Tyler Nguyen, CPA, MBA | Rehfeldt Group CPAs | Rehfeldt Group CPAs"
 url: "/who-we-are/tyler-nguyen"
 meta_title: "CPA Bradenton FL Tyler Nguyen | Rehfeldt Group CPAs"
 meta_description: "Meet Tyler Nguyen, CPA at Rehfeldt Group CPAs in Bradenton, FL. Friendly, plain-spoken help with accounting and tax. Schedule a consultation with Tyler today."
