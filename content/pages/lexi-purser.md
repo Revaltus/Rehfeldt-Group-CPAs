@@ -2,7 +2,7 @@
 title: "Lexi Purser | Rehfeldt Group CPAs"
 url: "/lexi-purser"
 meta_title: "Lexi Purser"
-meta_description: ""
+meta_description: "Meet Lexi Purser of Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996 serving individuals, businesses, estates and trusts."
 target_keyword: ""
 secondary_keywords: []
 canonical_url: ""
