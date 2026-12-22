@@ -24,13 +24,6 @@ Emma earned both her bachelor’s degree and her Master of Accounting from Calvi
 
 She is also active in the community as a leader in the GEMS program at Bradenton Christian Reformed Church. In her free time, Emma enjoys reading, playing games, cooking, baking, and traveling.
 
-<!-- block: cta-banner | variant: image-bg | image: cpa-client-consultation.jpg | query: "CPA meeting with client in office" -->
-## Talk through your tax and accounting questions with our team
-
-Tell us what's weighing on you. We'll point you to the next step, in plain English.
-
-[Schedule a consultation](/contact)
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
 
