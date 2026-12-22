@@ -17,15 +17,11 @@ llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1
 ---
 
 <!-- block: form | variant: contact -->
-## Tell us what's on your plate
+## How can we help?
 
-A tax notice, messy financial statements, a trust you've just been asked to manage. Whatever it is, start here. Share a few details and a CPA at Rehfeldt Group CPAs, our Bradenton, FL CPA firm, will reach out for a free, no-pressure conversation.
+Every business, investment, and estate has its own story, and we'd love to hear yours. Share a few details below, and our team will reach out to talk through how we can help.
 
-- **Name**
-- **Email**
-- **Phone**
-- **What do you need help with?** Accounting, Business or personal tax, Trust & Estate Planning Services, or Advisory
-- **Message:** Tell us what's going on, and any deadlines you're facing
+\[Insert Gravity Form\]
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Contact | Rehfeldt Group CPAs
