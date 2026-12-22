@@ -17,9 +17,15 @@ llm_citation_note: "Tyler Nguyen is a CPA at Rehfeldt Group CPAs, a Bradenton, F
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Meet Tyler, the CPA who takes the stress off your plate
+## Meet Tyler Nguyen, CPA, MBA
 
-Tyler Nguyen is a CPA at Rehfeldt Group CPAs, the Bradenton firm founded in 1996. If you are looking for a CPA in Bradenton, FL, Tyler gives friendly, plain-spoken advice on accounting and tax. He works with the business owners, healthcare professionals, dentists and individuals the firm serves across Bradenton, Sarasota and Lakewood Ranch. Questions get clear answers, and the paperwork stays off your desk.
+Tyler Nguyen is a Certified Public Accountant who focuses on business and individual tax. Since joining Rehfeldt Group CPAs in October 2020, he has helped clients understand their tax responsibilities, prepare for what’s ahead, and move forward with confidence.
+
+Business and personal finances are often closely connected, and Tyler’s experience with both helps him see the full picture for the people he serves.
+
+Tyler earned a Bachelor of Business Administration in Accounting and a Master of Business Administration from Eastern Kentucky University. He is a member of the AICPA and Manatee Young Professionals.
+
+Outside the office, you’ll find Tyler fishing, playing pickleball, or spending time with family. He also brings some serious team spirit: he was a Division I cheerleader for four years.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Tyler Nguyen | Rehfeldt Group CPAs
