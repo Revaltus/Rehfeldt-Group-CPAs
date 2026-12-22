@@ -29,6 +29,29 @@ Tell us what's weighing on you. We'll point you to the next step, in plain Engli
 
 [Schedule a consultation](/contact)
 
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Who is Emma Swaagman?**
+A: Emma Swaagman, MAcc, is a member of the Rehfeldt Group CPAs team in Bradenton, Florida. She holds a Master of Accountancy and helps clients with their accounting and tax needs. Her goal is to make the next step clear and manageable, so you don't have to navigate this alone.
+
+**Q: What does the Rehfeldt Group CPAs team help clients with?**
+A: The firm offers accounting and payroll support for a fixed monthly fee, business and personal tax preparation with year-round tax advice, Trust & Estate Planning Services, and advisory services such as entity type analysis and accounting system setup. You have a whole team behind you.
+
+**Q: Can the firm help a trustee or personal representative?**
+A: Yes. The firm's Trust & Estate Planning Services cover estate, trust and gift tax returns, estate tax projections and review, and support for trustees and personal representatives, all with a fiduciary's duties in mind. We take the time to understand what matters to you.
+
+**Q: Who does the firm work with?**
+A: The firm works with dentists and specialty dentists, specialty healthcare practices, real estate investors, service-based businesses, and trustees and estate representatives. Accounting and tax advice is built around how your industry actually runs.
+
+**Q: Do you only serve clients in Bradenton?**
+A: Rehfeldt Group CPAs is based in Bradenton and serves Bradenton, Sarasota and Lakewood Ranch first. The firm also works with clients across Florida and nationwide. Work is done in a secure online environment, so you can share documents and see your financial information from anywhere.
+
+**Q: How long has Rehfeldt Group CPAs been in business?**
+A: The firm was founded in 1996 and has more than 25 years of experience. Its team includes CPAs and an Enrolled Agent, and the firm is part of the AICPA. Tax support is available year-round, so you can ask a question in July as easily as in March.
+
+**Q: What should I bring to a first consultation?**
+A: Bring your most recent tax return and a short list of questions or recent changes, such as a new trustee role or a business change. If the topic is a trust or estate, include any wills or trust documents you have. We'll tell you what else is useful.
 
 ---
 ## SEO & AIO Metadata
