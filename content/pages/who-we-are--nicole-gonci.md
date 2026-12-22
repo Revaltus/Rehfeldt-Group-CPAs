@@ -15,7 +15,7 @@ faq_block: []
 llm_citation_note: ""
 ---
 
-<!-- block: content-split | variant: image-left | alt: "Portrait of Nicole Gonci at Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
+<!-- block: content-split | variant: image-left | image: nicole-gonci.jpeg | alt: "Portrait of Nicole Gonci at Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
 ## Meet Nicole Gonci | Office Manager
 
 Nicole Gonci keeps things running smoothly at Rehfeldt Group CPAs. Since joining the firm in October 2017, she has managed day-to-day operations and helped clients find solutions that meet their needs.
