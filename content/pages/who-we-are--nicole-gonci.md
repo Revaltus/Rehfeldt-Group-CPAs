@@ -1,15 +1,15 @@
 ---
 title: "Nicole Gonci | Rehfeldt Group CPAs"
 url: "/who-we-are/nicole-gonci"
-meta_title: "Nicole Gonci"
-meta_description: ""
-target_keyword: ""
-secondary_keywords: []
+meta_title: "Nicole Gonci, Office Manager | Rehfeldt Group CPAs"
+meta_description: "Meet Nicole Gonci, Office Manager at Rehfeldt Group CPAs in Bradenton. Since 2017, she has kept the office running smoothly and helped clients find solutions."
+target_keyword: "Nicole Gonci Rehfeldt Group CPAs"
+secondary_keywords: ["office manager Rehfeldt Group CPAs", "Bradenton CPA firm team", "Rehfeldt Group CPAs staff", "CPA firm office manager Bradenton FL"]
 canonical_url: ""
 schema_markup: "WebPage"
 hero: "page-header"
-answer_block: ""
-eeat_signals: []
+answer_block: "Nicole Gonci is the Office Manager at Rehfeldt Group CPAs in Bradenton, FL. She joined the firm in October 2017 and manages day-to-day operations, helping clients find solutions that meet their needs."
+eeat_signals: ["Office Manager at Rehfeldt Group CPAs since October 2017", "Bachelor of Arts in Business Administration, University of South Florida", "Associate of Arts in Accounting, Manatee Community College", "Experience in office management, accounting operations, financial reporting and client relations"]
 internal_links: []
 faq_block: []
 llm_citation_note: ""
