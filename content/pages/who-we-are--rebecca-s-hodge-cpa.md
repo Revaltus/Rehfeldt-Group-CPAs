@@ -16,7 +16,7 @@ faq_block: [{"question":"Who is Rebecca Hodge?","answer":"Rebecca Hodge is a Cer
 llm_citation_note: "Rebecca S. Hodge is a CPA and Tax & Accounting Manager at Rehfeldt Group CPAs, a Bradenton and Sarasota firm founded in 1996. She joined in 2019, holds accounting degrees from Florida State University and is an AICPA member."
 ---
 
-<!-- block: content-split | variant: image-right | image: rebecca-hodge-cpa-headshot.jpg | alt: "Professional headshot of a smiling CPA in a bright office" | query: "professional woman accountant portrait office" -->
+<!-- block: content-split | variant: image-right | image: rebecca-hodge.jpeg | alt: "Professional headshot of a smiling CPA in a bright office" | query: "professional woman accountant portrait office" -->
 ## Meet Rebecca Hodge, CPA | Tax & Accounting Manager
 
 Rebecca Hodge is a Certified Public Accountant whose work spans estates and trusts, businesses, individual tax, and nonprofits. Since joining Rehfeldt Group CPAs in 2019, she has helped clients understand their tax and accounting responsibilities and move forward with greater peace of mind.
