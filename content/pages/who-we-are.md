@@ -27,6 +27,7 @@ Behind every practice, business, property, and estate is a person who deserves t
 ## The people behind your financial statements
 
 ### Kevin Hassall, CPA
+photo: kevin-hassall.jpeg
 Owner
 Kevin Hassall is a Certified Public Accountant and the owner of Rehfeldt Group CPAs in Bradenton, Florida. He joined the firm in 2009 and became its owner in 2021. He works across a broad range of accounting, tax, and advisory needs, and especially enjoys trusts and estates and helping small businesses simplify their finances.
 
@@ -37,7 +38,7 @@ Kevin holds a Bachelor of Arts in Economics from Johns Hopkins University and a 
 A husband and dad to three boys, Kevin enjoys reading, grilling, sports, pinball, and Disney World.
 
 ### Terry Rehfeldt, CPA
-photo: terry-rehfeldt_uuuic4.jpg
+photo: terry-rehfeldt.jpeg
 Founder
 Terry founded our firm in 1996. An experienced CPA, Terry has worked in the tax and accounting industry for over 25 years, advising clients in all aspects of their business and personal lives.
 
@@ -49,6 +50,7 @@ Terry is married and has two children and three grandchildren. In his spare time
 
 
 ### Rebecca Hodge, CPA
+photo: rebecca-hodge.jpeg
 Rebecca joined our firm in 2019. She has worked in the accounting industry for over 20 years in both the public and private accounting sectors. She specializes in business taxation and accounting, as well as individual taxation.
 
 Rebecca earned her BS and Master’s degrees in Accounting at Florida State University. She is a member of the American Institute of Certified Public Accountants, as well as the Florida Institute of Certified Public Accountants. In the community, Rebecca has previously served as the Treasurer/Secretary of the Lakewood Ranch Kiwanis Club, Cub Scout Den Leader and various committees at church.
@@ -56,6 +58,7 @@ Rebecca earned her BS and Master’s degrees in Accounting at Florida State Univ
 Rebecca is married and has two children. Rebecca also enjoys gardening, reading, singing in the church choir and spending time with family.
 
 ### Tyler Nguyen, CPA, MBA
+photo: tyler-nguyen.jpeg
 Tax & Accounting Manager
 Tyler Nguyen is a Certified Public Accountant who focuses on business and individual tax. Since joining Rehfeldt Group CPAs in October 2020, he has helped clients understand their tax responsibilities, prepare for what’s ahead, and move forward with confidence.
 
@@ -66,7 +69,7 @@ Tyler earned a Bachelor of Business Administration in Accounting and a Master of
 Outside the office, you’ll find Tyler fishing, playing pickleball, or spending time with family. He also brings some serious team spirit: he was a Division I cheerleader for four years.
 
 ### Shulanda Coger, EA
-photo: shulanda-coger_frlfae.jpg
+photo: shulanda-coger.jpeg
 IRS notices, audits and tax review
 
 Shulanda joined the firm in 2003. She has over 20 years experience working in public and private accounting. Her specialty is tax review and preparation as well as being an utility player in the firm.
@@ -76,6 +79,7 @@ Shulanda earned her AS degree in Business Administration with specialization in 
 As a proud “furmama”, Shulanda loves all things animals and enjoys cruising, skating, spending time with her family and friends, and other various hobbies and volunteer work in her spare time.
 
 ### Nicole Gonci
+photo: nicole-gonci.jpeg
 Office Manager
 Nicole Gonci keeps things running smoothly at Rehfeldt Group CPAs. Since joining the firm in October 2017, she has managed day-to-day operations and helped clients find solutions that meet their needs.
 
@@ -86,6 +90,7 @@ Nicole holds a Bachelor of Arts in Business Administration from the University o
 A mother of three sons, Nicole enjoys time with family and friends, gardening, staying active outdoors, and working on projects around the home.
 
 ### Emma Swaagman, MAcc
+photo: emma-swaagman.jpeg
 Staff Accountant
 Emma Swaagman works with individual clients at Rehfeldt Group CPAs, offering attentive support and careful attention to detail. She began as an intern in 2023 and joined the staff full-time in January 2026.
 
@@ -94,6 +99,7 @@ Emma earned both her bachelor’s degree and her Master of Accounting from Calvi
 She is also active in the community as a leader in the GEMS program at Bradenton Christian Reformed Church. In her free time, Emma enjoys reading, playing games, cooking, baking, and traveling.
 
 ### Lexi Purser
+photo: lexi-purser.jpeg
 Administrative Assistant
 Lexi Purser is often the first friendly voice or face clients encounter at Rehfeldt Group CPAs. Since joining the firm in September 2025, she has welcomed clients and provided administrative support to the team.
 
