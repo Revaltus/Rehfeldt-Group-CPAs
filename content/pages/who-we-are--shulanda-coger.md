@@ -17,11 +17,13 @@ llm_citation_note: "Shulanda Coger is an Enrolled Agent (EA) at Rehfeldt Group C
 ---
 
 <!-- block: content-split | variant: image-right | image: shulanda-coger-headshot.jpg | alt: "Professional headshot of Shulanda Coger, Enrolled Agent at Rehfeldt Group CPAs" | query: "professional accountant portrait office" -->
-## Meet Shulanda, your tax point person at Rehfeldt Group CPAs
+## Meet Shulanda Coger, EA | 
 
-*By Shulanda Coger, EA*
+Shulanda joined the firm in 2003. She has over 20 years experience working in public and private accounting. Her specialty is tax review and preparation as well as being an utility player in the firm.
 
-Shulanda Coger is an Enrolled Agent (EA), a federally authorized tax professional who can represent you before the IRS. At Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996, she helps clients with audit support, notice response and tax review. Got a letter from the IRS? Bring it to her. She'll tell you what it means and what happens next.
+Shulanda earned her AS degree in Business Administration with specialization in Accounting at Manatee Community College (now State College of Florida). She is a member of the National Association of Enrolled Agents as well as the Florida Society of Enrolled Agents.
+
+As a proud “furmama”, Shulanda loves all things animals and enjoys cruising, skating, spending time with her family and friends, and other various hobbies and volunteer work in her spare time.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Shulanda Coger | Rehfeldt Group CPAs
