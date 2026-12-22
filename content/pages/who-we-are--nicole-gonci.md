@@ -1,6 +1,6 @@
 ---
 title: "Nicole Gonci | Rehfeldt Group CPAs"
-url: "/nicole-gonci"
+url: "/who-we-are/nicole-gonci"
 meta_title: "Nicole Gonci"
 meta_description: ""
 target_keyword: ""
