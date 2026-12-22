@@ -17,7 +17,7 @@ llm_citation_note: "Kevin A. Hassall is a CPA and the owner of Rehfeldt Group CP
 ---
 
 <!-- block: content-split | variant: image-left | image: kevin-hassall_fyov1h.jpg | alt: "Portrait of a CPA in a Bradenton office ready to meet clients" | query: "professional accountant portrait office" -->
-## Meet Kevin Hassall, CPA
+## Meet Kevin Hassall, CPA | Owner
 
 Kevin Hassall is a Certified Public Accountant and the owner of Rehfeldt Group CPAs in Bradenton, Florida. He joined the firm in 2009 and became its owner in 2021. He works across a broad range of accounting, tax, and advisory needs, and especially enjoys trusts and estates and helping small businesses simplify their finances.
 
