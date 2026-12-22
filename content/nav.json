@@ -79,6 +79,10 @@
         {
           "label": "Emma Swaagman, MAcc",
           "url": "/who-we-are/emma-swaagman-macc"
+        },
+        {
+          "label": "Lexi Purser",
+          "url": "/who-we-are/lexi-purser"
         }
       ]
     },
@@ -89,10 +93,6 @@
     {
       "label": "Contact",
       "url": "/contact"
-    },
-    {
-      "label": "Lexi Purser",
-      "url": "/lexi-purser"
     }
   ],
   "cta": {
