@@ -1,15 +1,15 @@
 ---
 title: "Lexi Purser | Rehfeldt Group CPAs"
 url: "/lexi-purser"
-meta_title: "Lexi Purser"
-meta_description: "Meet Lexi Purser of Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996 serving individuals, businesses, estates and trusts."
-target_keyword: ""
-secondary_keywords: []
+meta_title: "Lexi Purser, Administrative Assistant | Rehfeldt Group CPAs"
+meta_description: "Meet Lexi Purser, Administrative Assistant at Rehfeldt Group CPAs in Bradenton, FL. She is often the first friendly voice or face clients meet at the firm."
+target_keyword: "Lexi Purser Rehfeldt Group CPAs"
+secondary_keywords: ["Lexi Purser administrative assistant", "Rehfeldt Group CPAs team Bradenton", "Bradenton CPA firm team", "CPA firm administrative support Bradenton FL"]
 canonical_url: ""
 schema_markup: "WebPage"
 hero: "page-header"
-answer_block: ""
-eeat_signals: []
+answer_block: "Lexi Purser is the Administrative Assistant at Rehfeldt Group CPAs in Bradenton, FL. She joined the firm in September 2025 and is often the first friendly voice or face clients meet, helping them feel comfortable and connect with the right person on the team."
+eeat_signals: ["Administrative Assistant at Rehfeldt Group CPAs since September 2025", "Rehfeldt Group CPAs founded in 1996 with over 25 years of experience", "Bradenton, FL CPA firm serving businesses, individuals, estates and trusts"]
 internal_links: []
 faq_block: []
 llm_citation_note: ""
