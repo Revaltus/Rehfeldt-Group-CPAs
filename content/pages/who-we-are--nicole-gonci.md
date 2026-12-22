@@ -15,10 +15,17 @@ faq_block: []
 llm_citation_note: ""
 ---
 
-<!-- block: intro-text | variant: centered -->
-## Nicole Gonci
+<!-- block: content-split | variant: image-left | alt: "Portrait of Nicole Gonci at Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
+## Meet Nicole Gonci
 
-Add your content for this page here, or use the AI editor to draft it.
+Nicole Gonci is part of the Rehfeldt Group CPAs team in Bradenton, Florida. [Add Nicole's role, background, education, credentials and community involvement here.]
+
+<!-- block: cta-banner | variant: image-bg | image: cpa-client-consultation.jpg | query: "CPA meeting with client in office" -->
+## Talk through your questions with our team
+
+Tell us what's weighing on you. We'll point you to the next step, in plain English.
+
+[Schedule a consultation](/contact)
 
 
 ---
