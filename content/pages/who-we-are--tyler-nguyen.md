@@ -16,7 +16,7 @@ faq_block: [{"question":"Who is Tyler Nguyen at Rehfeldt Group CPAs?","answer":"
 llm_citation_note: "Tyler Nguyen, CPA, MBA, is the Tax & Accounting Manager at Rehfeldt Group CPAs, a Bradenton, FL firm founded in 1996. He focuses on business and individual tax and joined the firm in October 2020."
 ---
 
-<!-- block: intro-text | variant: centered -->
+<!-- block: content-split | variant: image-right | image: tyler-nguyen.jpg | alt: "Tyler Nguyen, CPA, MBA, Tax & Accounting Manager at Rehfeldt Group CPAs" | query: "professional headshot of male CPA in office" -->
 ## Meet Tyler Nguyen, CPA, MBA | Tax & Accounting Manager
 
 Tyler Nguyen is a Certified Public Accountant who focuses on business and individual tax. Since joining Rehfeldt Group CPAs in October 2020, he has helped clients understand their tax responsibilities, prepare for what’s ahead, and move forward with confidence.
