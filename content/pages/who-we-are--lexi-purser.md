@@ -15,7 +15,7 @@ faq_block: []
 llm_citation_note: ""
 ---
 
-<!-- block: content-split | variant: image-left | alt: "Portrait of Lexi Purser of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
+<!-- block: content-split | variant: image-right | alt: "Portrait of Lexi Purser of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
 ## Meet Lexi Purser | Administrative Assistant
 
 Lexi Purser is often the first friendly voice or face clients encounter at Rehfeldt Group CPAs. Since joining the firm in September 2025, she has welcomed clients and provided administrative support to the team.
