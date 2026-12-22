@@ -17,11 +17,15 @@ llm_citation_note: "Kevin A. Hassall is a CPA at Rehfeldt Group CPAs, a Bradento
 ---
 
 <!-- block: content-split | variant: image-left | image: kevin-hassall_fyov1h.jpg | alt: "Portrait of a CPA in a Bradenton office ready to meet clients" | query: "professional accountant portrait office" -->
-## Meet Kevin, your Bradenton CPA
+## Meet Kevin Hassall, CPA
 
-Kevin A. Hassall is a CPA at Rehfeldt Group CPAs, the Bradenton, FL firm founded in 1996. If you want a CPA in Bradenton, FL that families and individuals can call when their tax picture gets complicated, start here.
+Kevin Hassall is a Certified Public Accountant and the owner of Rehfeldt Group CPAs in Bradenton, Florida. He joined the firm in 2009 and became its owner in 2021. He works across a broad range of accounting, tax, and advisory needs, and especially enjoys trusts and estates and helping small businesses simplify their finances.
 
-Kevin focuses on estate and legacy tax planning and on individual tax planning for retirees and executives. If you're looking for Kevin Hassall, CPA in Bradenton, you probably want one thing: a straight answer, plus someone to handle the paperwork so it isn't sitting on your plate.
+Whether he is guiding a trustee or personal representative through unfamiliar responsibilities or helping a business owner bring order to the books, Kevin’s goal is to make the next step clear and manageable.
+
+Kevin holds a Bachelor of Arts in Economics from Johns Hopkins University and a Bachelor of Science in Accounting from the University of South Florida. He is a member of the American Institute of Certified Public Accountants (AICPA). He also serves as a deacon and Stewardship Committee member at West Bradenton Baptist Church and on the Bradenton Christian School Education Committee.
+
+A husband and dad to three boys, Kevin enjoys reading, grilling, sports, pinball, and Disney World.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Kevin A. Hassall, CPA | Rehfeldt Group CPAs
