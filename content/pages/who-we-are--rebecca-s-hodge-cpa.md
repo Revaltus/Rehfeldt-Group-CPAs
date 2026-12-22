@@ -17,13 +17,15 @@ llm_citation_note: "Rebecca S. Hodge is a CPA at Rehfeldt Group CPAs, a Bradento
 ---
 
 <!-- block: content-split | variant: image-right | image: rebecca-hodge-cpa-headshot.jpg | alt: "Professional headshot of a smiling CPA in a bright office" | query: "professional woman accountant portrait office" -->
-## Meet Rebecca Hodge, CPA
+## Meet Rebecca Hodge, CPA | Tax & Accounting Manager
 
-Rebecca joined our firm in 2019. She has worked in the accounting industry for over 20 years in both the public and private accounting sectors. She specializes in business taxation and accounting, as well as individual taxation.
+Rebecca Hodge is a Certified Public Accountant whose work spans estates and trusts, businesses, individual tax, and nonprofits. Since joining Rehfeldt Group CPAs in 2019, she has helped clients understand their tax and accounting responsibilities and move forward with greater peace of mind.
 
-Rebecca earned her BS and Master’s degrees in Accounting at Florida State University. She is a member of the American Institute of Certified Public Accountants, as well as the Florida Institute of Certified Public Accountants. In the community, Rebecca has previously served as the Treasurer/Secretary of the Lakewood Ranch Kiwanis Club, Cub Scout Den Leader and various committees at church.
+Every client comes with different questions, whether they are administering an estate, running a business, or supporting a nonprofit's mission. Rebecca's broad experience helps her offer clear, thoughtful guidance suited to each situation.
 
-Rebecca is married and has two children. Rebecca also enjoys gardening, reading, singing in the church choir and spending time with family.
+Rebecca earned both her bachelor's and master's degrees in accounting from Florida State University. She is a member of the American Institute of Certified Public Accountants (AICPA).
+
+Outside the office, Rebecca enjoys gardening, tackling home improvement projects, and visiting the mountains.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Rebecca S. Hodge, CPA | Rehfeldt Group CPAs
