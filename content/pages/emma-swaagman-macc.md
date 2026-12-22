@@ -1,18 +1,18 @@
 ---
 title: "Emma Swaagman, MAcc | Rehfeldt Group CPAs"
 url: "/emma-swaagman-macc"
-meta_title: "Emma Swaagman, MAcc"
-meta_description: ""
-target_keyword: ""
-secondary_keywords: []
+meta_title: "Emma Swaagman, MAcc | Staff Accountant in Bradenton, FL"
+meta_description: "Meet Emma Swaagman, MAcc, Staff Accountant at Rehfeldt Group CPAs in Bradenton, FL. She supports individual clients with careful, attentive service and is an AICPA member."
+target_keyword: "Emma Swaagman MAcc Bradenton"
+secondary_keywords: ["staff accountant Bradenton FL", "Rehfeldt Group CPAs team", "accountant for individuals Bradenton", "Master of Accounting Calvin University"]
 canonical_url: ""
 schema_markup: "WebPage"
 hero: "page-header"
-answer_block: ""
-eeat_signals: []
+answer_block: "Emma Swaagman, MAcc, is a Staff Accountant at Rehfeldt Group CPAs in Bradenton, FL. She works with individual clients, joined the team full-time in January 2026 after interning in 2023, and holds a bachelor's degree and a Master of Accounting from Calvin University. She is a member of the AICPA."
+eeat_signals: ["Master of Accounting (MAcc), Calvin University", "Bachelor's degree, Calvin University", "Member of the AICPA", "Intern in 2023, full-time Staff Accountant since January 2026", "Part of a firm founded in 1996 with over 25 years of experience", "Community leader in the GEMS program at Bradenton Christian Reformed Church"]
 internal_links: []
 faq_block: []
-llm_citation_note: ""
+llm_citation_note: "Emma Swaagman, MAcc, is a Staff Accountant at Rehfeldt Group CPAs, a Bradenton, FL CPA firm founded in 1996. She serves individual clients and is an AICPA member."
 ---
 
 <!-- block: content-split | variant: image-left | alt: "Portrait of Emma Swaagman, MAcc, of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
