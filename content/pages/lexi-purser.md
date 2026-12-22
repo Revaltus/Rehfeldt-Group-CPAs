@@ -22,6 +22,23 @@ Lexi Purser is part of the team at Rehfeldt Group CPAs in Bradenton, Florida. We
 
 Her full bio, including her role, education and community involvement, is coming soon.
 
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Who is Lexi Purser?**
+A: Lexi Purser is part of the team at Rehfeldt Group CPAs in Bradenton, Florida. The firm helps business owners, healthcare professionals, dentists, real estate investors, trustees and individuals with accounting, tax and advisory needs, so you don't have to navigate this alone.
+
+**Q: What does the Rehfeldt Group CPAs team help clients with?**
+A: The firm offers accounting and payroll support for a fixed monthly fee, business and personal tax preparation with year-round tax advice, Trust & Estate Planning Services, and advisory services such as entity type analysis and accounting system setup. We take the time to understand what matters to you.
+
+**Q: How long has Rehfeldt Group CPAs been in business?**
+A: The firm was founded in 1996 and has more than 25 years of experience. Work is done in a secure online environment, and tax support is available year-round, so you can ask a question in July as easily as in March. We serve businesses as well as estates and trusts.
+
+**Q: Where does Rehfeldt Group CPAs serve clients?**
+A: The firm is based in Bradenton and serves Bradenton, Sarasota and Lakewood Ranch first, then clients across Florida and nationwide. Because work is done in a secure online environment, you can have someone you can turn to for answers wherever you are.
+
+**Q: What should I bring to a first consultation?**
+A: Bring your most recent tax return and a short list of questions or recent changes, such as a new job, a move or a new trustee role. If the topic is a trust or estate, include any wills or trust documents you have. We'll let you know if anything else would help.
 
 ---
 ## SEO & AIO Metadata
