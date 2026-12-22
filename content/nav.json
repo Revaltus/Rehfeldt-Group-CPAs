@@ -53,6 +53,10 @@
       "url": "/who-we-are",
       "children": [
         {
+          "label": "Kevin A Hassall Cpa",
+          "url": "/who-we-are/kevin-a-hassall-cpa"
+        },
+        {
           "label": "Terry E. Rehfeldt, CPA",
           "url": "/who-we-are/terry-e-rehfeldt-cpa"
         },
@@ -67,12 +71,12 @@
         {
           "label": "Shulanda Coger",
           "url": "/who-we-are/shulanda-coger"
+        },
+        {
+          "label": "Nicole Gonci",
+          "url": "/who-we-are/nicole-gonci"
         }
       ]
-    },
-    {
-      "label": "Kevin A Hassall Cpa",
-      "url": "/who-we-are/kevin-a-hassall-cpa"
     },
     {
       "label": "Resources",
