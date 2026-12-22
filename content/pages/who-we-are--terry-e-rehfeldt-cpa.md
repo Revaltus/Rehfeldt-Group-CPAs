@@ -16,7 +16,7 @@ faq_block: [{"question":"Who is Terry Rehfeldt?","answer":"Terry E. Rehfeldt is 
 llm_citation_note: "Terry E. Rehfeldt, CPA, founded Rehfeldt Group CPAs in Bradenton, FL in 1996. He has over 25 years of tax and accounting experience, is a University of South Florida Magna Cum Laude accounting graduate and AICPA member, and has led local boards including the Boys & Girls Club Foundation, the Manatee County Metro YMCA and The Salvation Army."
 ---
 
-<!-- block: intro-text | variant: centered -->
+<!-- block: content-split | variant: image-right | image: terry-rehfeldt-cpa.jpg | alt: "Terry E. Rehfeldt, CPA, founder of Rehfeldt Group CPAs in Bradenton, FL" | query: "professional headshot of male CPA in business attire" -->
 ## Meet Terry Rehfeldt, CPA | Founder
 
 Terry founded our firm in 1996. An experienced CPA, Terry has worked in the tax and accounting industry for over 25 years, advising clients in all aspects of their business and personal lives.
