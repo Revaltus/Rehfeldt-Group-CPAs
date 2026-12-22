@@ -71,6 +71,10 @@
         {
           "label": "Shulanda Coger",
           "url": "/who-we-are/shulanda-coger"
+        },
+        {
+          "label": "Nicole Gonci",
+          "url": "/who-we-are/nicole-gonci"
         }
       ]
     },
@@ -81,10 +85,6 @@
     {
       "label": "Contact",
       "url": "/contact"
-    },
-    {
-      "label": "Nicole Gonci",
-      "url": "/nicole-gonci"
     }
   ],
   "cta": {
