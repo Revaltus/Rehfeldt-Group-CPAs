@@ -27,6 +27,17 @@ Tell us what's weighing on you. We'll point you to the next step, in plain Engli
 
 [Schedule a consultation](/contact)
 
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Where is Rehfeldt Group CPAs located, and who do you serve?**
+A: Rehfeldt Group CPAs is based in Bradenton and serves Bradenton, Sarasota and Lakewood Ranch first. The firm also works with clients across Florida and nationwide. Work is done in a secure, online environment, so you can share documents and review your information from anywhere.
+
+**Q: How long has Rehfeldt Group CPAs been in business?**
+A: The firm was founded in 1996 and has more than 25 years of experience. Its team includes CPAs and an Enrolled Agent, and the firm is part of the AICPA. Clients include dentists, specialty healthcare practices, real estate investors, service-based businesses, trustees and families.
+
+**Q: Is tax support available outside of tax season?**
+A: Yes. Tax support is available year-round, so you can ask a question in July as easily as in March. The firm offers business and personal tax preparation, electronic filing and year-round tax planning, so you don't have to navigate this alone.
 
 ---
 ## SEO & AIO Metadata
