@@ -16,11 +16,13 @@ llm_citation_note: ""
 ---
 
 <!-- block: content-split | variant: image-left | alt: "Portrait of Emma Swaagman, MAcc, of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
-## Meet Emma Swaagman, MAcc
+## Meet Emma Swaagman, MAcc | Staff Accountant
 
-Emma Swaagman is a member of the Rehfeldt Group CPAs team in Bradenton, Florida. She holds a Master of Accountancy (MAcc) and helps clients with their accounting and tax needs.
+Emma Swaagman works with individual clients at Rehfeldt Group CPAs, offering attentive support and careful attention to detail. She began as an intern in 2023 and joined the staff full-time in January 2026.
 
-Our team is made up of people who genuinely care about the people they serve. Emma shares that goal: to make the next step clear and manageable, so you don't have to navigate this alone.
+Emma earned both her bachelor’s degree and her Master of Accounting from Calvin University, and she is a member of the AICPA.
+
+She is also active in the community as a leader in the GEMS program at Bradenton Christian Reformed Church. In her free time, Emma enjoys reading, playing games, cooking, baking, and traveling.
 
 <!-- block: cta-banner | variant: image-bg | image: cpa-client-consultation.jpg | query: "CPA meeting with client in office" -->
 ## Talk through your tax and accounting questions with our team
