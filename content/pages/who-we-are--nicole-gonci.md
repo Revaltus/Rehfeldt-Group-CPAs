@@ -29,15 +29,26 @@ A mother of three sons, Nicole enjoys time with family and friends, gardening, s
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
 
+**Q: Who is Nicole Gonci at Rehfeldt Group CPAs?**
+A: Nicole Gonci is the Office Manager at Rehfeldt Group CPAs in Bradenton. She joined the firm in October 2017 and manages day-to-day operations. She also helps clients find solutions that meet their needs, so the office runs smoothly and clients feel supported.
+
+**Q: What does Nicole's experience include?**
+A: Nicole's experience spans office management, accounting operations, financial reporting and client relations. That range gives her a practical understanding of the details business owners handle every day, and it helps her keep the firm organized and responsive for the people it serves.
+
+**Q: What is Nicole Gonci's education?**
+A: Nicole holds a Bachelor of Arts in Business Administration from the University of South Florida and an Associate of Arts in Accounting from Manatee Community College. Her education pairs business knowledge with an accounting foundation that supports her work at the firm.
+
+**Q: How long has Nicole been with the firm?**
+A: Nicole has been with Rehfeldt Group CPAs since October 2017. The firm itself was founded in 1996 and has more than 25 years of experience, so she is part of a long-standing Bradenton team focused on making life easier for clients.
+
+**Q: Does Nicole volunteer in the community?**
+A: Yes. Nicole has volunteered and coached for the Manatee Area Youth Soccer Organization. Outside the office, she enjoys time with family and friends, gardening, staying active outdoors and working on projects around the home. She is also a mother of three sons.
+
 **Q: Where is Rehfeldt Group CPAs located, and who do you serve?**
 A: Rehfeldt Group CPAs is based in Bradenton and serves Bradenton, Sarasota and Lakewood Ranch first. The firm also works with clients across Florida and nationwide. Work is done in a secure, online environment, so you can share documents and review your information from anywhere.
 
-**Q: How long has Rehfeldt Group CPAs been in business?**
-A: The firm was founded in 1996 and has more than 25 years of experience. Its team includes CPAs and an Enrolled Agent, and the firm is part of the AICPA. Clients include dentists, specialty healthcare practices, real estate investors, service-based businesses, trustees and families.
-
 **Q: Is tax support available outside of tax season?**
 A: Yes. Tax support is available year-round, so you can ask a question in July as easily as in March. The firm offers business and personal tax preparation, electronic filing and year-round tax planning, so you don't have to navigate this alone.
-
 ---
 ## SEO & AIO Metadata
 
