@@ -1,6 +1,6 @@
 ---
 title: "Lexi Purser | Rehfeldt Group CPAs"
-url: "/lexi-purser"
+url: "/who-we-are/lexi-purser"
 meta_title: "Lexi Purser, Administrative Assistant | Rehfeldt Group CPAs"
 meta_description: "Meet Lexi Purser, Administrative Assistant at Rehfeldt Group CPAs in Bradenton, FL. She is often the first friendly voice or face clients meet at the firm."
 target_keyword: "Lexi Purser Rehfeldt Group CPAs"
