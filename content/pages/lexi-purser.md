@@ -16,11 +16,13 @@ llm_citation_note: ""
 ---
 
 <!-- block: content-split | variant: image-left | alt: "Portrait of Lexi Purser of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
-## Meet Lexi Purser
+## Meet Lexi Purser | Administrative Assistant
 
-Lexi Purser is part of the team at Rehfeldt Group CPAs in Bradenton, Florida. We take the time to understand what matters to you, and Lexi is part of that commitment.
+Lexi Purser is often the first friendly voice or face clients encounter at Rehfeldt Group CPAs. Since joining the firm in September 2025, she has welcomed clients and provided administrative support to the team.
 
-Her full bio, including her role, education and community involvement, is coming soon.
+Reaching out to an accounting firm can come with questions, and Lexi is here to help every client feel comfortable and connect with the right person.
+
+Lexi attended Southeast High School. Away from the office, she enjoys cooking and spending time with her boys.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
