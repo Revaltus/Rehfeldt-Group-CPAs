@@ -32,9 +32,6 @@ A tax notice, messy financial statements, a trust you've just been asked to mana
 <!-- block: contact-info -->
 ## How to Reach Us
 
-<!-- block: map -->
-## Where to Find Us
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Contact | Rehfeldt Group CPAs
 
