@@ -26,13 +26,6 @@ Nicole holds a Bachelor of Arts in Business Administration from the University o
 
 A mother of three sons, Nicole enjoys time with family and friends, gardening, staying active outdoors, and working on projects around the home.
 
-<!-- block: cta-banner | variant: image-bg | image: cpa-client-consultation.jpg | query: "CPA meeting with client in office" -->
-## Talk through your questions with our team
-
-Tell us what's weighing on you. We'll point you to the next step, in plain English.
-
-[Schedule a consultation](/contact)
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
 
