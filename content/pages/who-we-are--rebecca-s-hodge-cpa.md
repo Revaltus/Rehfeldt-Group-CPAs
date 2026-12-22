@@ -17,13 +17,13 @@ llm_citation_note: "Rebecca S. Hodge is a CPA at Rehfeldt Group CPAs, a Bradento
 ---
 
 <!-- block: content-split | variant: image-right | image: rebecca-hodge-cpa-headshot.jpg | alt: "Professional headshot of a smiling CPA in a bright office" | query: "professional woman accountant portrait office" -->
-## Meet Rebecca, your CPA in Bradenton
+## Meet Rebecca Hodge, CPA
 
-Rebecca S. Hodge is a CPA at Rehfeldt Group CPAs, the Bradenton and Sarasota firm founded in 1996. Her work centers on two things: business tax planning for growing private companies, and individual tax for professionals whose returns span several states or get complicated fast.
+Rebecca joined our firm in 2019. She has worked in the accounting industry for over 20 years in both the public and private accounting sectors. She specializes in business taxation and accounting, as well as individual taxation.
 
-If you're searching for a CPA in Bradenton FL, or specifically for Rebecca Hodge CPA Bradenton, Rebecca and the Rehfeldt Group CPAs team can help.
+Rebecca earned her BS and Master’s degrees in Accounting at Florida State University. She is a member of the American Institute of Certified Public Accountants, as well as the Florida Institute of Certified Public Accountants. In the community, Rebecca has previously served as the Treasurer/Secretary of the Lakewood Ranch Kiwanis Club, Cub Scout Den Leader and various committees at church.
 
-Rebecca's goal is simple: take the tax and accounting stress off your plate so you can get back to your business and your life. [See our tax services](/services/tax).
+Rebecca is married and has two children. Rebecca also enjoys gardening, reading, singing in the church choir and spending time with family.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Rebecca S. Hodge, CPA | Rehfeldt Group CPAs
