@@ -17,15 +17,11 @@ llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1
 ---
 
 <!-- block: content-split | variant: image-right | image: bradenton-cpa-client-meeting.jpg | alt: "CPA reviewing financial statements with a client at a desk in a bright office" | query: "accountant meeting with client office" -->
-## Your Bradenton CPA firm since 1996
+## The people behind your peace of mind
 
-Rehfeldt Group CPAs has been a CPA firm in Bradenton, FL since 1996, with over 25 years of experience behind every tax return and set of financial statements. Our tagline says it plainly: guiding people through their financial lives for over a quarter-century.
+At Rehfeldt Group CPAs, our mission is to take some of the weight off your shoulders. We believe good accounting, tax, and advisory guidance should make life feel more manageable, and that begins with people who take the time to know you.
 
-We serve clients first in Bradenton, Sarasota, Lakewood Ranch and St. Petersburg. We also work with clients across Florida and nationwide, because the work happens on a secure online platform where you can see your financial data any time.
-
-The firm handles accounting and payroll, business and personal tax, Trust & Estate Planning Services, and advisory. Dentists, specialty healthcare practices and real estate investors get advice built around how their industry actually runs.
-
-Our services are bundled for a fixed monthly fee, so there are no surprise hourly bills. Tax support runs year-round, not just at filing time.
+Behind every practice, business, property, and estate is a person who deserves to feel heard and supported. That belief shapes how we work. We listen first. We explain things clearly. We treat every question as a good one, and we care for the details as if they were our own. We invite you to meet the team who will be working alongside you.
 
 <!-- block: team-grid | variant: 2-col -->
 ## The people behind your financial statements
