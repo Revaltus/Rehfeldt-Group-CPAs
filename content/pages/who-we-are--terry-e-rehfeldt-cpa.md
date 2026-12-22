@@ -17,7 +17,7 @@ llm_citation_note: "Terry E. Rehfeldt is a CPA at Rehfeldt Group CPAs in Bradent
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Meet Terry Rehfeldt, CPA
+## Meet Terry Rehfeldt, CPA | Founder
 
 Terry founded our firm in 1996. An experienced CPA, Terry has worked in the tax and accounting industry for over 25 years, advising clients in all aspects of their business and personal lives.
 
