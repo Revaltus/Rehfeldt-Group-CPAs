@@ -29,9 +29,6 @@ A tax notice, messy financial statements, a trust you've just been asked to mana
 
 [Book a free conversation](/contact)
 
-<!-- block: contact-info -->
-## How to Reach Us
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Contact | Rehfeldt Group CPAs
 
