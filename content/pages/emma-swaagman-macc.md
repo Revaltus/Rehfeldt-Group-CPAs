@@ -28,26 +28,28 @@ She is also active in the community as a leader in the GEMS program at Bradenton
 ## Frequently Asked Questions
 
 **Q: Who is Emma Swaagman?**
-A: Emma Swaagman, MAcc, is a member of the Rehfeldt Group CPAs team in Bradenton, Florida. She holds a Master of Accountancy and helps clients with their accounting and tax needs. Her goal is to make the next step clear and manageable, so you don't have to navigate this alone.
+A: Emma Swaagman, MAcc, is a Staff Accountant at Rehfeldt Group CPAs in Bradenton, Florida. She works with individual clients and brings attentive support and careful attention to detail to every question. Her goal is to make the next step clear and manageable, so you don't have to navigate this alone.
+
+**Q: What does Emma do at Rehfeldt Group CPAs?**
+A: Emma works with individual clients, offering attentive support and careful attention to detail. She is part of a team that handles accounting, tax and advisory needs, so you have someone you can turn to for answers and a full team behind her when your situation needs more.
+
+**Q: What is Emma's education and background?**
+A: Emma earned both her bachelor's degree and her Master of Accounting (MAcc) from Calvin University. She began at Rehfeldt Group CPAs as an intern in 2023 and joined the staff full-time in January 2026, so she knows the firm and its clients well.
+
+**Q: Is Emma Swaagman a member of a professional organization?**
+A: Yes. Emma is a member of the AICPA, the American Institute of CPAs. Rehfeldt Group CPAs is also part of the AICPA, and the firm's team includes CPAs and an Enrolled Agent, so you get guidance you can feel confident in.
+
+**Q: Is Emma involved in the Bradenton community?**
+A: Yes. Emma is a leader in the GEMS program at Bradenton Christian Reformed Church. Outside of work, she enjoys reading, playing games, cooking, baking and traveling. Rehfeldt Group CPAs is based in Bradenton and serves Bradenton, Sarasota and Lakewood Ranch first.
 
 **Q: What does the Rehfeldt Group CPAs team help clients with?**
-A: The firm offers accounting and payroll support for a fixed monthly fee, business and personal tax preparation with year-round tax advice, Trust & Estate Planning Services, and advisory services such as entity type analysis and accounting system setup. You have a whole team behind you.
-
-**Q: Can the firm help a trustee or personal representative?**
-A: Yes. The firm's Trust & Estate Planning Services cover estate, trust and gift tax returns, estate tax projections and review, and support for trustees and personal representatives, all with a fiduciary's duties in mind. We take the time to understand what matters to you.
-
-**Q: Who does the firm work with?**
-A: The firm works with dentists and specialty dentists, specialty healthcare practices, real estate investors, service-based businesses, and trustees and estate representatives. Accounting and tax advice is built around how your industry actually runs.
-
-**Q: Do you only serve clients in Bradenton?**
-A: Rehfeldt Group CPAs is based in Bradenton and serves Bradenton, Sarasota and Lakewood Ranch first. The firm also works with clients across Florida and nationwide. Work is done in a secure online environment, so you can share documents and see your financial information from anywhere.
+A: The firm offers accounting and payroll support for a fixed monthly fee, business and personal tax preparation with year-round tax advice, Trust & Estate Planning Services, and advisory services such as entity type analysis and accounting system setup. We take the time to understand what matters to you.
 
 **Q: How long has Rehfeldt Group CPAs been in business?**
-A: The firm was founded in 1996 and has more than 25 years of experience. Its team includes CPAs and an Enrolled Agent, and the firm is part of the AICPA. Tax support is available year-round, so you can ask a question in July as easily as in March.
+A: The firm was founded in 1996 and has more than 25 years of experience. Work is done in a secure online environment, and tax support is available year-round, so you can ask a question in July as easily as in March. Clients are served across Florida and nationwide.
 
 **Q: What should I bring to a first consultation?**
-A: Bring your most recent tax return and a short list of questions or recent changes, such as a new trustee role or a business change. If the topic is a trust or estate, include any wills or trust documents you have. We'll tell you what else is useful.
-
+A: Bring your most recent tax return and a short list of questions or recent changes, such as a new job, a move or a new trustee role. If the topic is a trust or estate, include any wills or trust documents you have. We'll tell you what else is useful.
 ---
 ## SEO & AIO Metadata
 
