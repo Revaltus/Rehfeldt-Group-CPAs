@@ -55,7 +55,7 @@ Rebecca earned her BS and Master’s degrees in Accounting at Florida State Univ
 
 Rebecca is married and has two children. Rebecca also enjoys gardening, reading, singing in the church choir and spending time with family.
 
-### Tyler Nguyen, CPA
+### Tyler Nguyen, CPA, MBA
 Tax & Accounting Manager
 Tyler Nguyen is a Certified Public Accountant who focuses on business and individual tax. Since joining Rehfeldt Group CPAs in October 2020, he has helped clients understand their tax responsibilities, prepare for what’s ahead, and move forward with confidence.
 
