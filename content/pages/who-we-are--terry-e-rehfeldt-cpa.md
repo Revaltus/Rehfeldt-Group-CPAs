@@ -17,11 +17,15 @@ llm_citation_note: "Terry E. Rehfeldt is a CPA at Rehfeldt Group CPAs in Bradent
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Meet Terry Rehfeldt
+## Meet Terry Rehfeldt, CPA
 
-Terry Rehfeldt is a CPA in Bradenton at Rehfeldt Group CPAs, the firm founded in 1996 that has spent over 25 years guiding people through their financial lives. If you want a CPA in Bradenton, FL who explains things plainly and takes the stress off your plate, Terry is a good place to start.
+Terry founded our firm in 1996. An experienced CPA, Terry has worked in the tax and accounting industry for over 25 years, advising clients in all aspects of their business and personal lives.
 
-He helps business owners connect personal and business planning, including succession, exit and retirement. He also brings extensive nonprofit board leadership with the Boys & Girls Club, the Salvation Army and the YMCA to the nonprofits he serves.
+He is a graduate of the University of South Florida, Magna Cum Laude with a BA in Accounting.  He is a member of the American Institute of Certified Public Accountants.   In 2005 he won the small businessman of the year for Manatee County. 
+
+Terry cares about helping people.  In the community, he has served on the board of Take Stock in Children, as Chairman of the Foundation Board for Boys & Girls Club of Manatee County, the Centerstone Florida (formerly known as Manatee Glens), as a Treasurer of Manatee Youth for Christ, as Chairman of the Board for Manatee County Metro YMCA, and as Chairman of the Board for The Salvation Army. 
+
+Terry is married and has two children and three grandchildren. In his spare time, Terry enjoys traveling, reading, exercising, and spending time with family.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Terry E. Rehfeldt, CPA | Rehfeldt Group CPAs
