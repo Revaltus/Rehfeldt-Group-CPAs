@@ -15,10 +15,12 @@ faq_block: []
 llm_citation_note: ""
 ---
 
-<!-- block: intro-text | variant: centered -->
-## Lexi Purser
+<!-- block: content-split | variant: image-left | alt: "Portrait of Lexi Purser of Rehfeldt Group CPAs in Bradenton" | query: "professional accountant portrait office" -->
+## Meet Lexi Purser
 
-Add your content for this page here, or use the AI editor to draft it.
+Lexi Purser is part of the team at Rehfeldt Group CPAs in Bradenton, Florida. We take the time to understand what matters to you, and Lexi is part of that commitment.
+
+Her full bio, including her role, education and community involvement, is coming soon.
 
 
 ---
