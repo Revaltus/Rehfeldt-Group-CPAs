@@ -75,6 +75,10 @@
         {
           "label": "Nicole Gonci",
           "url": "/who-we-are/nicole-gonci"
+        },
+        {
+          "label": "Emma Swaagman, MAcc",
+          "url": "/who-we-are/emma-swaagman-macc"
         }
       ]
     },
@@ -85,10 +89,6 @@
     {
       "label": "Contact",
       "url": "/contact"
-    },
-    {
-      "label": "Emma Swaagman, MAcc",
-      "url": "/emma-swaagman-macc"
     }
   ],
   "cta": {
