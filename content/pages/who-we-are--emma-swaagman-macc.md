@@ -1,6 +1,6 @@
 ---
 title: "Emma Swaagman, MAcc | Rehfeldt Group CPAs"
-url: "/emma-swaagman-macc"
+url: "/who-we-are/emma-swaagman-macc"
 meta_title: "Emma Swaagman, MAcc | Staff Accountant in Bradenton, FL"
 meta_description: "Meet Emma Swaagman, MAcc, Staff Accountant at Rehfeldt Group CPAs in Bradenton, FL. She supports individual clients with careful service. AICPA member."
 target_keyword: "Emma Swaagman MAcc Bradenton"
