@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Terry E. Rehfeldt"
 excerpt: "Small recurring charges add up quietly, and trustees and executors are responsible for the spending in their care. Here is a simple, supportive way for Sarasota fiduciaries to review them in an afternoon."
-image: reviewing-recurring-charges-bank-statement.jpg
+image: adobestock-704007681-1200x675.jpg
 image_alt: "Person at a desk reviewing bank statements and highlighting recurring monthly charges"
 tags: ["Subscription creep", "Trusts & Estates", "Budgeting", "Fiduciary"]
 categories: [c-c11f7f]
@@ -59,8 +59,6 @@ Not every line needs to go. Some charges protect an asset and may be worth keepi
 ## How to run a subscription review in one afternoon
 
 No special software is needed. A few months of statements and a quiet couple of hours are a good place to begin.
-
-![Woman marking recurring charges on a printed statement beside a laptop](/content-assets/highlighting-statement-charges-laptop.jpg)
 
 1. **Gather your statements.** Include each checking account, savings account and credit card tied to the trust, the estate or the household. A few months shows monthly charges. A full year also shows annual ones.
 2. **Highlight anything that repeats.** Look for the same merchant on a regular schedule. Also flag charges that change slightly, such as usage-based software.
