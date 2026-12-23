@@ -22,13 +22,13 @@ faq_block: [{"question":"What is subscription creep?","answer":"Subscription cre
 
 Imagine opening the checking account for a trust and scrolling back a few months. Somewhere in that list is a charge that is hard to explain: a small monthly fee here, an annual renewal for software there. Each one looks too small to worry about. Together, they make up a part of the budget that nobody planned or reviewed.
 
-That is subscription creep. It affects households, business owners, and especially trustees and estate representatives in Sarasota, Bradenton and Lakewood Ranch, who are responsible for spending on behalf of others. The good news is that a calm, organized review can take care of it, and you don't have to navigate this alone.
+That is subscription creep. It affects households, business owners, and especially trustees and estate representatives in Sarasota, Bradenton and Lakewood Ranch, who are responsible for spending on behalf of others. The good news is that a calm, organized review can help, and you don't have to navigate this alone.
 
 ## Why small recurring charges deserve a place in your budget
 
-A one-time purchase gets a decision. A subscription gets a decision once, and then it renews on its own, month after month or year after year. Keeping it is the default, so it rarely feels like a choice.
+A one-time purchase gets a decision. A subscription gets a decision once, and then it renews on its own, month after month or year after year. Because it keeps running without any action, it is easy for it to fade into the background.
 
-These charges are easy to miss because they arrive on different dates, from different merchants, on different cards. Seen one at a time, they look harmless. Seen together on one list, they often tell a different story. The [AICPA-CIMA personal financial planning resources](https://www.aicpa-cima.com/resources/landing/personal-financial-planning) make a similar point about household cash flow: it is hard to plan around spending that has not been counted. A recurring expenses budget starts with a clear list.
+These charges are easy to miss because they arrive on different dates, from different merchants, on different cards. Seen one at a time, they look harmless. Seen together on one list, they give you a clearer picture. The [AICPA-CIMA personal financial planning resources](https://www.aicpa-cima.com/resources/landing/personal-financial-planning) make a similar point about household cash flow: it is hard to plan around spending that has not been counted. A recurring expenses budget starts with a clear list.
 
 ## What subscription creep looks like inside a trust or estate
 
@@ -86,13 +86,13 @@ Recurring fees inside an investment portfolio are another place to look when you
 
 Most subscription cleanup is straightforward. A few situations are worth a conversation with your CPA or attorney first, since the right answer depends on the specific documents and facts.
 
-**Personal subscriptions for a beneficiary.** Whether trust funds can be used depends on the trust document. Your attorney can confirm what it allows, and your CPA can help make sure any payment is recorded properly.
+**Personal subscriptions for a beneficiary.** Whether trust funds can be used depends on the trust document. Your attorney can confirm what it allows, and your CPA can help with how any payment is recorded.
 
-**Tax treatment.** Costs tied to administering a trust or estate are treated differently from personal living expenses on the fiduciary return. Keeping the two separate makes the records clearer, and your tax professional can advise on how each item is handled.
+**Tax treatment.** Costs tied to administering a trust or estate may be treated differently from personal living expenses. Keeping the two separate makes the records clearer, and your tax professional can advise on how each item is handled.
 
-**Charges after the date of death.** If something renewed after the death and benefited no one, it may be worth asking the merchant about it. Many companies ask for the date of death and a death certificate.
+**Charges after the date of death.** If something renewed after the death and benefited no one, it may be worth asking the merchant about it. Some companies ask for documentation, such as the date of death.
 
-**Business or rental subscriptions.** If a trust holds an interest in a rental property or a business, those software and service costs generally belong in that entity's records. Real estate investors and service-based business owners who fund or receive income from a trust may see this often.
+**Business or rental subscriptions.** If a trust holds an interest in a rental property or a business, those software and service costs may belong in that entity's records. Real estate investors and service-based business owners who fund or receive income from a trust may see this often.
 
 These are the kinds of questions our team helps with through our [Trust & Estate Planning Services](/services/trusts-and-estates), including fiduciary income tax returns and estate tax projections. We take the time to understand what matters to you, and we're someone you can turn to for answers.
 
@@ -100,23 +100,9 @@ These are the kinds of questions our team helps with through our [Trust & Estate
 
 A one-time review helps. A regular check-in keeps the list from growing again.
 
-For a trust or estate, a quarterly look at recent statements works well. Compare them to your list, and make sure anything new has a reason. For a household or business, a couple of times a year is a comfortable rhythm, such as after the holidays and again in late summer when trial offers may have turned into paid plans.
+For a trust or estate, a quarterly look at recent statements can work well. Compare them to your list, and make sure anything new has a reason. For a household or business, a couple of times a year is a comfortable rhythm, such as after the holidays and again in late summer when trial offers may have turned into paid plans.
 
 Good records make this easier. Rehfeldt Group CPAs works with clients in a secure online environment, so your financial statements and transaction detail sit in one place. Tax support is available year-round, so you can ask a question whenever it comes up, not just before a deadline. Since 1996, our team has offered thoughtful guidance every step of the way.
-
-## Common Questions
-
-**What is subscription creep?**
-
-Subscription creep is the slow buildup of small recurring charges that renew automatically and rarely get reviewed. A $12 plan and a $30 plan look harmless alone. Across 10 to 15 charges, they can reach $3,000 to $4,000 a year. The fix is a regular audit of your statements.
-
-**How do I cancel a deceased parent's subscriptions as executor?**
-
-Start with the last three to twelve months of bank and card statements to find every recurring charge. Contact each merchant with the date of death and, if asked, a death certificate and your letters of administration. Request a written cancellation and a prorated refund on any annual plan, and keep copies in the estate file.
-
-**Are subscriptions tax deductible for a trust?**
-
-Only if the cost exists because of the trust or estate administration, such as tax preparation or fiduciary accounting. Personal subscriptions like streaming, meals or gym memberships are not deductible on Form 1041. If a beneficiary benefits, the payment may need to be treated as a distribution under the trust terms.
 
 ## Get a second set of eyes on your recurring expenses
 
