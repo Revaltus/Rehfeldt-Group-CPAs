@@ -22,7 +22,7 @@ faq_block: [{"question":"How often should a trustee review and rebalance a trust
 
 Many trusts begin with a thoughtful investment mix. Over time, markets move, and that mix can shift without anyone deciding to change it. The portfolio simply drifts. For a trust that supports one beneficiary today and protects another for years to come, a regular check-in helps keep the original plan on course.
 
-A balanced investment portfolio is a target you return to, not a setting you choose once. Here is how that works for trustees, executors and families in Sarasota, Bradenton and Lakewood Ranch, and where the tax side deserves a closer look. You don't have to navigate this alone.
+A balanced investment portfolio is a target you return to, not a setting you choose once. For trustees, executors and families in Sarasota, Bradenton and Lakewood Ranch, a regular check-in also brings the tax side into view. You don't have to navigate this alone, and our team is glad to help. This content is general information, not individualized tax, legal or investment advice.
 
 ## Why a trust portfolio benefits from regular check-ins
 
@@ -48,7 +48,7 @@ This is where a CPA can be a helpful part of the team. Selling appreciated inves
 
 Here are some ideas worth discussing with your tax and investment professionals before any trade:
 
-- **Consider timing after a death.** Assets held in a person's name or in their revocable trust generally receive a new tax basis at the date-of-death value. Rebalancing soon afterward may reduce the gain on a sale.
+- **Consider timing after a death.** Assets held in a person's name or in their revocable trust generally receive a new tax basis at the date-of-death value. Rebalancing soon afterward may affect the gain on a sale, so it is worth reviewing the details together.
 - **Use new money first.** Cash from dividends, interest or contributions can go to the underweight asset class, which may avoid a sale altogether.
 - **Look at tax-advantaged accounts.** An IRA held for a beneficiary can often be adjusted without creating gains inside the account.
 - **Pair gains with losses.** Selling a position that has declined in the same year may offset gains elsewhere.
@@ -67,7 +67,7 @@ Trusts can drift in a few common ways, and they are not always about stocks and 
 
 ## A yearly review that fits on one page
 
-Trustees don't need a lengthy report. A simple, repeatable routine goes a long way. Here is a one-page version our team suggests bringing to an annual review meeting.
+A review doesn't have to be lengthy. A simple, repeatable routine keeps everyone organized. Here is a one-page version our team suggests bringing to an annual review meeting.
 
 ![An accountant at a desk with a calculator and printed statements preparing an annual review](/content-assets/accountant-annual-trust-review-desk.jpg)
 
@@ -78,7 +78,7 @@ Trustees don't need a lengthy report. A simple, repeatable routine goes a long w
 5. **Decide and document.** Record what was done and why. If the decision is to leave things alone, write that down too, along with the reasoning.
 6. **Reconcile to the records.** Trustee accountings and the trust's financial statements should match the brokerage statements.
 
-Documentation is a valuable step because it supports the trustee and keeps everyone informed. Our secure online environment keeps records and reports in one place, so a co-trustee or a beneficiary's advisor can see current numbers without emailing spreadsheets back and forth. The AICPA's [personal financial planning resources](https://www.aicpa-cima.com/topic/personal-financial-planning) are a useful outside reference for the planning side of this routine.
+Documentation supports the trustee and keeps everyone informed. Our secure online environment keeps records and reports in one place, so a co-trustee or a beneficiary's advisor can see current numbers without emailing spreadsheets back and forth. The AICPA's [personal financial planning resources](https://www.aicpa-cima.com/topic/personal-financial-planning) are a useful outside reference for the planning side of this routine.
 
 ## Questions to bring to your CPA before you rebalance
 
@@ -90,7 +90,7 @@ Before any large sale, a few questions are worth answering in writing:
 - Are there loss carryforwards available?
 - Could the sale affect the trust's net investment income tax?
 
-These are the questions our team likes to start with. Answering them before a trade helps everything run more smoothly at tax time.
+These are the questions our team likes to start with. Talking them through before a trade can help tax time feel more organized.
 
 ## Common Questions
 
