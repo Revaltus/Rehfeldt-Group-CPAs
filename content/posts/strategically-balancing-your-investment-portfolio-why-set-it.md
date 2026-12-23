@@ -94,7 +94,7 @@ These are the questions our team likes to start with. Answering them before a tr
 
 ## Common Questions
 
-**How often should a trustee rebalance a trust portfolio?**
+**How often should a trustee review and rebalance a trust portfolio?**
 
 Most written investment policies call for a review at least once a year, with a rebalance when any asset class drifts about 5 percentage points from its target. A major event, such as a death, a sale of property or a change in a beneficiary's needs, is also a reason to review sooner.
 
