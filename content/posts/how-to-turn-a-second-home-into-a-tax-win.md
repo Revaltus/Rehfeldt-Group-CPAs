@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Rehfeldt Group CPAs"
 excerpt: "The IRS looks at the calendar to decide whether your second home is a personal residence or a rental. Here is how the 14-day rule works for Sarasota-area owners, trusts and heirs."
-image: sarasota-second-home-lanai-view.jpg
+image: adobestock-519474330-1200x675.jpg
 image_alt: "Coastal Florida vacation home with palm trees and a covered lanai"
 tags: ["Second home taxes", "Trusts & Estates", "Rental income", "Sarasota"]
 categories: [c-c43e9e, c-c11f7f]
@@ -99,8 +99,6 @@ The legal structure belongs with your estate attorney. Our team supports the tax
 ## Records that hold up if the IRS asks
 
 The IRS may ask for support for your days, not just totals. Keeping these together makes that simple:
-
-![Homeowner reviewing a rental calendar and expense receipts at a desk](/content-assets/calendar-and-receipts-on-desk.jpg)
 
 - A calendar showing every rental day, personal day and repair day.
 - Booking confirmations and the rate charged for each stay.
