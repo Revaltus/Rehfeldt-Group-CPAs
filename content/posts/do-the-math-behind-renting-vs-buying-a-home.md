@@ -16,6 +16,7 @@ secondary_keywords: ["cost of buying vs renting a home", "is renting better than
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/do-the-math-behind-renting-vs-buying-a-home
 schema_markup: "FAQPage"
 answer_block: "Whether to buy or rent comes down to the full cost of each option and how long you plan to stay, not market timing. Compare the mortgage, property taxes, insurance, upkeep and the return your down payment could earn against rent and renter's insurance. Trustees and beneficiaries should also weigh liquidity and concentration risk before putting trust money into a house."
+faq_block: [{"question":"Is renting better than buying a home?","answer":"Neither is better by default. It depends on the full cost of each option, how long you plan to stay and how much cash you want to keep available. Buying tends to make more sense the longer you stay, while renting offers flexibility. Comparing both side by side gives you a clear, confident answer."},{"question":"What costs do people overlook when comparing buying vs renting?","answer":"Homeowners insurance, flood coverage, maintenance and the return a down payment could have earned if invested are often left out. A mortgage-only comparison can make buying look simpler than it is. Listing every cost for both options gives you a fairer picture."},{"question":"How long should I plan to stay in a home for buying to make sense?","answer":"There is no single answer, because it depends on your interest rate, local rents and how home values change. In general, selling costs are easier to absorb the longer you stay. Comparing a few scenarios for different time horizons can help you decide."},{"question":"Does the mortgage interest deduction make buying worthwhile?","answer":"It depends on your overall tax picture. The deduction only helps if you itemize, and IRS limits apply. Florida has no state income tax, so there is no state deduction to consider. IRS Topic No. 505 explains the rules, and a tax professional can help you apply them."},{"question":"Can a trust buy a home for a beneficiary to live in?","answer":"Sometimes, depending on the trust's terms and the trustee's fiduciary duties. An attorney can confirm what the document allows. From the financial side, our team can help a trustee review costs, liquidity and concentration, and document that analysis."},{"question":"What should a beneficiary consider before using an inheritance to buy a home?","answer":"Think about liquidity and the full cost of ownership, including insurance, repairs and taxes. Putting a large share of a distribution into one house can make that money harder to reach later. Mapping out your other cash needs first helps you decide with confidence."},{"question":"What is the Florida homestead exemption and Save Our Homes cap?","answer":"The homestead exemption can reduce the taxable value of a qualifying primary residence in Florida. The Save Our Homes cap limits how much its assessed value can rise each year. Both can affect long-term property tax costs, so ask your county property appraiser how they apply to you."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -129,3 +130,27 @@ Under three years, renting usually wins because selling costs eat any gain. Betw
 ## Get the numbers before you get attached to a house
 
 Whether you're a beneficiary, a trustee or a family member helping with a decision, we'd welcome the opportunity to discuss your needs. We take the time to understand what matters to you, then walk through the comparison in plain English. [Schedule a rent-versus-buy review](/contact) and we'll take it from there.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is renting better than buying a home?**
+A: Neither is better by default. It depends on the full cost of each option, how long you plan to stay and how much cash you want to keep available. Buying tends to make more sense the longer you stay, while renting offers flexibility. Comparing both side by side gives you a clear, confident answer.
+
+**Q: What costs do people overlook when comparing buying vs renting?**
+A: Homeowners insurance, flood coverage, maintenance and the return a down payment could have earned if invested are often left out. A mortgage-only comparison can make buying look simpler than it is. Listing every cost for both options gives you a fairer picture.
+
+**Q: How long should I plan to stay in a home for buying to make sense?**
+A: There is no single answer, because it depends on your interest rate, local rents and how home values change. In general, selling costs are easier to absorb the longer you stay. Comparing a few scenarios for different time horizons can help you decide.
+
+**Q: Does the mortgage interest deduction make buying worthwhile?**
+A: It depends on your overall tax picture. The deduction only helps if you itemize, and IRS limits apply. Florida has no state income tax, so there is no state deduction to consider. IRS Topic No. 505 explains the rules, and a tax professional can help you apply them.
+
+**Q: Can a trust buy a home for a beneficiary to live in?**
+A: Sometimes, depending on the trust's terms and the trustee's fiduciary duties. An attorney can confirm what the document allows. From the financial side, our team can help a trustee review costs, liquidity and concentration, and document that analysis.
+
+**Q: What should a beneficiary consider before using an inheritance to buy a home?**
+A: Think about liquidity and the full cost of ownership, including insurance, repairs and taxes. Putting a large share of a distribution into one house can make that money harder to reach later. Mapping out your other cash needs first helps you decide with confidence.
+
+**Q: What is the Florida homestead exemption and Save Our Homes cap?**
+A: The homestead exemption can reduce the taxable value of a qualifying primary residence in Florida. The Save Our Homes cap limits how much its assessed value can rise each year. Both can affect long-term property tax costs, so ask your county property appraiser how they apply to you.
