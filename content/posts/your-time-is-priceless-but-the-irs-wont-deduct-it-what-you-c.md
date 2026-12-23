@@ -16,6 +16,7 @@ secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage de
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "You cannot deduct the value of your volunteer time, but you may be able to deduct unreimbursed out-of-pocket costs directly tied to serving a qualified charity, such as charitable mileage, parking, tolls and supplies. The deduction only helps if you itemize, so keep written records and ask the charity for a written acknowledgment when the IRS requires one."
+faq_block: [{"question":"Can I deduct the hours I volunteer at my usual hourly rate?","answer":"No. The IRS does not allow a deduction for the value of your time or services, even if you donate professional work. Only unreimbursed out-of-pocket costs directly connected to serving a qualified charity, such as mileage, parking and supplies, may be deductible, and only if you itemize your deductions."},{"question":"Do I need a receipt for every mile I drive?","answer":"Mileage doesn't produce a receipt, but you do need a record. Write down the date, the charity, the purpose of the trip and the miles driven. Keep receipts for parking, tolls and supplies. Depending on the size of your contribution, you may also need a written acknowledgment from the organization."},{"question":"What is the charitable mileage rate?","answer":"The charitable mileage rate is set by federal law and does not change with gas prices like the business rate does. You can use it or your actual gas and oil costs, but not both. IRS Publication 526 lists the current rate, so check it when you prepare your return."},{"question":"Does the organization have to be a qualified charity?","answer":"Yes. Costs generally only qualify when you serve a qualified organization, such as a 501(c)(3) charity or a church. Helping a neighbor, a family member or a crowdfunding campaign doesn't qualify. The IRS Charities & Nonprofits section includes a lookup tool for checking an organization's status."},{"question":"Do I need to itemize to claim volunteer expenses?","answer":"Yes. Charitable deductions are claimed on Schedule A, so they only help if you itemize. Whether itemizing makes sense depends on how your total deductions compare with the standard deduction for your filing status. Our tax team can review both approaches as part of your return preparation."},{"question":"What if the charity reimburses some of my costs?","answer":"Costs the charity reimburses can't be deducted. If you decline reimbursement and choose to absorb the cost, you may still be able to deduct it, so keep a short note saying you were offered repayment and declined."},{"question":"Is serving as a trustee or executor the same as volunteering?","answer":"No. Serving as a trustee or personal representative is fiduciary work, not charitable volunteering. Any fee you take is generally taxable income, and the trust's or estate's costs are reported on its own return. Keep personal volunteer costs separate from trust and estate records, and ask your CPA when in doubt."},{"question":"Can a trust or estate deduct gifts to charity?","answer":"Sometimes. A trust or estate can generally take a charitable deduction only if its governing document authorizes the gift, and the rules differ from those that apply to individuals. Because the details matter, it's best to talk with a CPA experienced in fiduciary tax before the gift is made."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -129,3 +130,30 @@ Generally no. Your personal volunteer costs belong on your own return, not the t
 ## Get your volunteer costs and your fiduciary records in order
 
 If you volunteer in Sarasota, Bradenton or Lakewood Ranch, or you are a trustee looking to keep personal and trust finances separate, we'd welcome the opportunity to discuss your needs. Rehfeldt Group CPAs has guided people through their financial lives since 1996, with tax support available year-round in a secure, online environment. [Book a volunteer-expense and records review](/contact) and we'll help you set up a simple tracking system and talk through your options.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the hours I volunteer at my usual hourly rate?**
+A: No. The IRS does not allow a deduction for the value of your time or services, even if you donate professional work. Only unreimbursed out-of-pocket costs directly connected to serving a qualified charity, such as mileage, parking and supplies, may be deductible, and only if you itemize your deductions.
+
+**Q: Do I need a receipt for every mile I drive?**
+A: Mileage doesn't produce a receipt, but you do need a record. Write down the date, the charity, the purpose of the trip and the miles driven. Keep receipts for parking, tolls and supplies. Depending on the size of your contribution, you may also need a written acknowledgment from the organization.
+
+**Q: What is the charitable mileage rate?**
+A: The charitable mileage rate is set by federal law and does not change with gas prices like the business rate does. You can use it or your actual gas and oil costs, but not both. IRS Publication 526 lists the current rate, so check it when you prepare your return.
+
+**Q: Does the organization have to be a qualified charity?**
+A: Yes. Costs generally only qualify when you serve a qualified organization, such as a 501(c)(3) charity or a church. Helping a neighbor, a family member or a crowdfunding campaign doesn't qualify. The IRS Charities & Nonprofits section includes a lookup tool for checking an organization's status.
+
+**Q: Do I need to itemize to claim volunteer expenses?**
+A: Yes. Charitable deductions are claimed on Schedule A, so they only help if you itemize. Whether itemizing makes sense depends on how your total deductions compare with the standard deduction for your filing status. Our tax team can review both approaches as part of your return preparation.
+
+**Q: What if the charity reimburses some of my costs?**
+A: Costs the charity reimburses can't be deducted. If you decline reimbursement and choose to absorb the cost, you may still be able to deduct it, so keep a short note saying you were offered repayment and declined.
+
+**Q: Is serving as a trustee or executor the same as volunteering?**
+A: No. Serving as a trustee or personal representative is fiduciary work, not charitable volunteering. Any fee you take is generally taxable income, and the trust's or estate's costs are reported on its own return. Keep personal volunteer costs separate from trust and estate records, and ask your CPA when in doubt.
+
+**Q: Can a trust or estate deduct gifts to charity?**
+A: Sometimes. A trust or estate can generally take a charitable deduction only if its governing document authorizes the gift, and the rules differ from those that apply to individuals. Because the details matter, it's best to talk with a CPA experienced in fiduciary tax before the gift is made.
