@@ -22,7 +22,7 @@ faq_block: [{"question":"Is an HSA better than an emergency fund for medical bil
 
 A savings account is the first place many people turn when they think about how to plan for unexpected medical expenses. It is a great starting point. It also works best alongside a few other tools. A hospital stay, a memory care placement or a surgery that insurance only partly covers can be significant, and the tax rules offer several ways to ease the load if you know about them ahead of time.
 
-Medical costs rarely affect just one person. They can touch a trust that supports a beneficiary's care, an estate with final-year bills, or a surviving spouse making plans for the years ahead. You don't have to navigate this alone. Here is a plain-spoken look at the main tax-advantaged tools and where each one fits. This article is general information, and the right choices depend on your own situation and the current IRS rules.
+Medical costs rarely affect just one person. They can touch a trust that supports a beneficiary's care, an estate with final-year bills, or a surviving spouse making plans for the years ahead. You don't have to navigate this alone. Here is a look at the main tax-advantaged tools and where each one fits. The right choices depend on your own situation and the current IRS rules, and our team is happy to help you sort through them.
 
 ## Why a savings cushion is a good first layer
 
@@ -55,7 +55,7 @@ If you itemize, you may be able to deduct unreimbursed medical and dental costs 
 
 ![A calculator and stack of paperwork on a desk, used to total medical expenses for a tax deduction](/content-assets/calculator-and-medical-paperwork-on-desk.jpg)
 
-Here is a hypothetical to show how it works. Imagine a household with a year of unusually high out-of-pocket costs for a surgery, rehab and home modifications. Only the portion of those costs above the IRS threshold can be deducted, and the deduction only helps if total itemized deductions are higher than the standard deduction. Mortgage interest and property tax count toward that total, so a heavy medical year may tip the balance for some households and not for others.
+Here is a hypothetical, for illustration only. Imagine a household with a year of unusually high out-of-pocket costs for a surgery, rehab and home modifications. Only the portion of those costs above the IRS threshold can be deducted, and the deduction only helps if total itemized deductions are higher than the standard deduction. Mortgage interest and property tax count toward that total, so a heavy medical year may tip the balance for some households and not for others.
 
 Florida has no state income tax, so for Sarasota and Bradenton households the benefit is federal only.
 
@@ -86,27 +86,13 @@ This is where the tax rules and the responsibilities of a trustee or executor me
 If you would like a plan you can start this month, here is a sequence many families find helpful:
 
 1. **Build a starter cushion in cash.** Consider what would cover your deductible and out-of-pocket maximum.
-2. **Look at an HSA if your plan qualifies.** Consider paying current bills from other funds when you can, and let the HSA balance grow.
+2. **Look at an HSA if your plan qualifies.** Ask your tax advisor how an HSA could fit alongside your other savings.
 3. **Use an FSA for costs you can predict.** Estimate carefully when you enroll.
 4. **Track medical costs all year.** A simple folder or spreadsheet makes tax time easier, because the deduction depends on documentation.
 5. **Review your numbers before year-end.** Look at your AGI, your itemized total and the timing of planned procedures.
 6. **Update beneficiaries and trust terms.** Make sure an HSA, a trust and your instructions to a trustee all point in the same direction.
 
 Our [business and personal tax](/services/tax) team is available year-round, so you have someone you can turn to for answers when a medical event comes up.
-
-## Common Questions
-
-**Is an HSA better than an emergency fund for medical bills?**
-
-They do different jobs. An emergency fund is flexible cash for any surprise. An HSA is a tax-free pool for medical costs only, and it needs a high-deductible health plan. Most families do best holding both: enough cash to cover the deductible, and an HSA funded to the annual limit.
-
-**Can I deduct all of my medical bills on my tax return?**
-
-No. You can only deduct unreimbursed costs above 7.5% of your AGI, and only if you itemize. For a household with $150,000 of AGI, the first $11,250 of medical costs produces no deduction. Anything above that may be deductible, so keeping a full record matters.
-
-**What happens to an HSA when the owner dies?**
-
-A surviving spouse who is the beneficiary becomes the new owner and keeps the tax advantages. Any other beneficiary pays income tax on the account's value that year. If the estate is the beneficiary, the value goes on the decedent's final return. Naming the right beneficiary can save thousands.
 
 Medical bills are hard enough without a tax surprise on top. If you are a trustee, an executor or a Sarasota family planning ahead, we'd welcome the opportunity to discuss your needs. [Book a medical expense planning conversation](/contact) with our Bradenton team, and we will walk through your accounts and options with you.
 
