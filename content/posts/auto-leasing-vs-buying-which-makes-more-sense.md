@@ -16,6 +16,7 @@ secondary_keywords: ["car leasing tax deductions", "Section 179 vehicle deductio
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/auto-leasing-vs-buying-which-makes-more-sense
 schema_markup: "FAQPage"
 answer_block: "Leasing often fits people who want a newer car every few years and drive predictable miles. Buying often fits people who keep cars a long time, drive a lot, or want to sell or gift the vehicle. Tax deductions generally apply only to business use, and Section 179 applies only to a car you own. Trustees and executors should also review trust terms and any existing lease contract, and talk with a tax professional before committing."
+faq_block: [{"question":"Is it better to lease or buy a car for tax purposes?","answer":"It depends on how much you use the car for business. For personal use, neither option is generally deductible. For business use, a lease may allow a deduction for the business share of each payment, while buying may allow depreciation and, in some cases, Section 179. Our team can help you review your situation."},{"question":"Can a trust own or lease a car?","answer":"A trust can own a vehicle, and a trustee may be able to sign a lease on its behalf if the trust terms allow it. Because a lease can outlast the trust's purpose, buying can offer more flexibility. The trust's attorney is the right person to confirm what the document permits."},{"question":"What happens to a leased car when the driver passes away?","answer":"A lease generally continues after the driver passes away, and the estate may be responsible for it. Some lessors have provisions for this situation, and others do not. An executor can start by reading the lease and contacting the lessor early, since mileage and payments may keep running."},{"question":"Does the Section 179 vehicle deduction apply to leased cars?","answer":"No. Section 179 applies to property you own, so it does not apply to a leased car. A lessee may instead deduct the business share of lease payments. Owned vehicles have limits and rules that change over time, so check IRS Publication 946 or ask your tax professional."},{"question":"What records should I keep if I use my car for business?","answer":"A mileage log is the most helpful record. Note the date, destination, purpose and miles for each business trip, and keep your lease or loan paperwork and maintenance records. Your business-use share is what the IRS may ask you to support, so records kept as you go are easiest to rely on."},{"question":"Can I gift a car I am leasing?","answer":"Generally no, because you can only gift property you own. If you plan to pass a vehicle to a child or grandchild, buying may offer more flexibility. Gift tax reporting rules apply to gifted vehicles, and our team can help you understand how they apply to your family."},{"question":"How does Florida sales tax apply to leasing and buying?","answer":"Florida generally applies sales tax to vehicle purchases and to lease payments, and county surtax may apply. Because the details vary by situation, it helps to ask the dealer for an out-the-door quote that shows every charge before you sign."},{"question":"How can Rehfeldt Group CPAs help with a vehicle decision?","answer":"Our team can talk through how a lease or purchase fits your tax planning, your business or practice, and, for trustees and executors, your fiduciary responsibilities. We take the time to understand what matters to you, and we'd welcome the opportunity to discuss your needs."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -111,3 +112,30 @@ Florida has no state income tax on individuals, but a few local details still ma
 A vehicle is a meaningful decision, and it connects to your financial statements, your tax planning and, for trustees and executors, your fiduciary duties. We take the time to understand what matters to you, and we'd welcome the opportunity to discuss your needs. This article is general information, not tax or legal advice, so please review your own situation with a qualified professional.
 
 [Schedule a vehicle decision conversation with our team](/contact)
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is it better to lease or buy a car for tax purposes?**
+A: It depends on how much you use the car for business. For personal use, neither option is generally deductible. For business use, a lease may allow a deduction for the business share of each payment, while buying may allow depreciation and, in some cases, Section 179. Our team can help you review your situation.
+
+**Q: Can a trust own or lease a car?**
+A: A trust can own a vehicle, and a trustee may be able to sign a lease on its behalf if the trust terms allow it. Because a lease can outlast the trust's purpose, buying can offer more flexibility. The trust's attorney is the right person to confirm what the document permits.
+
+**Q: What happens to a leased car when the driver passes away?**
+A: A lease generally continues after the driver passes away, and the estate may be responsible for it. Some lessors have provisions for this situation, and others do not. An executor can start by reading the lease and contacting the lessor early, since mileage and payments may keep running.
+
+**Q: Does the Section 179 vehicle deduction apply to leased cars?**
+A: No. Section 179 applies to property you own, so it does not apply to a leased car. A lessee may instead deduct the business share of lease payments. Owned vehicles have limits and rules that change over time, so check IRS Publication 946 or ask your tax professional.
+
+**Q: What records should I keep if I use my car for business?**
+A: A mileage log is the most helpful record. Note the date, destination, purpose and miles for each business trip, and keep your lease or loan paperwork and maintenance records. Your business-use share is what the IRS may ask you to support, so records kept as you go are easiest to rely on.
+
+**Q: Can I gift a car I am leasing?**
+A: Generally no, because you can only gift property you own. If you plan to pass a vehicle to a child or grandchild, buying may offer more flexibility. Gift tax reporting rules apply to gifted vehicles, and our team can help you understand how they apply to your family.
+
+**Q: How does Florida sales tax apply to leasing and buying?**
+A: Florida generally applies sales tax to vehicle purchases and to lease payments, and county surtax may apply. Because the details vary by situation, it helps to ask the dealer for an out-the-door quote that shows every charge before you sign.
+
+**Q: How can Rehfeldt Group CPAs help with a vehicle decision?**
+A: Our team can talk through how a lease or purchase fits your tax planning, your business or practice, and, for trustees and executors, your fiduciary responsibilities. We take the time to understand what matters to you, and we'd welcome the opportunity to discuss your needs.
