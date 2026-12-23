@@ -16,6 +16,7 @@ secondary_keywords: ["service animal tax deduction", "guard dog business expense
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 schema_markup: "FAQPage"
 answer_block: "A dog is generally a tax deduction only when it does a documented job. Service animals for a disability can count as a medical expense if you itemize and meet the IRS medical expense threshold, and guard dogs or working practice dogs can be business expenses under IRS Publication 535. Family pets, and costs paid from a pet trust, are generally personal expenses."
+faq_block: [{"question":"Can I deduct my dog's vet bills as a medical expense?","answer":"Only if the dog is a service animal that assists a person with a physical or mental disability. In that case, food, grooming and vet care can count as medical expenses under IRS Publication 502, if you itemize and your total medical costs exceed the IRS threshold. A family pet's vet bills are generally a personal expense."},{"question":"Is a guard dog at a rental or business property deductible?","answer":"It can be, when the dog genuinely works to protect the property and that purpose is documented. Food, training and vet care may qualify as business or rental expenses under the ordinary and necessary standard in IRS Publication 535. A pet that simply lives on site generally does not qualify."},{"question":"Can a therapy dog in a dental or healthcare practice be a business expense?","answer":"Possibly, if the dog truly works in the practice, such as calming patients during visits. If the dog is also a family pet, the costs generally need a reasonable allocation between business and personal use. Written records of the dog's role and schedule help support the business purpose."},{"question":"Can a pet trust deduct the cost of caring for a dog?","answer":"Generally no. Care costs paid from a pet trust are usually treated as personal-type expenses, and funding the trust is not a charitable gift. The trustee's role is to follow the trust terms, keep clear records and spend reasonably, as a fiduciary should."},{"question":"What records should I keep for a dog-related deduction?","answer":"Keep documentation showing the dog's role: training records, vet invoices, receipts, and a written statement of the disability or business purpose. Using a separate account or card for business-related dog costs also keeps personal spending apart and makes questions easier to answer later."},{"question":"Can fostering dogs for a rescue be deductible?","answer":"Possibly. If you foster for an organization that is a qualified charity, unreimbursed out-of-pocket costs may count as a charitable contribution, and only if you itemize. Ask the rescue for its tax status documentation before counting anything."},{"question":"Does Florida have a state tax on this?","answer":"Florida has no state personal income tax, so dog-related deduction questions for individuals are federal ones. Business and trust situations can involve additional details, so it helps to review them with a CPA who knows your circumstances."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -114,3 +115,27 @@ Generally no. Care costs paid from a pet trust are treated like personal expense
 ## Talk to someone before you claim the dog
 
 If you run a practice or own investment property in Bradenton or Sarasota and a dog is part of the picture, or you are a trustee thinking through care for a loved one's dog, our team can help you understand what may qualify before anything reaches a return. [Schedule a conversation with our team](/contact), and we will listen, explain what the IRS guidance says in plain language, and take the paperwork off your plate.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct my dog's vet bills as a medical expense?**
+A: Only if the dog is a service animal that assists a person with a physical or mental disability. In that case, food, grooming and vet care can count as medical expenses under IRS Publication 502, if you itemize and your total medical costs exceed the IRS threshold. A family pet's vet bills are generally a personal expense.
+
+**Q: Is a guard dog at a rental or business property deductible?**
+A: It can be, when the dog genuinely works to protect the property and that purpose is documented. Food, training and vet care may qualify as business or rental expenses under the ordinary and necessary standard in IRS Publication 535. A pet that simply lives on site generally does not qualify.
+
+**Q: Can a therapy dog in a dental or healthcare practice be a business expense?**
+A: Possibly, if the dog truly works in the practice, such as calming patients during visits. If the dog is also a family pet, the costs generally need a reasonable allocation between business and personal use. Written records of the dog's role and schedule help support the business purpose.
+
+**Q: Can a pet trust deduct the cost of caring for a dog?**
+A: Generally no. Care costs paid from a pet trust are usually treated as personal-type expenses, and funding the trust is not a charitable gift. The trustee's role is to follow the trust terms, keep clear records and spend reasonably, as a fiduciary should.
+
+**Q: What records should I keep for a dog-related deduction?**
+A: Keep documentation showing the dog's role: training records, vet invoices, receipts, and a written statement of the disability or business purpose. Using a separate account or card for business-related dog costs also keeps personal spending apart and makes questions easier to answer later.
+
+**Q: Can fostering dogs for a rescue be deductible?**
+A: Possibly. If you foster for an organization that is a qualified charity, unreimbursed out-of-pocket costs may count as a charitable contribution, and only if you itemize. Ask the rescue for its tax status documentation before counting anything.
+
+**Q: Does Florida have a state tax on this?**
+A: Florida has no state personal income tax, so dog-related deduction questions for individuals are federal ones. Business and trust situations can involve additional details, so it helps to review them with a CPA who knows your circumstances.
