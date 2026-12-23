@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Rehfeldt Group CPAs"
 excerpt: "A trust portfolio can drift from its target mix as markets move. Sarasota and Bradenton trustees can support it with a regular review, a look at the tax side and clear documentation."
-image: retired-couple-reviewing-trust-portfolio.jpg
+image: adobestock-437753215-1200x675.jpg
 image_alt: "A retired couple reviewing investment paperwork together at a kitchen table"
 tags: ["Trusts & Estates", "Portfolio Rebalancing", "Fiduciary", "Tax Planning"]
 categories: [c-c11f7f]
@@ -68,8 +68,6 @@ Trusts can drift in a few common ways, and they are not always about stocks and 
 ## A yearly review that fits on one page
 
 A review doesn't have to be lengthy. A simple, repeatable routine keeps everyone organized. Here is a one-page version our team suggests bringing to an annual review meeting.
-
-![An accountant at a desk with a calculator and printed statements preparing an annual review](/content-assets/accountant-annual-trust-review-desk.jpg)
 
 1. **Confirm the target.** What mix does the trust document or investment policy call for, and have the beneficiaries' needs changed?
 2. **Compare actual to target.** List each asset class with its current value and share of the portfolio, and note anything that has moved meaningfully.
