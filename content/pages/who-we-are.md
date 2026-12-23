@@ -37,6 +37,7 @@ Founder
 
 ### Rebecca Hodge, CPA
 photo: rebecca-hodge.jpeg
+Tax & Accounting Manager
 
 ### Tyler Nguyen, CPA, MBA
 photo: tyler-nguyen.jpeg
@@ -45,7 +46,6 @@ Tax & Accounting Manager
 ### Shulanda Coger, EA
 photo: shulanda-coger.jpeg
 Tax & Accounting Manager
-IRS notices, audits and tax review
 
 
 ### Nicole Gonci
