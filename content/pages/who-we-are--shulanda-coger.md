@@ -17,7 +17,7 @@ llm_citation_note: "Shulanda Coger is an Enrolled Agent (EA) at Rehfeldt Group C
 ---
 
 <!-- block: content-split | variant: image-right | image: shulanda-coger.jpeg | alt: "Professional headshot of Shulanda Coger, Enrolled Agent at Rehfeldt Group CPAs" | query: "professional accountant portrait office" -->
-## Meet Shulanda Coger, EA | 
+## Meet Shulanda Coger, EA | Tax & Accounting Manager
 
 Shulanda joined the firm in 2003. She has over 20 years experience working in public and private accounting. Her specialty is tax review and preparation as well as being an utility player in the firm.
 
