@@ -22,7 +22,7 @@ faq_block: [{"question":"Can a trustee put trust expenses on a personal credit c
 
 Trustees often find themselves managing finances they never expected to take on. A trust owns a rental condo, a repair comes up, and putting it on a card keeps things moving. That is a practical choice, and it works well when the right records sit behind it.
 
-This guide covers the tax and records side of using a business credit card for trust expenses: what typically belongs on the card, how reimbursement works, and how to build a paper trail that supports the trust's Form 1041 and gives beneficiaries confidence. You don't have to navigate this alone.
+Here is a friendly look at the tax and records side of using a business credit card for trust expenses: what typically belongs on the card, how reimbursement works, and how to build a paper trail that supports the trust's Form 1041 and gives beneficiaries confidence. You don't have to navigate this alone.
 
 ## Why a card inside a trust calls for a little extra care
 
@@ -50,7 +50,7 @@ Charges can be treated in different ways. Here is how common trust and estate ca
 |---|---|---|
 | Repair on a trust-owned rental, such as a plumbing fix | Often a rental expense on the trust's return | Keep the invoice and the property address |
 | New HVAC system on that rental | Generally an improvement, depreciated over time | Typically not a same-year deduction |
-| Attorney or accountant fees for administration | May be deductible on Form 1041 | An estate can claim certain costs on Form 706 or Form 1041, not both |
+| Attorney or accountant fees for administration | May be deductible on Form 1041 | Certain estate costs are treated differently depending on the return, so your CPA can confirm the right placement |
 | Trustee's own meal or mileage | Personal, unless clearly tied to trust business | Keep a log with dates and purpose |
 | A beneficiary's personal purchase | Typically a distribution, not an expense | Can change what the beneficiary reports |
 | Interest on a personal card balance | Generally not a trust expense | The trust reimburses charges, not finance costs |
@@ -74,7 +74,7 @@ Here is how the records could come together:
 
 With the reimbursement and both invoices on file, each charge is easy to classify and easy to explain later. Without them, it takes more effort to reconstruct what happened.
 
-Records matter even more in a trust because trusts generally reach higher federal tax brackets at much lower income levels than individuals do. Florida has no state personal income tax, but the federal side is where careful documentation helps most.
+Clear records support the trust's federal return, and they make it easier for your CPA to review each item with you. Florida has no state personal income tax, so the federal return is where good documentation does most of its work.
 
 ## A monthly routine that takes the weight off the trustee
 
@@ -94,11 +94,11 @@ Our [accounting services](/services/accounting) can take this routine off your p
 
 Organized records help in three common situations.
 
-- **A beneficiary asks questions.** Trustees owe beneficiaries information. A clear ledger with receipts attached makes those conversations straightforward.
+- **A beneficiary asks questions.** Trustees generally provide beneficiaries with information about trust activity. A clear ledger with receipts attached makes those conversations straightforward.
 - **The IRS sends a notice.** The first step is usually to gather the documents behind the number in question. A receipt for every charge makes that step simpler, and our team is here to help with notice response and audit support.
 - **The trustee changes.** A successor inherits whatever records exist. A reimbursement log and a coded statement make the handoff smoother.
 
-Families who build simple habits early tend to find the final return easier to prepare.
+Simple habits built early make the final return easier to prepare, and our team is glad to help you set them up.
 
 ## Get the card records off your plate
 
