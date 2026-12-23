@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Rehfeldt Group CPAs"
 excerpt: "Rest supports the judgment behind your business decisions and your trustee or executor duties. A Bradenton CPA firm shares general ideas for self-care and ways to take pressure off your plate."
-image: business-owner-resting-with-coffee-on-patio.jpg
+image: adobestock-601930599-1200x675.jpg
 image_alt: "A business owner taking a quiet coffee break on a sunny patio away from the office"
 tags: ["Business Owner Wellness", "Trustee Planning", "Succession Planning", "Tax Deadlines"]
 categories: [c-8a19e9, c-c11f7f]
@@ -66,8 +66,6 @@ These are general ideas you can adapt to fit your own routine and your own busin
 ## Build the plan for when you step back, on purpose or not
 
 Sustainable business growth habits include planning for times when you step away. Some owners step back for a planned reason, such as a sale, a partner buying in, or retirement. Others step back unexpectedly because of illness or a loss in the family. A thoughtful plan can cover both.
-
-![A business owner and spouse reviewing succession and estate planning documents with a CPA](/content-assets/couple-reviewing-documents-with-accountant.jpg)
 
 Since 1996, our team has helped business owners with the overlap between personal and business planning, including succession, exit and retirement. We also support families with estate and legacy tax planning, so assets can be passed on thoughtfully.
 
