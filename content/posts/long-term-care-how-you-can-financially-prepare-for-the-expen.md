@@ -16,6 +16,7 @@ secondary_keywords: ["long-term care insurance vs self-funding", "veterans aid a
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/long-term-care-how-you-can-financially-prepare-for-the-expen
 schema_markup: "FAQPage"
 answer_block: "Medicare does not cover most custodial care, so families in the Sarasota and Bradenton area often fund long-term care with a blend of long-term care insurance, VA Aid and Attendance for eligible veterans and surviving spouses, and earmarked savings. Starting early keeps insurance available, gives you room to work within look-back rules, and lets tax deductions work in your favor."
+faq_block: [{"question":"How much should I set aside for long-term care?","answer":"There is no single right amount. A helpful approach is to get current quotes from a few local providers for the type of care you might prefer, then estimate how many years of care you would want to be prepared for. Insurance can cover part of the cost, and the rest can be earmarked in savings or investments."},{"question":"Does Medicare pay for long-term care?","answer":"Medicare generally does not cover ongoing custodial care, such as help with bathing, dressing, eating and moving around. It covers limited skilled nursing after a qualifying hospital stay. Medicare.gov has the current rules, and it is worth reviewing them early so your plan reflects what is and is not covered."},{"question":"Is long-term care insurance worth it if I can afford to self-fund?","answer":"It depends on how a long period of care would affect the healthy spouse and your heirs. If self-funding would not change your lifestyle or your family's plans, it may make sense. If it would, partial coverage, such as a hybrid policy, may help protect income. Our team can help you review the financial picture."},{"question":"What is the VA Aid and Attendance benefit?","answer":"Aid and Attendance is an add-on to the VA pension for eligible wartime veterans and surviving spouses who need help with daily activities or live in a care facility. Eligibility includes service, medical need and a net worth limit. The VA website lists the current requirements, and a VA-accredited representative can help with applications."},{"question":"Can I give my home to my children to qualify for Medicaid?","answer":"Medicaid and the VA both review recent transfers, and a gift can delay eligibility. Gifts can also create gift tax filing and income tax questions for the recipients. Speak with an elder law attorney and a CPA before moving any property so you understand the legal and tax effects."},{"question":"Are long-term care costs tax deductible?","answer":"Some may be. Qualified long-term care premiums and certain unreimbursed care costs for a chronically ill person may count as medical expenses, subject to IRS limits and thresholds that change over time. IRS Publication 502 has the current details, and your CPA can explain how they apply to your return."},{"question":"How should trustees handle paying for a parent's care?","answer":"Trustees have a fiduciary duty to manage trust money prudently and keep clear records. Paying for care from a trust may be appropriate if the trust document allows it. Keep invoices, the plan of care and proof of payments. Our Trust & Estate Planning Services team can help with the tax side."},{"question":"When is the best time to start planning for long-term care?","answer":"Earlier is generally better. Insurance requires health underwriting, premiums tend to rise with age, and look-back rules reward planning ahead. Many families begin in their 50s or 60s, but it is never too late to review your options with a CPA and an elder law attorney."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -123,3 +124,30 @@ This is the kind of work our Trust & Estate Planning Services team handles, incl
 ## Start the conversation before you need the answer
 
 Long-term care costs are easier to carry when the plan exists before it is needed. Rehfeldt Group CPAs has guided families and trustees in Bradenton, Sarasota and Lakewood Ranch since 1996, with year-round tax support and a secure online environment. We take the time to understand what matters to you. [Book a long-term care planning conversation](/contact) to talk through your goals, your trust and your options.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much should I set aside for long-term care?**
+A: There is no single right amount. A helpful approach is to get current quotes from a few local providers for the type of care you might prefer, then estimate how many years of care you would want to be prepared for. Insurance can cover part of the cost, and the rest can be earmarked in savings or investments.
+
+**Q: Does Medicare pay for long-term care?**
+A: Medicare generally does not cover ongoing custodial care, such as help with bathing, dressing, eating and moving around. It covers limited skilled nursing after a qualifying hospital stay. Medicare.gov has the current rules, and it is worth reviewing them early so your plan reflects what is and is not covered.
+
+**Q: Is long-term care insurance worth it if I can afford to self-fund?**
+A: It depends on how a long period of care would affect the healthy spouse and your heirs. If self-funding would not change your lifestyle or your family's plans, it may make sense. If it would, partial coverage, such as a hybrid policy, may help protect income. Our team can help you review the financial picture.
+
+**Q: What is the VA Aid and Attendance benefit?**
+A: Aid and Attendance is an add-on to the VA pension for eligible wartime veterans and surviving spouses who need help with daily activities or live in a care facility. Eligibility includes service, medical need and a net worth limit. The VA website lists the current requirements, and a VA-accredited representative can help with applications.
+
+**Q: Can I give my home to my children to qualify for Medicaid?**
+A: Medicaid and the VA both review recent transfers, and a gift can delay eligibility. Gifts can also create gift tax filing and income tax questions for the recipients. Speak with an elder law attorney and a CPA before moving any property so you understand the legal and tax effects.
+
+**Q: Are long-term care costs tax deductible?**
+A: Some may be. Qualified long-term care premiums and certain unreimbursed care costs for a chronically ill person may count as medical expenses, subject to IRS limits and thresholds that change over time. IRS Publication 502 has the current details, and your CPA can explain how they apply to your return.
+
+**Q: How should trustees handle paying for a parent's care?**
+A: Trustees have a fiduciary duty to manage trust money prudently and keep clear records. Paying for care from a trust may be appropriate if the trust document allows it. Keep invoices, the plan of care and proof of payments. Our Trust & Estate Planning Services team can help with the tax side.
+
+**Q: When is the best time to start planning for long-term care?**
+A: Earlier is generally better. Insurance requires health underwriting, premiums tend to rise with age, and look-back rules reward planning ahead. Many families begin in their 50s or 60s, but it is never too late to review your options with a CPA and an elder law attorney.
