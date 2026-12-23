@@ -26,7 +26,7 @@ That is subscription creep. It affects households, business owners, and especial
 
 ## Why small recurring charges deserve a place in your budget
 
-A one-time purchase gets a decision. A subscription gets a decision once, and then it renews on its own, month after month or year after year. Because it keeps running without any action, it is natural for it to fade into the background. That happens to even the most organized people.
+A one-time purchase gets a decision. A subscription gets a decision once, and then it renews on its own, month after month or year after year. Because it keeps running without any action, it is natural for it to fade into the background. That is true for busy, capable people in every walk of life.
 
 These charges are easy to miss because they arrive on different dates, from different merchants, on different cards. Seen together on one list, they give you a clearer picture. The [AICPA-CIMA personal financial planning resources](https://www.aicpa-cima.com/resources/landing/personal-financial-planning) make a similar point about household cash flow: it is hard to plan around spending that has not been counted. A recurring expenses budget starts with a clear list.
 
@@ -58,7 +58,7 @@ Not every line needs to go. Some charges protect an asset and may be worth keepi
 
 ## How to run a subscription review in one afternoon
 
-Special software is not required. A few months of statements and a quiet couple of hours are a good place to begin.
+No special software is needed. A few months of statements and a quiet couple of hours are a good place to begin.
 
 ![Woman marking recurring charges on a printed statement beside a laptop](/content-assets/highlighting-statement-charges-laptop.jpg)
 
@@ -100,7 +100,7 @@ These are the kinds of questions our team helps with through our [Trust & Estate
 
 A one-time review helps. A regular check-in keeps the list from growing again.
 
-For a trust or estate, a quarterly look at recent statements can work well. Compare them to your list, and make sure anything new has a reason. For a household or business, a couple of times a year is a comfortable rhythm, such as after the holidays and again in late summer when trial offers may have turned into paid plans.
+Many trustees and executors find that a quarterly look at recent statements is a comfortable rhythm. Compare them to your list, and note a reason for anything new. For a household or business, a couple of times a year is a common rhythm, such as after the holidays and again in late summer when trial offers may have turned into paid plans.
 
 Good records make this easier. Rehfeldt Group CPAs works with clients in a secure online environment, so your financial statements and transaction detail can sit in one place. Tax support is available year-round, so you can ask a question whenever it comes up, not just before a deadline. Since 1996, our team has offered thoughtful guidance every step of the way.
 
