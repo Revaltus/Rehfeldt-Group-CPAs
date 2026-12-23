@@ -60,7 +60,7 @@ Costs that exist because of trust administration may also be treated differently
 
 ## A hypothetical example with a rental condo
 
-Consider a hypothetical trustee in Sarasota managing a family trust that owns a rental condo in Bradenton. In one month, the trustee uses a personal card to pay for a plumbing repair and for a new HVAc unit. The trust has rental and interest income for the year.
+Consider a hypothetical trustee in Sarasota managing a family trust that owns a rental condo in Bradenton. In one month, the trustee uses a personal card to pay for a plumbing repair and for a new HVAC unit. The trust has rental and interest income for the year.
 
 ![Exterior of a Florida condo building with palm trees, the type of rental property a trust might own](/content-assets/florida-rental-condo-building-exterior.jpg)
 
