@@ -16,6 +16,7 @@ secondary_keywords: ["HSA tax benefits", "medical expense tax deduction", "emerg
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/why-tax-advantaged-planning-is-the-real-defense-against-medi
 schema_markup: "FAQPage"
 answer_block: "To plan for unexpected medical expenses, keep a cash cushion for the first shock, then look at tax-advantaged tools: an HSA if you have a qualifying high-deductible health plan, the medical expense deduction if you itemize, and an FSA for costs you can predict. Trustees and executors should also review HSA beneficiaries and how final-year medical bills are reported. A CPA can help you apply the current IRS rules to your situation."
+faq_block: [{"question":"Is an HSA better than an emergency fund for medical bills?","answer":"They do different jobs. An emergency fund is flexible cash for any surprise. An HSA is a tax-advantaged account for qualified medical costs, and it requires a qualifying high-deductible health plan. Many families find that holding both works well. A CPA can help you decide how to balance them."},{"question":"Can I deduct my medical bills on my tax return?","answer":"Possibly. If you itemize, you may be able to deduct unreimbursed medical costs that exceed a percentage of your adjusted gross income set by the IRS. IRS Publication 502 explains what qualifies and the current threshold. Keeping complete records all year makes it easier to see where you stand."},{"question":"What happens to an HSA when the owner passes away?","answer":"It depends on the beneficiary. A surviving spouse who is named beneficiary generally becomes the new owner and keeps the tax benefits. For other beneficiaries, the account generally stops being an HSA and the value is taxable. If the estate is the beneficiary, the value is reported on the final return."},{"question":"Should I use an HSA or an FSA?","answer":"An HSA suits people with a qualifying high-deductible plan who want a balance that rolls over and stays with them. An FSA suits employer-plan members with predictable costs, since unused funds may be forfeited. In general, you cannot use a standard health care FSA and an HSA in the same year."},{"question":"Can a trustee pay a beneficiary's medical bills from a trust?","answer":"Often yes, depending on the trust language. How the payment is categorized can affect who reports income and whether a deduction is available. A fiduciary should review the trust terms and consult a CPA or attorney before making payments, so the approach is documented and consistent."},{"question":"Can an executor deduct a loved one's final medical bills?","answer":"In some cases, unpaid medical expenses of the person who passed away may be deducted on their final personal return, and an election may be needed to avoid claiming the same expense on the estate tax return. A CPA can review the facts and help the executor choose the right approach."},{"question":"How can a CPA help me plan for unexpected medical expenses?","answer":"A CPA can review your coverage, accounts and tax picture, explain how current IRS rules apply, and help you organize records so you are ready at tax time. For trustees and executors, our Trust & Estate Planning Services team can also support fiduciary tax questions throughout the year."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -108,3 +109,27 @@ No. You can only deduct unreimbursed costs above 7.5% of your AGI, and only if y
 A surviving spouse who is the beneficiary becomes the new owner and keeps the tax advantages. Any other beneficiary pays income tax on the account's value that year. If the estate is the beneficiary, the value goes on the decedent's final return. Naming the right beneficiary can save thousands.
 
 Medical bills are hard enough without a tax surprise on top. If you are a trustee, an executor or a Sarasota family planning ahead, we'd welcome the opportunity to discuss your needs. [Book a medical expense planning conversation](/contact) with our Bradenton team, and we will walk through your accounts and options with you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is an HSA better than an emergency fund for medical bills?**
+A: They do different jobs. An emergency fund is flexible cash for any surprise. An HSA is a tax-advantaged account for qualified medical costs, and it requires a qualifying high-deductible health plan. Many families find that holding both works well. A CPA can help you decide how to balance them.
+
+**Q: Can I deduct my medical bills on my tax return?**
+A: Possibly. If you itemize, you may be able to deduct unreimbursed medical costs that exceed a percentage of your adjusted gross income set by the IRS. IRS Publication 502 explains what qualifies and the current threshold. Keeping complete records all year makes it easier to see where you stand.
+
+**Q: What happens to an HSA when the owner passes away?**
+A: It depends on the beneficiary. A surviving spouse who is named beneficiary generally becomes the new owner and keeps the tax benefits. For other beneficiaries, the account generally stops being an HSA and the value is taxable. If the estate is the beneficiary, the value is reported on the final return.
+
+**Q: Should I use an HSA or an FSA?**
+A: An HSA suits people with a qualifying high-deductible plan who want a balance that rolls over and stays with them. An FSA suits employer-plan members with predictable costs, since unused funds may be forfeited. In general, you cannot use a standard health care FSA and an HSA in the same year.
+
+**Q: Can a trustee pay a beneficiary's medical bills from a trust?**
+A: Often yes, depending on the trust language. How the payment is categorized can affect who reports income and whether a deduction is available. A fiduciary should review the trust terms and consult a CPA or attorney before making payments, so the approach is documented and consistent.
+
+**Q: Can an executor deduct a loved one's final medical bills?**
+A: In some cases, unpaid medical expenses of the person who passed away may be deducted on their final personal return, and an election may be needed to avoid claiming the same expense on the estate tax return. A CPA can review the facts and help the executor choose the right approach.
+
+**Q: How can a CPA help me plan for unexpected medical expenses?**
+A: A CPA can review your coverage, accounts and tax picture, explain how current IRS rules apply, and help you organize records so you are ready at tax time. For trustees and executors, our Trust & Estate Planning Services team can also support fiduciary tax questions throughout the year.
