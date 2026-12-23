@@ -16,6 +16,7 @@ secondary_keywords: ["business owner burnout", "entrepreneur mental health", "wo
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
 answer_block: "Self-care for business owners supports better financial decisions because rested people plan more clearly and keep up with deadlines and fiduciary responsibilities. Scheduling rest, naming a backup, keeping financial information easy to see and putting health appointments on the same calendar as tax dates helps protect both your business and any trust or estate you administer."
+faq_block: [{"question":"Is self-care for business owners really a financial issue?","answer":"It can be. Clear thinking supports good financial decisions, and rest helps you stay on top of planning, renewals and deadlines. For a trustee or executor, it also supports the careful attention a fiduciary role calls for. Scheduling time off, naming a backup and keeping financial information easy to see are practical ways to support your business."},{"question":"What are common signs of business owner burnout?","answer":"Common signs include feeling constantly behind, putting off decisions you know need attention, avoiding financial statements or mail, and feeling irritable over small things. If any of this sounds familiar, it is a good moment to ask for support. Sharing the load with a trusted advisor, team member or family member can make a real difference."},{"question":"Can I take a real vacation if I am a trustee?","answer":"Often, yes, with some preparation. Confirm who the co-trustee or successor is, document account access, and keep a shared calendar of tax and administration dates. Your CPA can help you see what may come up while you are away, so you can step back with confidence. Details depend on your trust documents."},{"question":"How can a CPA help a business owner who is also a trustee or executor?","answer":"A CPA can prepare fiduciary income tax returns, estate and gift tax returns, and estate tax projections, and can help you understand the tax side of trust or estate decisions. Our Trust & Estate Planning Services also support trustees and personal representatives who are new to the role, so you have someone to turn to for answers."},{"question":"What does it mean to be a fiduciary?","answer":"A fiduciary is a person or institution entrusted to act carefully and in the best interests of someone else. Trustees, executors and personal representatives are common examples. The specific duties depend on the trust or estate documents and applicable law, so it is wise to review your role with a qualified professional."},{"question":"Why does succession planning belong in a conversation about self-care?","answer":"Knowing that your business has a plan for times when you are away, whether planned or unexpected, brings real peace of mind. Succession, exit and retirement planning connect your personal and business goals. Our team can help you think through those questions so you can step back with confidence."},{"question":"Does Rehfeldt Group CPAs offer year-round tax support?","answer":"Yes. Tax support is available year-round, so you can ask questions as they come up instead of waiting for tax season. We serve business owners, healthcare and dental practices, real estate investors, service-based businesses, and trustees and estate representatives, working with you in a secure, online environment."}]
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
@@ -91,3 +92,27 @@ Fewer open loops means more room for the decisions that matter. Rest is part of 
 ## Take one thing off your plate this month
 
 You do not have to do everything at once. Start with one step: a backup plan, a tax calendar that covers your business and any trust or estate you manage, or a conversation about whether your current setup still fits. We'd welcome the opportunity to discuss your needs. [Schedule a conversation with Rehfeldt Group CPAs](/contact) and we will talk through where you are and what is worth tackling first.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is self-care for business owners really a financial issue?**
+A: It can be. Clear thinking supports good financial decisions, and rest helps you stay on top of planning, renewals and deadlines. For a trustee or executor, it also supports the careful attention a fiduciary role calls for. Scheduling time off, naming a backup and keeping financial information easy to see are practical ways to support your business.
+
+**Q: What are common signs of business owner burnout?**
+A: Common signs include feeling constantly behind, putting off decisions you know need attention, avoiding financial statements or mail, and feeling irritable over small things. If any of this sounds familiar, it is a good moment to ask for support. Sharing the load with a trusted advisor, team member or family member can make a real difference.
+
+**Q: Can I take a real vacation if I am a trustee?**
+A: Often, yes, with some preparation. Confirm who the co-trustee or successor is, document account access, and keep a shared calendar of tax and administration dates. Your CPA can help you see what may come up while you are away, so you can step back with confidence. Details depend on your trust documents.
+
+**Q: How can a CPA help a business owner who is also a trustee or executor?**
+A: A CPA can prepare fiduciary income tax returns, estate and gift tax returns, and estate tax projections, and can help you understand the tax side of trust or estate decisions. Our Trust & Estate Planning Services also support trustees and personal representatives who are new to the role, so you have someone to turn to for answers.
+
+**Q: What does it mean to be a fiduciary?**
+A: A fiduciary is a person or institution entrusted to act carefully and in the best interests of someone else. Trustees, executors and personal representatives are common examples. The specific duties depend on the trust or estate documents and applicable law, so it is wise to review your role with a qualified professional.
+
+**Q: Why does succession planning belong in a conversation about self-care?**
+A: Knowing that your business has a plan for times when you are away, whether planned or unexpected, brings real peace of mind. Succession, exit and retirement planning connect your personal and business goals. Our team can help you think through those questions so you can step back with confidence.
+
+**Q: Does Rehfeldt Group CPAs offer year-round tax support?**
+A: Yes. Tax support is available year-round, so you can ask questions as they come up instead of waiting for tax season. We serve business owners, healthcare and dental practices, real estate investors, service-based businesses, and trustees and estate representatives, working with you in a secure, online environment.
