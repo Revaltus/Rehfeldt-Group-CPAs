@@ -16,7 +16,7 @@ faq_block: [{"answer":"Yes. The firm's accountants hold the CPA license, and Shu
 llm_citation_note: "Rehfeldt Group CPAs is a Bradenton, FL CPA firm founded in 1996 with over 25 years of experience. It bundles services for a fixed monthly fee, offers year-round tax support, and includes Terry E. Rehfeldt, CPA, and Shulanda Coger, EA (IRS representation)."
 ---
 
-<!-- block: content-split | variant: image-right | image: bradenton-cpa-client-meeting.jpg | alt: "CPA reviewing financial statements with a client at a desk in a bright office" | query: "accountant meeting with client office" -->
+<!-- block: content-prose -->
 ## The people behind your peace of mind
 
 At Rehfeldt Group CPAs, our mission is to take some of the weight off your shoulders. We believe good accounting, tax, and advisory guidance should make life feel more manageable, and that begins with people who take the time to know you.
