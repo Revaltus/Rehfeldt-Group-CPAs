@@ -20,9 +20,9 @@ faq_block: [{"question":"How much should I set aside for long-term care?","answe
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
-Long-term care is a topic many families set aside until something changes, and that is completely understandable. Picture a hypothetical family where a loved one has a health event and everyone wonders how care will be paid for. Those conversations are easier to have calmly and well ahead of time. You don't have to navigate this alone.
+Long-term care is a topic many families set aside until something changes, and that's a very human thing to do. Picture a hypothetical family where a loved one has a health event and everyone wonders how care will be paid for. Those conversations tend to go more smoothly when they happen calmly and well ahead of time. You don't have to navigate this alone.
 
-This is general information about care costs in the Sarasota, Bradenton and Lakewood Ranch area, how insurance compares with self-funding, where veterans benefits fit, and which tax rules may help. Your CPA and attorney can help you apply it to your own situation.
+Here is a general look at care costs in the Sarasota, Bradenton and Lakewood Ranch area, how insurance compares with self-funding, where veterans benefits fit, and which tax rules may help. Your CPA and attorney can help you apply these ideas to your own situation.
 
 ## What shapes long-term care planning costs
 
@@ -51,8 +51,8 @@ There are three main ways to pay. Most families end up using a blend.
 
 | Approach | How it works | Strengths | Watch-outs |
 |---|---|---|---|
-| Traditional long-term care insurance | You pay premiums for a daily or monthly benefit with a set benefit period | Often the most coverage for the premium if you stay healthy | Premiums can change, and unused coverage is lost |
-| Hybrid life or annuity policy with a care rider | A life insurance or annuity contract that can pay for care, or pay a death benefit if you never need it | Premiums are often fixed, and something is paid out either way | Higher upfront cost and less care coverage per premium dollar |
+| Traditional long-term care insurance | You pay premiums for a daily or monthly benefit with a set benefit period | Built specifically around care coverage | Premiums can change, and unused coverage is lost |
+| Hybrid life or annuity policy with a care rider | A life insurance or annuity contract that can pay for care, or pay a death benefit if you never need it | Premiums may be set at purchase, and a benefit may be paid either way | Typically a larger upfront commitment, with care coverage that varies by policy |
 | Self-funding | You earmark investments or real estate equity for care | Full control, and what you don't spend passes to heirs | One long stay can drain a portfolio, especially for a couple |
 
 A helpful question is what a long period of care would mean for the healthy spouse. Consider a hypothetical couple who own their home and have an investment portfolio. If one spouse needed several years of care, the other would still need income afterward. Some options aim to help with that, while others keep full control in your hands.
@@ -61,7 +61,7 @@ Every household is different. Our team can help you review your cash flow and ne
 
 ## The veterans aid and attendance benefit
 
-Many families are glad to learn about this funding source. The VA offers [Aid and Attendance benefits and a Housebound allowance](https://www.va.gov/pension/aid-attendance-housebound/) as an add-on to the VA pension. It is for wartime veterans and surviving spouses who need help with daily activities or who live in a care facility.
+This is a funding source that many families don't know to look into. The VA offers [Aid and Attendance benefits and a Housebound allowance](https://www.va.gov/pension/aid-attendance-housebound/) as an add-on to the VA pension. It is for wartime veterans and surviving spouses who need help with daily activities or who live in a care facility.
 
 ![An older veteran wearing a service cap seated at home](/content-assets/elderly-veteran-seated-at-home.jpg)
 
@@ -88,13 +88,13 @@ Some care costs may be deductible. [IRS Publication 502](https://www.irs.gov/pub
 - **Qualified long-term care premiums** may count as medical expenses, up to an age-based annual limit set by the IRS.
 - **Unreimbursed care costs** for a chronically ill person, including nursing home and some in-home care under a plan of care from a licensed professional, may also qualify.
 - **The medical expense threshold** applies. Medical expenses are deductible only to the extent they exceed a set share of adjusted gross income, so the deduction depends on your whole tax picture.
-- **Benefits from qualified policies** are generally received tax-free, within federal per-day limits.
+- **Benefits from qualified policies** may be received tax-free, subject to federal limits.
 
 We'd welcome the opportunity to review how these rules apply to your family.
 
 ## What trustees and adult children can do now
 
-If you serve as a trustee or a named agent, you have a fiduciary duty to manage money prudently and keep good records. Paying for care from a trust may be appropriate when the trust document allows it and the payments are documented. Keeping invoices, the plan of care and proof of who paid what keeps everyone on the same page.
+If you serve as a trustee or a named agent, you have a fiduciary duty to manage money prudently and keep good records. Whether a trust can pay for care depends on what the trust document says, so it's worth confirming with the trust's attorney. Keeping invoices, the plan of care and proof of who paid what keeps everyone on the same page.
 
 A short checklist can help:
 
