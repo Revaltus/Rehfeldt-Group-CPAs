@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Rehfeldt Group CPAs"
 excerpt: "Learn a simple way to think about how much insurance coverage you need by comparing exposure to your cash cushion, with Florida considerations for families, business owners and trustees."
-image: couple-reviewing-insurance-and-financial-documents.jpg
+image: adobestock-2126582310-1200x675.jpg
 image_alt: "A couple reviewing insurance and financial documents together at a kitchen table"
 tags: ["Insurance planning", "Risk management", "Trusts & Estates", "Net worth"]
 categories: [c-c11f7f]
@@ -67,8 +67,6 @@ On the other side, Florida coastal living brings risks that generic checklists c
 ## Insurance for trust assets and trustees
 
 If you are a trustee or personal representative, the question changes. You are protecting property that belongs to beneficiaries, and as a fiduciary you are responsible for how it is cared for. You don't have to navigate this alone.
-
-![A coastal Florida home with palm trees, the kind of property a trustee may need to insure during estate administration](/content-assets/coastal-florida-home-exterior.jpg)
 
 Some points to review with the insurer in Sarasota and Bradenton:
 
