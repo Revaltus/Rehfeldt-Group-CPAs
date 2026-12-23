@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Terry E. Rehfeldt"
 excerpt: "A savings cushion is a good start. Learn how HSAs, the medical expense deduction and FSAs can help you prepare for unexpected medical costs, including what trustees and families should know."
-image: couple-reviewing-medical-bills-at-kitchen-table.jpg
+image: adobestock-765782454-1200x675.jpg
 image_alt: "An older couple sitting at a kitchen table reviewing medical bills and paperwork together"
 tags: ["Medical expenses", "HSA", "Trust & Estate Planning", "Tax planning"]
 categories: [c-c11f7f]
@@ -52,8 +52,6 @@ One thing to keep in mind: once you enroll in Medicare, you can no longer contri
 ## The medical expense tax deduction
 
 If you itemize, you may be able to deduct unreimbursed medical and dental costs that exceed a percentage of your adjusted gross income (AGI) set by the IRS. [IRS Publication 502](https://www.irs.gov/publications/p502) lists what counts and explains the current threshold. Categories often include insurance premiums paid with after-tax dollars, Medicare premiums, prescription drugs, dental and vision care, travel to medical appointments, and qualified long-term care services.
-
-![A calculator and stack of paperwork on a desk, used to total medical expenses for a tax deduction](/content-assets/calculator-and-medical-paperwork-on-desk.jpg)
 
 Here is a hypothetical, for illustration only. Imagine a household with a year of unusually high out-of-pocket costs for a surgery, rehab and home modifications. Only the portion of those costs above the IRS threshold can be deducted, and the deduction only helps if total itemized deductions are higher than the standard deduction. Mortgage interest and property tax count toward that total, so a heavy medical year may tip the balance for some households and not for others.
 
