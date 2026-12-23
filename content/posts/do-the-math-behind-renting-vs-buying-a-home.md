@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Rehfeldt Group CPAs"
 excerpt: "Buying or renting is a financial decision, not a gut feeling. Learn which costs to compare, how your time horizon fits in, and what changes when the money comes from a trust or estate."
-image: couple-reviewing-home-budget-at-kitchen-table.jpg
+image: adobestock-2247477424-1200x675.jpg
 image_alt: "A couple reviewing paperwork and a calculator at their kitchen table while deciding whether to buy or rent a home"
 tags: ["Financial Planning", "Trusts & Estates", "Homeownership", "Sarasota"]
 categories: [c-c43e9e, c-c11f7f]
@@ -40,8 +40,6 @@ A home works best when it sits alongside a healthy emergency fund. If buying wou
 ## What owning really includes
 
 It's natural to compare rent to a mortgage payment. A fuller comparison looks at everything each option involves, side by side.
-
-![A calculator and mortgage paperwork on a desk, used to work out the true monthly cost of owning a home](/content-assets/calculator-and-mortgage-documents-on-desk.jpg)
 
 **Owning typically includes:**
 
