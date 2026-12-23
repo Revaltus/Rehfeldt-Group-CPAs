@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Terry E. Rehfeldt"
 excerpt: "Most dog costs are personal, but service animals, guard dogs and working practice dogs can qualify. Here is a clear overview of where the IRS draws the line, including what trustees in Sarasota should know."
-image: dog-owner-reviewing-tax-documents.jpg
+image: adobestock-2221883258-1200x675.jpg
 image_alt: "A dog resting beside its owner at a desk while the owner reviews tax paperwork"
 tags: ["Tax Deductions", "Trusts & Estates", "Business Tax", "Service Animals"]
 categories: [c-c11f7f]
@@ -35,8 +35,6 @@ The qualifying rules all share one feature. The dog has to be doing a job, and t
 ## Service animals can be a medical deduction, with a catch
 
 This is the most common legitimate case. [IRS Publication 502](https://www.irs.gov/publications/p502) says you can include the cost of buying, training and maintaining a guide dog or other service animal that assists a person with a physical or mental disability. That includes food, grooming and veterinary care, not just the purchase price.
-
-![A service dog in a harness walking beside its handler](/content-assets/service-dog-with-handler.jpg)
 
 There is one structural point to know up front. Medical expenses are deductible only if you itemize, and only the portion of your total medical costs that exceeds an IRS threshold based on your adjusted gross income counts. Here is how that works in a hypothetical:
 
