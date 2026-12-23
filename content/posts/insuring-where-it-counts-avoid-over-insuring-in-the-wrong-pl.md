@@ -22,7 +22,7 @@ faq_block: [{"question":"How much insurance coverage do you need?","answer":"A h
 
 Insurance often builds up over many years: a home policy here, an auto policy there, perhaps a life policy along the way. It helps to step back and see how the pieces fit together. A useful question is not "which policies should I own?" It is "what could one event cost me, and how much of that could I comfortably handle on my own?"
 
-This article walks through a simple way to think about coverage using your net worth and cash flow, with hypothetical examples for families, business owners and trustees in Sarasota, Bradenton and Lakewood Ranch. It is general education, not insurance, legal or tax advice. Your insurance agent, attorney and CPA can confirm what fits your situation.
+Here is a simple way to think about coverage using your net worth and cash flow, with hypothetical examples for families, business owners and trustees in Sarasota, Bradenton and Lakewood Ranch. It is general education, not insurance, legal or tax advice. Your insurance agent, attorney and CPA can confirm what fits your situation, and our team is glad to help you pull the pieces together.
 
 ## Start with net worth and cash flow, not a policy list
 
@@ -40,7 +40,7 @@ Here is how that plays out across the main risks.
 | Life insurance | Debts, income replacement, and any estate liquidity needs | Policies bought for a purpose that may have changed over time |
 | Long-term care | Annual cost times expected years, against your assets | Buying coverage when assets already cover the risk |
 
-Notice what is missing: a list of products. The table starts from what you could lose and works backward to the coverage.
+Starting from what you could lose, rather than from a list of products, keeps the focus on what matters most to you.
 
 ## Where coverage can be right-sized
 
@@ -60,7 +60,7 @@ On the other side, Florida coastal living brings risks that generic checklists c
 
 **Wind and hurricane deductibles.** Many Florida policies set a separate hurricane deductible, often based on the dwelling coverage amount. Ask your agent how yours works, then consider whether you have the cash set aside to meet it before storm season.
 
-**Liability coverage.** Picture a hypothetical household with a home, investments and a rental property. Their umbrella policy was chosen because it was the first option offered, not because it was matched to their assets. Comparing liability limits to the assets a judgment could reach is a helpful exercise. An attorney can explain which assets carry creditor protection in Florida, and your agent can quote added umbrella coverage.
+**Liability coverage.** Picture a hypothetical household with a home, investments and a rental property. Their umbrella policy was put in place some time ago, and their assets have grown since. Comparing liability limits to the assets a judgment could reach is a helpful exercise. An attorney can explain which assets carry creditor protection in Florida, and your agent can quote added umbrella coverage.
 
 **Disability.** For anyone whose paycheck supports the household, a long stretch without income is a significant risk, and it is one that people often want to revisit.
 
@@ -78,7 +78,7 @@ Some points to review with the insurer in Sarasota and Bradenton:
 - **Trustee exposure.** Trustees can face claims from beneficiaries. The attorney who prepared the trust documents can advise on how that risk is addressed.
 - **Insurance as a trust asset.** Life insurance may be owned by the trust or payable to it. Knowing which applies shapes both the tax picture and the claim process.
 
-Our [Trust & Estate Planning Services](/services/trusts-and-estates) include estate tax projections and fiduciary tax return preparation, so we are often already familiar with the asset list. Reviewing coverage alongside that list can save a trustee time and give you one less thing to piece together.
+Our [Trust & Estate Planning Services](/services/trusts-and-estates) include estate tax projections and fiduciary tax return preparation, so our team works closely with the asset list. Reviewing coverage alongside that list can save a trustee time and take one more thing off your plate.
 
 ## A simple way to size each policy
 
@@ -104,20 +104,6 @@ Many people in Bradenton own more than a home. A rental property, a dental or he
 - Key-person or buy-sell coverage if a partner's death would break the business
 
 On the tax side, premiums for coverage that is ordinary and necessary for a business or rental may be deductible, and [IRS Publication 535](https://www.irs.gov/publications/p535) explains which business expenses qualify. Personal policies generally are not. Your CPA can help you confirm how this applies to you. Investors with several properties can find more on our [real estate investor page](/industries/real-estate).
-
-## Common Questions
-
-**How much insurance coverage do you need?**
-
-Enough to cover losses bigger than your cash cushion, and no more. Start with net worth, then set deductibles your liquid savings can pay, size liability coverage to the assets a judgment could reach, and buy life insurance only for a named purpose. A $6 million household usually needs a larger umbrella than the standard $1 million.
-
-**How much insurance coverage do you need for Trusts & Estates?**
-
-Trust assets should be insured at full replacement value, with the trust as the named insured. Check vacancy limits on any empty home, since many policies restrict coverage after 30 to 60 days. Also confirm landlord liability on rentals and whether life insurance is owned by the trust or payable to it.
-
-**Do I still need life insurance to pay estate taxes?**
-
-Probably not, unless your estate is well above the federal exemption of $15 million per person for 2026. Florida has no estate tax. Older policies bought for estate tax purposes may now be doing nothing useful, so have a CPA and your insurance agent review them together.
 
 ## Get a second set of eyes on your coverage
 
@@ -146,6 +132,9 @@ A: Many policies restrict coverage when a home sits unoccupied, so it helps to c
 
 **Q: Are insurance premiums tax deductible?**
 A: Premiums for coverage that is ordinary and necessary for a business or rental property may be deductible, as outlined in IRS Publication 535. Personal insurance premiums generally are not. Because every situation differs, your CPA can confirm how the rules apply to your business, rental or practice.
+
+**Q: Do I still need life insurance to help with estate taxes?**
+A: It depends on your estate, your family and current tax rules, which change over time. A policy bought for one purpose may now serve another, or none. Your CPA, attorney and insurance agent can review it together and confirm what fits today.
 
 **Q: What insurance should business owners and rental investors review?**
 A: Common areas include general liability, property coverage, professional liability suited to your field, business interruption after a storm, umbrella liability over personal and business policies, and key-person or buy-sell coverage when a partner's absence would affect the business. Your insurance agent can tailor each to your operations.
