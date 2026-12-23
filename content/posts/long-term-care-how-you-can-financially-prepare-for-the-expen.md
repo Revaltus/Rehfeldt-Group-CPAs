@@ -20,9 +20,9 @@ faq_block: [{"question":"How much should I set aside for long-term care?","answe
 ---
 *By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
-Long-term care is a topic many families set aside until something changes. Imagine a hypothetical family where a loved one has a health event and everyone wonders how care will be paid for. Those questions are much easier to work through calmly, well ahead of time. You don't have to navigate this alone.
+Long-term care is a topic many families set aside until something changes, and that is completely understandable. Picture a hypothetical family where a loved one has a health event and everyone wonders how care will be paid for. Those conversations are easier to have calmly and well ahead of time. You don't have to navigate this alone.
 
-Below, we cover what shapes care costs in the Sarasota, Bradenton and Lakewood Ranch area, how insurance compares with self-funding, where veterans benefits fit, and which tax rules may help. This is general information, so please review your own situation with your CPA and attorney.
+This is general information about care costs in the Sarasota, Bradenton and Lakewood Ranch area, how insurance compares with self-funding, where veterans benefits fit, and which tax rules may help. Your CPA and attorney can help you apply it to your own situation.
 
 ## What shapes long-term care planning costs
 
@@ -37,17 +37,13 @@ Common types of care include:
 - **Memory care:** specialized support, often priced above standard assisted living.
 - **Nursing home:** round-the-clock care, with different pricing for semi-private and private rooms.
 
-The length of a stay matters as much as the rate. Some people need care for a few months, others for years, and for a married couple it can also affect the healthy spouse's future income.
+The length of a stay matters as much as the rate, and for a married couple it can also affect the healthy spouse's future income.
 
 Medicare generally does not pay for ongoing custodial care, which means help with bathing, dressing, eating and moving around. It covers limited skilled nursing after a qualifying hospital stay. Medicare.gov has the current details.
 
 ## Why long-term care financial planning works best when it starts early
 
-Planning early is about keeping your options open, for three reasons.
-
-- **Insurability.** Long-term care insurance requires health underwriting. Coverage offered while you are healthy may not be offered after a diagnosis.
-- **Price.** Premiums generally rise with age at purchase.
-- **Look-back rules.** Both Medicaid and the VA review recent gifts and transfers. Timing matters, so it helps to plan well before help is needed.
+Planning early keeps your options open. Long-term care insurance involves health underwriting, premiums generally rise with age at purchase, and both Medicaid and the VA review recent gifts and transfers. Timing matters, so it helps to plan well before help is needed.
 
 ## Long-term care insurance vs self-funding
 
@@ -59,13 +55,13 @@ There are three main ways to pay. Most families end up using a blend.
 | Hybrid life or annuity policy with a care rider | A life insurance or annuity contract that can pay for care, or pay a death benefit if you never need it | Premiums are often fixed, and something is paid out either way | Higher upfront cost and less care coverage per premium dollar |
 | Self-funding | You earmark investments or real estate equity for care | Full control, and what you don't spend passes to heirs | One long stay can drain a portfolio, especially for a couple |
 
-One helpful question is what a long period of care would mean for the healthy spouse. Consider a hypothetical couple who own their home and have an investment portfolio. If one spouse needed several years of care, the other would still need income for the years that follow. Some coverage options aim to help with that, while others keep full control in your hands.
+A helpful question is what a long period of care would mean for the healthy spouse. Consider a hypothetical couple who own their home and have an investment portfolio. If one spouse needed several years of care, the other would still need income afterward. Some options aim to help with that, while others keep full control in your hands.
 
 Every household is different. Our team can help you review your cash flow and net worth so your conversation with an insurance professional is clearer.
 
 ## The veterans aid and attendance benefit
 
-This is a funding source that is easy to overlook. The VA offers [Aid and Attendance benefits and a Housebound allowance](https://www.va.gov/pension/aid-attendance-housebound/) as an add-on to the VA pension. It is for wartime veterans and surviving spouses who need help with daily activities or who live in a care facility.
+Many families are glad to learn about this funding source. The VA offers [Aid and Attendance benefits and a Housebound allowance](https://www.va.gov/pension/aid-attendance-housebound/) as an add-on to the VA pension. It is for wartime veterans and surviving spouses who need help with daily activities or who live in a care facility.
 
 ![An older veteran wearing a service cap seated at home](/content-assets/elderly-veteran-seated-at-home.jpg)
 
@@ -106,18 +102,9 @@ A short checklist can help:
 2. Gather the last three years of statements and tax returns.
 3. Price two or three local options so the plan uses real quotes.
 4. Ask whether your loved one is a wartime veteran or the surviving spouse of one.
-5. Set up one shared, secure place for documents so everyone sees the same information.
+5. Keep documents in one shared, secure place so everyone sees the same information.
 
 This is the kind of work our Trust & Estate Planning Services team handles, including fiduciary income tax returns, estate and gift tax returns, and tax projections. You can read more on our [trust and estate planning page](/services/trusts-and-estates).
-
-## A planning timeline by age
-
-| Age range | What to do |
-|---|---|
-| 50s | Learn about coverage options while health is strong, and consider how a care reserve might fit your retirement plan. |
-| 60s | Compare traditional, hybrid and self-funding approaches, and review who is named in your trust and powers of attorney. |
-| 70s | Explore whether VA benefits may apply, keep asset records tidy and review look-back rules before any gifts. |
-| Any age, after a diagnosis | Gather cost quotes, review available benefits and talk with a CPA and an elder law attorney before moving assets. |
 
 ## Start the conversation before you need the answer
 
