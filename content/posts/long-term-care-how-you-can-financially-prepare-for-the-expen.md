@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Terry E. Rehfeldt"
 excerpt: "Medicare doesn't cover most long-term care. Our Bradenton CPA team compares insurance, VA Aid and Attendance and self-funding so you can plan ahead."
-image: senior-couple-daughter-reviewing-care-costs.jpg
+image: adobestock-244772419-1200x675.jpg
 image_alt: "An older couple and their adult daughter sitting at a kitchen table reviewing financial documents together"
 tags: ["Long-term care", "Trusts & Estates", "Retirement planning", "Veterans benefits"]
 categories: [c-c11f7f]
@@ -27,8 +27,6 @@ Here is a general look at care costs in the Sarasota, Bradenton and Lakewood Ran
 ## What shapes long-term care planning costs
 
 Costs vary by the type of care, the provider, the location and how long care is needed. The best starting point is real quotes, so we suggest speaking with a few local providers before building a plan around any one option.
-
-![A caregiver assisting an elderly resident in an assisted living community](/content-assets/caregiver-helping-senior-assisted-living.jpg)
 
 Common types of care include:
 
@@ -62,8 +60,6 @@ Every household is different. Our team can help you review your cash flow and ne
 ## The veterans aid and attendance benefit
 
 This is a funding source that many families don't know to look into. The VA offers [Aid and Attendance benefits and a Housebound allowance](https://www.va.gov/pension/aid-attendance-housebound/) as an add-on to the VA pension. It is for wartime veterans and surviving spouses who need help with daily activities or who live in a care facility.
-
-![An older veteran wearing a service cap seated at home](/content-assets/elderly-veteran-seated-at-home.jpg)
 
 Eligibility generally involves qualifying wartime service, a need for help with daily living, and a household net worth within the VA's limit. The VA page has the current limit and full eligibility list.
 
