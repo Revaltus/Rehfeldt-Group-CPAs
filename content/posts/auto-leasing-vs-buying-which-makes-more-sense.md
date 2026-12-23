@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Terry E. Rehfeldt"
 excerpt: "A friendly guide to comparing a car lease and a purchase, including the tax questions for business owners and the extra considerations for trustees, executors and Sarasota-area families."
-image: car-lease-vs-buy-decision-sarasota.jpg
+image: adobestock-621423686-1200x675.jpg
 image_alt: "A driver reviewing a car lease agreement and keys at a dealership desk"
 tags: ["Tax Planning", "Trusts & Estates", "Vehicles", "Sarasota"]
 categories: [c-c11f7f, c-8a19e9]
@@ -84,8 +84,6 @@ If you own rental property or run a practice, it helps to review the vehicle dec
 ## Considerations for trustees and executors
 
 As a fiduciary, you carry real responsibility, and vehicle decisions can raise questions beyond price. Here are three hypothetical situations to show what to think about. They are illustrations only, not descriptions of real clients.
-
-![A trustee and a CPA reviewing estate paperwork at a desk](/content-assets/trustee-reviewing-estate-documents-cpa.jpg)
 
 **A trustee who drives for trust business.** Imagine a trustee visiting trust-owned property or dropping documents at an attorney's office. That driving adds up. Whether and how a trust can reimburse that driving depends on the trust terms, so it helps to log trips and keep a clear reimbursement record. Trust driving on its own is usually not a reason to lease or buy a vehicle.
 
