@@ -3,31 +3,38 @@ title: "Burnout isn't a business strategy: why self-care belongs in your growth 
 slug: burnout-isnt-a-business-strategy-self-care-should-be-part-of
 date: 2026-12-02
 content_type: blog
-author: "Terry E. Rehfeldt"
-excerpt: "Rest protects the judgment that keeps your business solvent, and your trustee or executor duties on track. A Bradenton CPA firm explains the financial case for self-care."
+author: "Rehfeldt Group CPAs"
+excerpt: "Rest protects the judgment behind your business decisions and your trustee or executor duties. A Bradenton CPA firm shares the practical case for self-care and ways to take pressure off your plate."
 image: business-owner-resting-with-coffee-on-patio.jpg
 image_alt: "A business owner taking a quiet coffee break on a sunny patio away from the office"
 tags: ["Business Owner Wellness", "Trustee Planning", "Succession Planning", "Tax Deadlines"]
 categories: [c-8a19e9, c-c11f7f]
 meta_title: "Self-Care for Business Owners: A Financial Safeguard"
-meta_description: "Self-care for business owners protects the judgment that keeps a company solvent. A Bradenton CPA firm explains it for Sarasota trustees and executors."
+meta_description: "Self-care for business owners protects the judgment behind sound financial decisions. A Bradenton CPA firm shares practical habits for owners, trustees and executors."
 target_keyword: "self-care for business owners"
 secondary_keywords: ["business owner burnout", "entrepreneur mental health", "work-life balance for small business owners", "sustainable business growth habits", "self-care for business owners for Trusts & Estates"]
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
-answer_block: "Self-care for business owners is a financial safeguard because tired owners make costlier decisions, miss tax deadlines and overlook fiduciary duties. Scheduling rest, naming a backup, keeping financial data easy to see and putting health appointments on the same calendar as tax dates protects both the business and any trust or estate you administer."
+answer_block: "Self-care for business owners supports better financial decisions because rested people plan more clearly and keep up with deadlines and fiduciary responsibilities. Scheduling rest, naming a backup, keeping financial information easy to see and putting health appointments on the same calendar as tax dates helps protect both your business and any trust or estate you administer."
 ---
-Picture a Sarasota business owner whose mother passed away in March. She named her son successor trustee, and he still has a company to run. Within a few weeks he is reviewing brokerage statements at 11 p.m., answering client emails at 6 a.m., and wondering whether the trust's first tax deadline is next month or next year. He feels guilty about taking a Saturday off. That guilt is common, and it is expensive.
+*By Rehfeldt Group CPAs, a Bradenton, Florida firm providing accounting, tax, and advisory support to healthcare and dental practices, real estate investors, service-based businesses, and estates and trusts across Florida and nationwide.*
 
-Self-care for business owners gets treated like a spa day, something to do once the work is finished. The work is never finished. So here is a different way to look at it: your judgment is the most valuable asset your business owns, and if you are also a trustee or executor, it is an asset other people are relying on too. Protecting it is a financial decision, not an indulgence.
+Imagine a business owner who has also agreed to serve as successor trustee for a family member's trust. The company still needs attention, the trust has its own paperwork, and even a quiet Saturday off can feel hard to justify. Many owners know this feeling. It comes from caring about the people and the work that depend on you.
 
-## Tired owners make expensive decisions
+Self-care for business owners is often described as a nice extra. We see it a little differently. Your judgment is one of the most valuable assets your business has, and if you also serve as a trustee or executor, other people rely on it too. Looking after it is a sound financial decision, and our team is here to help make that easier.
 
-Business owner burnout rarely shows up as a dramatic collapse. It shows up as small, quiet misses. An estimated tax payment goes out a week late. A vendor contract auto-renews because nobody read the email. A hiring decision gets made in ten minutes because there was no energy left for a second interview. A cash cushion gets spent on a problem that a calm weekend would have solved for free.
+## How rest supports better business decisions
 
-None of those mistakes looks serious on its own. Added up over a year, they can cost more than a vacation, a part-time assistant, and a standing doctor's appointment combined. The [SBA's Manage Your Business guide](https://www.sba.gov/business-guide/manage-your-business) treats sustainable operations as part of running a company well, and that includes the person at the top.
+Business owner burnout rarely arrives all at once. It tends to show up in small ways when attention is stretched thin:
 
-We see the pattern in owners who skip the dull but important work. The books get looked at quarterly instead of monthly. Tax planning waits until March. The owner is busy, and busy feels responsible. It is not the same thing as being in control.
+- A payment date slips by.
+- A contract renews before anyone has had time to review it.
+- A hiring choice gets rushed because the day ran out.
+- Planning conversations get pushed back to "when things calm down."
+
+Any one of these is easy to understand. Together, they can pull energy and focus away from the bigger picture. The [SBA's Manage Your Business guide](https://www.sba.gov/business-guide/manage-your-business) treats sustainable operations as part of running a company well, and that includes the person leading it.
+
+Being busy is a sign of how much you care. Having a steady rhythm for the financial side of your business, and people to share it with, helps that effort go further.
 
 ## Why this matters more when you are also a fiduciary
 
