@@ -36,74 +36,58 @@ Any one of these is easy to understand. Together, they can pull energy and focus
 
 Being busy is a sign of how much you care. Having a steady rhythm for the financial side of your business, and people to share it with, helps that effort go further.
 
-## Why this matters more when you are also a fiduciary
+## Extra responsibilities when you are also a fiduciary
 
-A trustee or estate representative is a fiduciary. That word has a specific meaning: you are legally expected to act carefully and in the best interests of the beneficiaries, not just your own. Florida's Trust Code (Chapter 736) holds trustees to a prudent administration standard. Prudence is hard to deliver when you are running on four hours of sleep.
+A trustee or estate representative is a fiduciary, someone expected to act carefully and in the best interests of the beneficiaries. It is a meaningful role, and it often lands on people who are already managing a full workload.
 
-The deadlines are real, and they stack on top of whatever your business already needs.
+Depending on the trust or estate, the role can include:
 
-| Task | Typical timing | What slips when you are overloaded |
-|---|---|---|
-| Form 1041 for a calendar-year trust or estate | April 15 of the following year | Distribution decisions get made in a rush instead of with a plan |
-| Trust or estate estimated taxes | Quarterly | Missed payments lead to underpayment penalties |
-| Federal estate tax return (Form 706), when required | Nine months after date of death, with a six-month extension available by filing Form 4768 | The extension request is filed late, or not at all |
-| Your own business estimated taxes | April, June, September and January | Cash is set aside for the wrong entity, or not set aside at all |
+- Fiduciary income tax returns for the trust or estate
+- Estimated tax payments for the trust or estate, alongside your own business payments
+- Estate, trust and gift tax return preparation when required
+- Distribution decisions, which can have tax effects for both the trust and its beneficiaries
+- Periodic review of how trust assets are invested
 
-The distribution decision deserves a closer look because it is a good example of judgment costing real money. Income that stays inside a trust hits the top federal bracket of 37% at roughly $15,000, far lower than it does for an individual. A trustee who has the energy to plan can often move income to beneficiaries in lower brackets. Trusts also get a 65-day window after year-end to treat certain distributions as made in the prior year. A trustee who is burned out never reaches that conversation, and the tax is simply paid.
+Every situation is different, and the rules and timing depend on the details of the trust or estate and the governing documents. That is exactly why it helps to have a CPA you can turn to for answers, so you are not carrying every question alone.
 
-The same goes for a portfolio. A trust that was balanced three years ago may be lopsided today. We wrote about [why a trust portfolio can't be set and forgotten](/resources/strategically-balancing-your-investment-portfolio-why-set-it), and the common thread is attention. Attention is exactly what burnout takes away first.
+## Four habits that support clear thinking
 
-## Four habits that protect your judgment
+These are simple, practical ideas, and each one has a financial benefit behind it.
 
-These are not wellness slogans. Each one has a financial reason behind it.
+**1. Give money decisions a regular time.** Choose a set time each week to look at cash flow, upcoming tax dates and any trust or estate to-dos. A regular slot keeps financial questions from spilling into the rest of your day.
 
-**1. Give money decisions a fixed day.** Pick one morning a week, say Tuesday at 8:30, to look at cash, open invoices, upcoming tax dates and trust or estate to-dos. A fixed slot keeps financial worry from leaking into every other hour. Owners who do this tend to stop checking the bank balance at dinner.
+**2. Name a backup before you need one.** Consider who could sign, approve and find key information if you were away for a few weeks. If you are a trustee, the same question applies. A co-trustee, a successor named in the document, or a trusted professional on the tax side can make time away much easier.
 
-**2. Name your backup before you need one.** Every owner should be able to answer this question: if I were out for three weeks, who signs, who approves, and who knows where things are? For trustees, the same applies. A co-trustee, a successor named in the document, or a professional who can step in on the tax side makes a real vacation possible. You do not have to disappear. You just have to stop being the only person who knows how anything works.
+**3. Keep your financial information easy to see.** Our work with clients happens in a secure, online environment, so your financial statements and tax information are available when you want them. When you can check your numbers quickly, you do not have to carry them around in your head.
 
-**3. Make the recurring work automatic and visible.** Our work with clients happens on a secure online platform, so financial data is available when you want it, not only when someone emails a PDF. When you can check your numbers in two minutes, you stop carrying them around in your head. Consider the same for subscriptions and standing charges. Our post on [subscription creep](/resources/take-back-control-of-subscription-creep) shows how a quiet audit takes one more thing off a busy trustee's plate.
-
-**4. Treat your health appointments like filing deadlines.** The annual physical, the dentist visit and the follow-up your doctor mentioned in January all belong on the same calendar as April 15. Nobody asks whether a tax deadline feels indulgent. Put your own care in that same category of non-negotiable.
+**4. Put your health appointments on the same calendar as your tax dates.** The annual physical, the dental visit and the follow-up your doctor suggested deserve the same priority as a filing date. Caring for yourself is part of caring for your business.
 
 ## Build the plan for when you step back, on purpose or not
 
-Sustainable business growth habits start with the assumption that you will not always be the one at the wheel. Some owners step back for a planned reason: a sale, a partner buying in, or retirement. Others step back because of illness or a death in the family. A good plan covers both.
+Sustainable business growth habits include planning for times when you step away. Some owners step back for a planned reason, such as a sale, a partner buying in, or retirement. Others step back unexpectedly because of illness or a loss in the family. A thoughtful plan can cover both.
 
 ![A business owner and spouse reviewing succession and estate planning documents with a CPA](/content-assets/couple-reviewing-documents-with-accountant.jpg)
 
-Terry E. Rehfeldt, CPA, works with business owners on exactly this overlap between personal and business planning, including succession, exit and retirement. His [background in personal financial advisory work](/who-we-are/terry-e-rehfeldt-cpa) comes from over 25 years in practice and extensive nonprofit board leadership, where continuity of decision-making is a standing agenda item. Kevin A. Hassall, CPA, focuses on estate and legacy tax planning for families who want assets moved on thoughtfully and with fewer tax surprises.
+Since 1996, our team has helped business owners with the overlap between personal and business planning, including succession, exit and retirement. We also support families with estate and legacy tax planning, so assets can be passed on thoughtfully.
 
-A few questions are worth answering in writing this quarter:
+A few questions are worth writing answers to this quarter:
 
 - Who can access the business bank accounts and financial statements if you cannot?
 - Does your trust or estate role have a named successor, and does that person know what the role involves?
 - Is your own estate plan current with your business structure, or does it still describe the company you had five years ago?
 - When did someone last look at your tax picture for both the business and any trust or estate you administer?
 
-If two or more of those draw a blank, that is a planning gap, not a character flaw.
+If some of these are still open, that is completely normal, and it is a good place to start the conversation.
 
-## How a fixed monthly fee makes it easier to ask for help
+## How year-round support takes weight off your shoulders
 
-Many owners and trustees put off calling their CPA because they are worried about the clock running. Hourly billing teaches people to save up questions and bring them all at once, usually in a crisis.
+You don't have to navigate this alone. At Rehfeldt Group CPAs, tax support is available year-round, so questions can be asked when they come up instead of waiting for a busy season. We take the time to understand what matters to you, and we work with you in a secure, online environment.
 
-At Rehfeldt Group CPAs, services are bundled for a fixed monthly fee, so there are no surprise hourly bills. Tax support is available year-round, which means you can ask whether a distribution makes sense in June instead of discovering the answer in March. For trustees and estate representatives, our [Trust & Estate Planning Services](/services/trusts-and-estates) cover fiduciary income tax returns, estate and gift tax returns, estate tax projections, and help for trustees and personal representatives who are doing this for the first time. Our advisory work covers entity type analysis, accounting system setup and retirement plan analysis, so the business side has a plan too.
+- **For business owners:** business and personal tax preparation and planning, plus advisory support such as entity type analysis, accounting system setup and retirement plan analysis.
+- **For trustees and estate representatives:** our [Trust & Estate Planning Services](/services/trusts-and-estates) include fiduciary income tax returns, estate and gift tax returns, estate tax projections, and guidance for trustees and personal representatives who are new to the role.
 
-The point is simple. Fewer open loops in your head means more room for the decisions that matter. Rest is part of how you protect that room.
-
-## Common Questions
-
-**Is self-care for business owners really a financial issue?**
-
-Yes. Decision quality drives profit, and fatigue degrades decisions. Late tax payments, missed renewals and rushed hires each carry a dollar cost. For a trustee or executor, mistakes can also create fiduciary exposure. Scheduling time off, naming a backup and keeping financial data accessible are practical risk controls.
-
-**What are the first signs of business owner burnout I should watch for?**
-
-Watch for missed deadlines you would normally catch, avoiding opening financial statements, snapping at staff or family over small things, and putting off decisions you already know you need to make. If you start dreading the mail because it might contain a tax notice, that is a signal to get help, not push harder.
-
-**Can I take a real vacation if I am a trustee?**
-
-Yes, with a little setup. Confirm who the successor or co-trustee is, make sure account access and tax calendars are documented, and ask your CPA to flag any deadlines that fall during your absence. A trust's quarterly estimated tax dates and the April 15 Form 1041 deadline can be planned around easily when they are on a shared calendar.
+Fewer open loops means more room for the decisions that matter. Rest is part of how you protect that room.
 
 ## Take one thing off your plate this month
 
-You do not have to fix everything at once. Start with one gap: a backup plan, a tax calendar that covers both your business and any trust or estate you manage, or a conversation about whether your current setup still fits. [Contact Rehfeldt Group CPAs](/contact) and we will talk through where you are and what is worth handling first.
+You do not have to do everything at once. Start with one step: a backup plan, a tax calendar that covers your business and any trust or estate you manage, or a conversation about whether your current setup still fits. We'd welcome the opportunity to discuss your needs. [Schedule a conversation with Rehfeldt Group CPAs](/contact) and we will talk through where you are and what is worth tackling first.
