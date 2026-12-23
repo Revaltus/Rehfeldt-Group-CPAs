@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Terry E. Rehfeldt"
 excerpt: "Putting trust expenses on a card can work well when the records are right. Here is how trustees in Sarasota and Bradenton can approach reimbursement, deductions and documentation."
-image: trustee-reviewing-card-statements-receipts.jpg
+image: adobestock-3404582-1200x675.jpg
 image_alt: "A trustee at a desk comparing credit card statements with receipts and a laptop"
 tags: ["Trusts & Estates", "Fiduciary tax", "Recordkeeping"]
 categories: [c-c11f7f, c-c43e9e]
@@ -62,8 +62,6 @@ Costs that exist because of trust administration may also be treated differently
 ## A hypothetical example with a rental condo
 
 Consider a hypothetical trustee in Sarasota managing a family trust that owns a rental condo in Bradenton. In one month, the trustee uses a personal card to pay for a plumbing repair and for a new HVAC unit. The trust has rental and interest income for the year.
-
-![Exterior of a Florida condo building with palm trees, the type of rental property a trust might own](/content-assets/florida-rental-condo-building-exterior.jpg)
 
 Here is how the records could come together:
 
