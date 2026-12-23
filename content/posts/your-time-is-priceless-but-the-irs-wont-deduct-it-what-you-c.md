@@ -5,7 +5,7 @@ date: 2026-12-02
 content_type: blog
 author: "Rehfeldt Group CPAs"
 excerpt: "The IRS won't deduct the hours you volunteer, but mileage, supplies and other out-of-pocket costs often qualify. Learn the rules, the records to keep, and what trustees and executors in Sarasota should watch."
-image: volunteers-packing-food-donation-boxes.jpg
+image: adobestock-2042913223-1200x675.jpg
 image_alt: "Volunteers packing donated food into boxes at a community food pantry"
 tags: ["Charitable giving", "Individual tax", "Trusts & Estates", "Nonprofit boards"]
 categories: [c-c11f7f]
@@ -62,8 +62,6 @@ Reimbursement matters too. If the charity pays you back for an expense, that exp
 
 The charitable mileage rate is set by federal law, so it does not change with gas prices the way the business mileage rate does. You can use that rate or, alternatively, your actual gas and oil costs, but not both. Depreciation and general repairs are not part of the calculation either way. [IRS Publication 526](https://www.irs.gov/publications/p526) lists the current rate.
 
-![A volunteer handing a bagged meal to an older resident at their front door](/content-assets/volunteer-delivering-meals-to-senior.jpg)
-
 Here is how it might work in a hypothetical example. Suppose a volunteer delivers meals several days a week. The basic steps are:
 
 - Log the miles driven for each trip to and from the charity's site.
@@ -77,8 +75,6 @@ Only miles tied to the charity's work count. A trip from home to the food pantry
 ## Records that hold up if the IRS asks
 
 Good records help you feel confident in every deduction you claim. A running note in your phone or a notebook in the glove box makes tax time much easier.
-
-![Person sorting receipts and a mileage log at a desk beside a laptop](/content-assets/organizing-receipts-at-desk-laptop.jpg)
 
 For each trip or purchase, record the date, the organization, the purpose, the miles or dollars, and where the money went. Keep the receipts for supplies, parking and tolls in one labeled folder or a scanned file, not scattered through email.
 
