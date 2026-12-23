@@ -16,6 +16,7 @@ secondary_keywords: ["asset allocation strategy", "portfolio diversification", "
 canonical_url: https://www.rehfeldtgroupcpa.com/resources/strategically-balancing-your-investment-portfolio-why-set-it
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio drifts as markets move, so trustees should review it at least once a year and rebalance when an asset class strays about 5 points from target. The tax cost of selling is the main hurdle, and it can be reduced by rebalancing right after a basis step-up, using new cash, or working inside retirement accounts."
+faq_block: [{"question":"How often should a trustee review and rebalance a trust portfolio?","answer":"Many written investment policies call for a review at least once a year. A major event, such as a death, the sale of a property, or a change in a beneficiary's needs, is also a good reason to look again. Your investment adviser and our team can help you decide on a schedule that fits your trust."},{"question":"Does rebalancing create taxes inside a trust?","answer":"It can. Selling appreciated assets in a taxable account may create capital gains, and trusts can reach higher tax brackets at lower income levels than individuals. Using new cash, adjusting inside retirement accounts, or rebalancing after a basis step-up may reduce the tax effect. Our team can walk through the options before any trade."},{"question":"Who decides the target mix for a trust portfolio?","answer":"The trust document sets the limits, and the trustee chooses the specific mix within them, usually with an investment adviser's input. The target should reflect the beneficiaries' income needs, the time horizon, and the level of risk the trust can reasonably carry. Writing it into an investment policy helps a successor trustee stay on the same page."},{"question":"What does it mean for a trustee to be a fiduciary?","answer":"A fiduciary manages money for the benefit of someone else and is expected to act with care, prudence, and loyalty. For an investment portfolio, that generally includes diversifying, reviewing holdings regularly, and keeping good records of decisions. Florida law and the trust document shape the details, so it is wise to confirm them with your attorney."},{"question":"Why does documentation matter when rebalancing a trust?","answer":"A written record shows what was decided, when, and why. If a beneficiary or successor trustee has questions later, the file answers them. Good records also make the trust's financial statements and tax returns easier to prepare, because the numbers tie back to the brokerage statements."},{"question":"Can real estate be part of a trust's balanced investment portfolio?","answer":"Yes. Property is part of the overall picture, and it is helpful to review it alongside stocks, bonds, and cash. Local holdings can share similar risks, such as property values and insurance costs. Looking at everything together helps a trustee see whether the trust is as diversified as intended."},{"question":"How can a CPA help with trust portfolio rebalancing?","answer":"A CPA looks at the tax side: what a sale may cost, which tax year it fits best, and how it appears on the trust's Form 1041. Choosing the investments themselves is a job for an investment adviser. Our Trust & Estate Planning Services team works alongside your other professionals so you have support throughout."}]
 ---
 A common pattern in trust files goes like this. The trust was funded years ago with a sensible 60/40 mix of stocks and bonds. Nobody touched it. A decade of strong stock markets later, it is 75/25 or worse, and the trustee has no idea the risk level changed. Nothing was decided. The portfolio just drifted. For a trust that has to pay a beneficiary this year and protect a remainder beneficiary for decades, drift is a quiet way to lose money.
 
@@ -112,3 +113,27 @@ The trust document sets the limits, and the trustee sets the specific mix within
 ## Get a second set of eyes on the tax side
 
 If you are a trustee or executor in Sarasota, Bradenton or Lakewood Ranch and you are not sure whether the portfolio still matches its purpose, we can help you find out what a rebalance would cost before you place a trade. [Contact Rehfeldt Group CPAs](/contact) to set up a conversation, and we will sort out the tax questions so you can focus on the trust's beneficiaries.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How often should a trustee review and rebalance a trust portfolio?**
+A: Many written investment policies call for a review at least once a year. A major event, such as a death, the sale of a property, or a change in a beneficiary's needs, is also a good reason to look again. Your investment adviser and our team can help you decide on a schedule that fits your trust.
+
+**Q: Does rebalancing create taxes inside a trust?**
+A: It can. Selling appreciated assets in a taxable account may create capital gains, and trusts can reach higher tax brackets at lower income levels than individuals. Using new cash, adjusting inside retirement accounts, or rebalancing after a basis step-up may reduce the tax effect. Our team can walk through the options before any trade.
+
+**Q: Who decides the target mix for a trust portfolio?**
+A: The trust document sets the limits, and the trustee chooses the specific mix within them, usually with an investment adviser's input. The target should reflect the beneficiaries' income needs, the time horizon, and the level of risk the trust can reasonably carry. Writing it into an investment policy helps a successor trustee stay on the same page.
+
+**Q: What does it mean for a trustee to be a fiduciary?**
+A: A fiduciary manages money for the benefit of someone else and is expected to act with care, prudence, and loyalty. For an investment portfolio, that generally includes diversifying, reviewing holdings regularly, and keeping good records of decisions. Florida law and the trust document shape the details, so it is wise to confirm them with your attorney.
+
+**Q: Why does documentation matter when rebalancing a trust?**
+A: A written record shows what was decided, when, and why. If a beneficiary or successor trustee has questions later, the file answers them. Good records also make the trust's financial statements and tax returns easier to prepare, because the numbers tie back to the brokerage statements.
+
+**Q: Can real estate be part of a trust's balanced investment portfolio?**
+A: Yes. Property is part of the overall picture, and it is helpful to review it alongside stocks, bonds, and cash. Local holdings can share similar risks, such as property values and insurance costs. Looking at everything together helps a trustee see whether the trust is as diversified as intended.
+
+**Q: How can a CPA help with trust portfolio rebalancing?**
+A: A CPA looks at the tax side: what a sale may cost, which tax year it fits best, and how it appears on the trust's Form 1041. Choosing the investments themselves is a job for an investment adviser. Our Trust & Estate Planning Services team works alongside your other professionals so you have support throughout.
