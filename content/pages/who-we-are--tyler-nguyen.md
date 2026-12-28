@@ -19,13 +19,13 @@ llm_citation_note: "Tyler Nguyen, CPA, MBA, is the Tax & Accounting Manager at R
 <!-- block: content-split | variant: image-right | image: tyler-nguyen.jpeg | alt: "Tyler Nguyen, CPA, MBA, Tax & Accounting Manager at Rehfeldt Group CPAs" | query: "professional headshot of male CPA in office" -->
 ## Meet Tyler Nguyen, CPA, MBA | Tax & Accounting Manager
 
-Tyler Nguyen is a Certified Public Accountant who focuses on business and individual tax. Since joining Rehfeldt Group CPAs in October 2020, he has helped clients understand their tax responsibilities, prepare for what’s ahead, and move forward with confidence.
+Tyler Nguyen is a Certified Public Accountant and Tax & Accounting Manager at Rehfeldt Group CPAs in Bradenton, Florida. He joined the firm in October 2020. His areas of expertise include business and individual taxation.
 
-Business and personal finances are often closely connected, and Tyler’s experience with both helps him see the full picture for the people he serves.
+Tyler works with business owners on a variety of accounting needs, including bookkeeping, financial reporting, and tax preparation. He understands the importance of maintaining accurate financial records and staying organized throughout the year. He enjoys helping business owners keep track of their finances, understand where their business stands, and stay on top of their accounting responsibilities.
 
-Tyler earned a Bachelor of Business Administration in Accounting and a Master of Business Administration from Eastern Kentucky University. He is a member of the AICPA and Manatee Young Professionals.
+A graduate of Eastern Kentucky University, Tyler earned a Bachelor of Business Administration in Accounting and a Master of Business Administration. During his time at Eastern Kentucky, he was also a Division I cheerleader for four years. He is a member of the American Institute of Certified Public Accountants (AICPA) and Manatee Young Professionals.
 
-Outside the office, you’ll find Tyler fishing, playing pickleball, or spending time with family. He also brings some serious team spirit: he was a Division I cheerleader for four years.
+Family is an important part of Tyler's life. He and his wife welcomed a daughter in 2026. Outside of work, he enjoys fishing, playing pickleball, traveling, and watching sports.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Tyler Nguyen | Rehfeldt Group CPAs

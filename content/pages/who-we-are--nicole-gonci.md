@@ -24,7 +24,7 @@ Her experience spans office management, accounting operations, financial reporti
 
 Nicole holds a Bachelor of Arts in Business Administration from the University of South Florida and an Associate of Arts in Accounting from Manatee Community College. She has also volunteered and coached for the Manatee Area Youth Soccer Organization.
 
-A mother of three sons, Nicole enjoys time with family and friends, gardening, staying active outdoors, and working on projects around the home.
+A mother of three children, Nicole enjoys time with family and friends, gardening, staying active outdoors, and working on projects around the home.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
